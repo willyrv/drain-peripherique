@@ -1,0 +1,584 @@
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><title>Diagnostic et variantes</title><style>
+@page { size: A4; margin: 16mm 14mm 18mm 14mm; }
+body { font-family: "DejaVu Sans", system-ui, sans-serif; font-size: 10pt; color: #1d1d1d; line-height: 1.45; max-width: 980px; margin: auto; }
+h1 { font-size: 18pt; border-bottom: 3px solid #1a66e6; padding-bottom: 4px; }
+h2 { font-size: 13.5pt; color: #0f3d8a; margin-top: 1.4em; border-bottom: 1px solid #ccd; }
+h3 { font-size: 11pt; color: #333; }
+table { border-collapse: collapse; margin: 8px 0; font-size: 8.6pt; width: 100%; }
+th, td { border: 1px solid #b9b9c6; padding: 3px 5px; vertical-align: top; }
+th { background: #eef1f8; }
+code { background: #f3f3f3; padding: 0 3px; }
+.statut { background: #fde2c8; border: 2px solid #b23b00; color: #7a2900; padding: 8px 12px; font-weight: bold; margin: 10px 0; }
+blockquote { border-left: 4px solid #e69500; background: #fff7e6; margin: 8px 0; padding: 6px 12px; }
+img { max-width: 100%; border: 1px solid #ccc; }
+.pied { font-size: 8pt; color: #666; margin-top: 2em; border-top: 1px solid #ccc; }
+</style></head><body><div class='statut'>AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA — révision AVP-0.2. Ni plan d'exécution, ni étude géotechnique, ni autorisation de raccordement. Toute valeur marquée hypothèse/simulation doit être remplacée par des mesures avant décision.</div><h1 id="diagnostic-et-variantes-drainage-91-avenue-des-platanes-villate">Diagnostic et variantes — drainage, 91 avenue des Platanes, Villate</h1>
+<p><strong>Révision AVP-0.2 — 20/12/2026.</strong> Terrain du projet : <strong>parcelle AC0268</strong> (583 m² SIG, 591 m² au cadastre).</p>
+<h2 id="1-resume-executif-et-decision-conditionnelle">1. Résumé exécutif et décision conditionnelle</h2>
+<ul>
+<li><strong>Symptôme</strong> déclaré par le propriétaire : flaques près des façades après la pluie. La maison a un <strong>sous-sol</strong> de profondeur inconnue.
+  C'est une <strong>maison jumelée</strong> : la maison du propriétaire est la partie nord-ouest du bâtiment cadastral, sur AC0268 (106 m²) ;
+  la partie sur AC0270 est la maison voisine (hors projet). Le côté D–E est un <strong>mur mitoyen</strong> (6.0 m).
+  Aucun regard EP/EU n'est identifié. Aucun relevé n'existe.</li>
+<li><strong>Diagnostic sur données publiques</strong> : le jardin nord-ouest forme une <strong>cuvette</strong> (≈ 168,0–168,1 m NGF) plus basse que l'impasse du
+  Haumont (≈ 168,2–168,3) et que les fonds voisins. Elle n'a pas d'exutoire naturel. La commune entière est classée en zone <strong>B2</strong> du PPR
+  argiles (REF-PPR-CARTE). Un réseau EP busé est <strong>présumé</strong> sous l'impasse du Haumont (plan PLU 2018, tracé ±5 m), au nord d'AC0268 ;
+  sa profondeur est <strong>inconnue</strong>. Entre AC0268 et la chaussée se trouve la parcelle AC0131 (aire goudronnée de l'impasse), <strong>déclarée
+  publique</strong> par le propriétaire : à vérifier (une voie publique n'est normalement pas cadastrée ; rétrocession à la commune ?).</li>
+</ul>
+<p><strong>Recommandation conditionnelle :</strong></p>
+<ol>
+<li><strong>Étape 1 (immédiate, faible risque)</strong> : <strong>mesures de surface</strong> : descentes de gouttières étanches et éloignées, contre-pente ≥ 3 %
+   sur 2 m autour des façades (≈ 80 m²), caniveau si nécessaire (REF-PPR-IV-2). Observer ensuite au moins un
+   épisode pluvieux.</li>
+<li><strong>Étape 2 (investigations)</strong> : levé du <strong>fil d'eau du pluvial de l'impasse du Haumont</strong> au droit d'AC0268 (et récolement SAGe),
+   <strong>essai de perméabilité</strong> (Porchet/Matsuo) et sondage de <strong>nappe</strong>, vérification du <strong>statut d'AC0131</strong> (mairie / service du cadastre),
+   DT-DICT, avis G12/G5.</li>
+<li><strong>Si les flaques persistent</strong>, choisir selon les mesures :<ul>
+<li><strong>B</strong> (gravitaire, impasse du Haumont) si le fil d'eau mesuré est ≤ 167.18 m NGF moins une marge d'au moins
+  0.15 m, <strong>après accord écrit du SAGe</strong> (REF-SAGE-31 à 33) ;</li>
+<li><strong>A</strong> (infiltration) seulement si l'essai donne k ≥ 1e-6 m/s (REF-ANN-6) et si la nappe est basse ; dimensionnement à confirmer
+  avec la pluie de projet (simulation actuelle : DEFAVORABLE) ;</li>
+<li><strong>C</strong> (relevage) seulement si la partie privée ne peut pas être gravitaire : en V2, C n'apporte aucun gain sur la cote d'arrivée.</li>
+</ul>
+</li>
+<li><strong>Ne pas réaliser</strong> de drain en pied de fondation du sous-sol (variante D) sans étude géotechnique G12/G5 et avis structure.</li>
+<li>Si aucune solution sûre n'est démontrée, <strong>ne pas réaliser le drain</strong> : s'en tenir aux mesures de surface.</li>
+</ol>
+<h2 id="2-evolutions-par-rapport-a-la-v1-revision-avp-01">2. Évolutions par rapport à la V1 (révision AVP-0.1)</h2>
+<p>Révision AVP-0.2 établie le 20/12/2026 à la demande du propriétaire. Ce qui change, pourquoi, et l'effet chiffré :</p>
+<table>
+<thead>
+<tr>
+<th>Sujet</th>
+<th>V1 (AVP-0.1)</th>
+<th>V2 (AVP-0.2)</th>
+<th>Pourquoi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Terrain du projet</td>
+<td>AC0268 + AC0270 (présumée), ≈ 927 m² SIG</td>
+<td><strong>AC0268 seule</strong>, 583 m² SIG (591 m² au cadastre)</td>
+<td>précision du propriétaire</td>
+</tr>
+<tr>
+<td>Bâti</td>
+<td>maison « à cheval » sur AC0268 et AC0270 (168 m²)</td>
+<td><strong>maisons jumelées</strong> : maison du propriétaire = partie NO sur AC0268 (106 m²) ; partie sur AC0270 = maison voisine (BATV-JUM, 62 m², hors projet) ; <strong>mur mitoyen</strong> D–E de 6.0 m</td>
+<td>le bâtiment cadastral est coupé par la limite AC0268/AC0270</td>
+</tr>
+<tr>
+<td>Exutoire présumé</td>
+<td>pluvial présumé de l'avenue des Platanes (RD56, départementale)</td>
+<td><strong>pluvial présumé de l'impasse du Haumont</strong> (axe BD TOPO VOI-18), côté nord, via la parcelle AC0131 déclarée publique (à vérifier)</td>
+<td>AC0268 donne sur l'impasse (limite de 8.1 m) ; l'avenue n'est plus accessible sans traverser AC0270</td>
+</tr>
+<tr>
+<td>Drain DR1</td>
+<td>26.5 m</td>
+<td><strong>14.8 m</strong>, façade NO seule (A–B), d'ouest (RC1) en est (R1)</td>
+<td>façade NO de la seule maison du propriétaire (13.2 m)</td>
+</tr>
+<tr>
+<td>Collecteur privé (B)</td>
+<td>33.8 m</td>
+<td><strong>8.7 m</strong></td>
+<td>exutoire plus proche</td>
+</tr>
+<tr>
+<td>Branchement public (B)</td>
+<td>4.3 m sous la RD56</td>
+<td><strong>7.4 m</strong> sous l'impasse (BB à 8.9 m de l'axe VOI-18)</td>
+<td>position présumée du collecteur (plan PLU 2018, ±5 m)</td>
+</tr>
+<tr>
+<td>Fil d'eau public requis (B)</td>
+<td>≤ 167.04 m NGF</td>
+<td><strong>≤ 167.18 m NGF</strong> (+0.14 m)</td>
+<td>trajet privé plus court : moins de chute à 1 %</td>
+</tr>
+<tr>
+<td>Simulation B (collecteur à TN−1,30 m)</td>
+<td>INDETERMINE (-0.02 m)</td>
+<td><strong>FAVORABLE_SOUS_RESERVE (+0.23 m)</strong></td>
+<td>gain sur la cote d'arrivée ; TN de l'impasse au droit du raccordement 168.25 m NGF</td>
+</tr>
+<tr>
+<td>Variante A</td>
+<td>réutilisation d'un branchement EP existant (existence non démontrée)</td>
+<td><strong>puisard d'infiltration sur AC0268, sans rejet au réseau</strong> ; simulation DEFAVORABLE</td>
+<td>aucun branchement connu côté nord ; gestion à la parcelle prioritaire (REF-PLU-C2-2)</td>
+</tr>
+<tr>
+<td>Variante C (relevage)</td>
+<td>arrivée 167.38 m NGF, FAVORABLE_SOUS_RESERVE (+0.32 m) : gain altimétrique</td>
+<td>arrivée <strong>167.18 m NGF</strong> = B ; FAVORABLE_SOUS_RESERVE (+0.23 m) : <strong>aucun gain altimétrique</strong></td>
+<td>la couverture de 0.80 m du branchement public impose la même profondeur ; C ne sert que si la partie privée ne peut pas être gravitaire</td>
+</tr>
+<tr>
+<td>Fouilles (B)</td>
+<td>≈ 22.3 m³</td>
+<td><strong>10.5 m³</strong></td>
+<td>tracé plus court</td>
+</tr>
+<tr>
+<td>Voirie</td>
+<td>RD56 départementale : ≥ 75 jours de programmation, permission CD31</td>
+<td>impasse <strong>sans classement départemental</strong> dans la BD TOPO (donnée IGN, hors corpus réglementaire) : voie communale ou communautaire présumée, <strong>à confirmer en mairie</strong> ; ≥ 45 jours (REF-CTEP-2.7) et règlement de voirie Muretain (REF-VOI-1.1, 1.2) si confirmé</td>
+<td>changement d'exutoire</td>
+</tr>
+<tr>
+<td>Nouvelle contrainte</td>
+<td>—</td>
+<td>aucun ouvrage à moins de 1.0 m de la limite AC0270 (HYPOTHÈSE) ; R1 à 1.04 m de cette limite</td>
+<td>mur mitoyen, fondations de la maison voisine inconnues</td>
+</tr>
+</tbody>
+</table>
+<p>Ce qui ne change pas : étape 1 = mesures de surface ; drain peu profond déporté de 2.00 m (HYPOTHÈSE) ;
+variante D (drain en pied de fondation) écartée ; cote du collecteur public <strong>INCONNUE</strong> ; aucun coût estimé.</p>
+<h2 id="3-donnees-utilisees-et-qualite">3. Données utilisées et qualité</h2>
+<table>
+<thead>
+<tr>
+<th>Donnée</th>
+<th>Source / date</th>
+<th>Qualité</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orthophoto</td>
+<td>IGN BD ORTHO HR, 16-17/06/2025, GSD 0,20 m</td>
+<td>exactitude ~0,5–1 m</td>
+<td>fond, recalage</td>
+</tr>
+<tr>
+<td>MNT / MNS</td>
+<td>IGN LiDAR HD, pas 0,5 m</td>
+<td>±0,10–0,15 m (dégradé au pied du bâti)</td>
+<td>TN, points bas, profils</td>
+</tr>
+<tr>
+<td>Parcelles, bâti</td>
+<td>PCI Express IGN, BD TOPO V3</td>
+<td>limites indicatives, non bornées</td>
+<td>emprise AC0268, maison jumelée</td>
+</tr>
+<tr>
+<td>Voirie</td>
+<td>BD TOPO (tronçon VOI-18, impasse du Haumont)</td>
+<td>sans classement administratif ni gestionnaire renseigné</td>
+<td>exutoire nord</td>
+</tr>
+<tr>
+<td>Réseau EP</td>
+<td>annexe pluviale PLU (données 2018) recalée</td>
+<td>RMSE 0.58 m sur bâti ; tracé schématique ±5 m</td>
+<td>réseau présumé (impasse)</td>
+</tr>
+<tr>
+<td>Photos drone</td>
+<td>2 images 2048×1152, sans EXIF</td>
+<td>rectification 2D, contrôle indépendant médiane 0.26/0.30 m, RMSE 0.47/0.45 m</td>
+<td>illustratif uniquement</td>
+</tr>
+<tr>
+<td>Réglementation</td>
+<td>règlement SAGe, cahier EP, PLU, PPR, voirie</td>
+<td>97 références vérifiées (page, citation)</td>
+<td>voir references_reglementaires.md</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Constats géométriques :</strong> la limite AC0268/AC0270 coupe le bâtiment cadastral ; la maison du propriétaire en occupe la partie NO
+(106 m²), la maison voisine BATV-JUM la partie SE (62 m²). Façade NO (A–B) : 13.2 m.
+Limite AC0268/AC0131 (côté impasse) : 8.1 m. Le regard R1 (extrémité est du drain) est à
+1.04 m de la limite mitoyenne (minimum retenu 1.0 m, HYPOTHÈSE)
+et à 3.9 m de la maison voisine : marge très faible, à confirmer par le levé et le bornage.</p>
+<p><strong>Limites du diagnostic :</strong> l'imagerie ne permet ni de diagnostiquer l'humidité, ni de connaître la profondeur des fondations (de la
+maison et du mur mitoyen) ou des conduites. Les points bas LiDAR près des façades peuvent correspondre à un saut-de-loup, à une descente
+de garage ou à un artefact : à vérifier sur site. L'eau observée peut aussi provenir d'une fuite, d'une nappe perchée ou d'un défaut de gouttière.</p>
+<h2 id="4-analyse-des-risques">4. Analyse des risques</h2>
+<table>
+<thead>
+<tr>
+<th>Risque</th>
+<th>Gravité</th>
+<th>Mesure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retrait-gonflement des argiles (B2) : un drain trop proche ou trop profond assèche le sol et peut provoquer des mouvements différentiels</td>
+<td>élevée</td>
+<td>drain peu profond, déporté ; étude G12 si l'encastrement est modifié (REF-PPR-IV-1) ; écran anti-évaporation à étudier</td>
+</tr>
+<tr>
+<td>Infiltration concentrée (A) en sol argileux près de la maison, du mur mitoyen ou de la maison voisine</td>
+<td>élevée</td>
+<td>puisard à 7.9 m de la maison et 15.6 m de la maison voisine ; essai de perméabilité et sondage de nappe préalables ; avis géotechnique ; aucun débordement vers les fonds voisins</td>
+</tr>
+<tr>
+<td>Travaux en limite mitoyenne (R1 à 1.04 m de la limite, fondations voisines inconnues)</td>
+<td>élevée</td>
+<td>aucun ouvrage à moins de 1.0 m de la limite ; information du voisin ; constat d'huissier ou état des lieux avant travaux ; pas de fouille le long du mur mitoyen</td>
+</tr>
+<tr>
+<td>Fondations / sous-sol inconnus : déchaussement, venues d'eau</td>
+<td>élevée</td>
+<td>aucune tranchée dans la bande de 2 m sans étude ; levé du plancher bas</td>
+</tr>
+<tr>
+<td>Absence d'exutoire gravitaire (cote du pluvial de l'impasse inconnue)</td>
+<td>élevée</td>
+<td>levé du fil d'eau ; marge simulée +0.23 m seulement</td>
+</tr>
+<tr>
+<td>Statut foncier d'AC0131 (déclarée publique, non vérifié) : si la parcelle est privée, le branchement la traverse sans droit</td>
+<td>moyenne</td>
+<td>vérification en mairie / cadastre ; à défaut, servitude de passage de canalisation</td>
+</tr>
+<tr>
+<td>Refoulement du réseau public vers le sous-sol</td>
+<td>élevée</td>
+<td>clapet anti-retour visitable (REF-SAGE-41.2.8), EP de toiture hors clapet, surverse loin du bâti</td>
+</tr>
+<tr>
+<td>Réseaux enterrés tiers dans l'impasse (EU, AEP, élec., télécom, gaz)</td>
+<td>moyenne</td>
+<td>DT-DICT, détection, sondages manuels</td>
+</tr>
+<tr>
+<td>Nappe ou écoulement permanent capté (pas seulement de la pluie)</td>
+<td>moyenne</td>
+<td>signaler au SAGe ; mesurer les débits ; interdit l'infiltration si la nappe est haute (REF-CTEP-5)</td>
+</tr>
+<tr>
+<td>Colmatage, entretien</td>
+<td>moyenne</td>
+<td>regards de curage, décantation R1, curage annuel</td>
+</tr>
+<tr>
+<td>Sécurité des fouilles (puisard A à TN−2.30 m)</td>
+<td>moyenne</td>
+<td>blindage ou talutage au-delà de 1,30 m</td>
+</tr>
+<tr>
+<td>Autorisation SAGe refusée</td>
+<td>moyenne</td>
+<td>gestion de surface seule, ou infiltration après essais favorables</td>
+</tr>
+<tr>
+<td>Panne de pompe (C)</td>
+<td>moyenne</td>
+<td>alarme, surverse de sécurité, entretien contractuel</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-reglementation-synthese-details-dans-references_reglementairesmd">5. Réglementation (synthèse ; détails dans <code>references_reglementaires.md</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Référence</th>
+<th>Règle (texte)</th>
+<th>Interprétation pour le projet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REF-SAGE-6.2</td>
+<td>Interdiction d'envoyer des eaux pluviales/de drainage au réseau EU</td>
+<td>aucun raccordement EU</td>
+</tr>
+<tr>
+<td>REF-SAGE-31</td>
+<td>Les eaux de drainage ne sont pas systématiquement assimilées aux EP : admission au cas par cas</td>
+<td>demande spécifique obligatoire (B, C)</td>
+</tr>
+<tr>
+<td>REF-SAGE-32 / 33.5</td>
+<td>Débit limité ; l'acceptation de la demande vaut autorisation</td>
+<td>aucun débit n'est acquis</td>
+</tr>
+<tr>
+<td>REF-SAGE-35, 39.2</td>
+<td>Domaine public : boîte et branchement réalisés par le SAGe ; interdiction de se raccorder sur grille/avaloir</td>
+<td>aucun piquage par le particulier dans l'impasse ni sur AC0131 si elle est publique</td>
+</tr>
+<tr>
+<td>REF-SAGE-41.2.8</td>
+<td>Protection contre le reflux pour les appareils sous le niveau de la chaussée</td>
+<td>clapet obligatoire (sous-sol)</td>
+</tr>
+<tr>
+<td>REF-CTEP-3.3.1 / 6.3 / 6.5</td>
+<td>Branchement Ø160 mini, pente ≥ 1 %, PVC sans collage, boîte Ø100/Ø160</td>
+<td>modélisé (BR1, BB)</td>
+</tr>
+<tr>
+<td>REF-CTEP-3.1.3</td>
+<td>Couverture ≥ 0,80 m (réseau public)</td>
+<td>contrôlée ; cale la cote d'arrivée de B et de C</td>
+</tr>
+<tr>
+<td>REF-CTEP-2.7</td>
+<td>Raccordement par le SAGe ; programmation ≥ 45 jours sous voirie communale ou privée, ≥ 75 jours sous voirie départementale</td>
+<td>impasse non départementale (BD TOPO) : 45 jours a priori, <strong>à confirmer</strong></td>
+</tr>
+<tr>
+<td>REF-NOT-2 / NOT-7, REF-DEM-NA-3</td>
+<td>DICT et permission de voirie par le SAGe ou son entreprise (communale : 6 semaines) ; dossier ≥ 3 mois avant travaux</td>
+<td>calendrier</td>
+</tr>
+<tr>
+<td>REF-VOI-1.1, 1.2</td>
+<td>Le règlement de voirie Muretain s'applique au domaine public routier communal et communautaire ; tout ouvrage exige une permission de voirie</td>
+<td><strong>pertinent</strong> si l'impasse (et AC0131) est communale ou communautaire — à confirmer en mairie ; partie publique portée par le SAGe</td>
+</tr>
+<tr>
+<td>REF-PLU-C2-2</td>
+<td>Gestion à la parcelle prioritaire, infiltration privilégiée si le sol le permet ; « en aucun cas sur la voie publique ou sur les fonds voisins »</td>
+<td>justifie l'étude de A ; aucun rejet ni débordement vers AC0270 ou l'impasse</td>
+</tr>
+<tr>
+<td>REF-ANN-6</td>
+<td>Sol perméable (&gt; 10⁻⁶ m/s) : stockage/infiltration ; sol peu perméable : stockage-restitution</td>
+<td>seuil k ≥ 1e-6 m/s pour A</td>
+</tr>
+<tr>
+<td>REF-CTEP-4.4</td>
+<td>Tranchées d'infiltration données « à titre informatif », autorisées pour les eaux de toiture</td>
+<td>ne pas transposer telles quelles au drain ; utile pour les gouttières</td>
+</tr>
+<tr>
+<td>REF-CTEP-5</td>
+<td>Rejet direct dans la nappe interdit (le cahier, §4.1, demande 1 m au-dessus de la nappe pour les ouvrages d'infiltration)</td>
+<td>sondage de nappe obligatoire avant A</td>
+</tr>
+<tr>
+<td>REF-PPR-II-2-2-2a</td>
+<td>(neuf) rejets à ≥ 5 m de toute construction individuelle à défaut de réseau collectif</td>
+<td><strong>repère</strong> : puisard A à ≥ 5 m de la maison et de la maison voisine</td>
+</tr>
+<tr>
+<td>REF-PPR-II-2-2-2c/d</td>
+<td>(neuf) drain ≥ 2 m, écran 1,50 m</td>
+<td><strong>repères</strong> pour l'existant, non imposés</td>
+</tr>
+<tr>
+<td>REF-PPR-IV-1 / IV-2</td>
+<td>(existant) étude G12 si l'encastrement est modifié ; collecte du ruissellement des abords recommandée</td>
+<td>justifie l'étape 1 et la prudence sur le drain</td>
+</tr>
+</tbody>
+</table>
+<p><em>Distinction : « règle » = texte cité ; « interprétation » = lecture pour ce projet ; les recommandations d'ingénierie sont en section 1.
+Le classement de l'impasse est une donnée IGN (BD TOPO), hors corpus réglementaire.</em>
+<em>Divergences relevées avec la note initiale : voir <code>references_reglementaires.md</code> §« Divergences ». La divergence D11 (RD56 départementale)
+ne concerne plus l'exutoire en V2.</em></p>
+<h2 id="6-variantes">6. Variantes</h2>
+<table>
+<thead>
+<tr>
+<th>Critère</th>
+<th>A — infiltration sur AC0268</th>
+<th>B — branchement gravitaire neuf (impasse du Haumont)</th>
+<th>C — puisard + relevage (impasse du Haumont)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principe</td>
+<td>drain DR1 → R1 (décantation) → A-CP1 → puisard A-PI Ø1.50 m, <strong>sans rejet au réseau</strong></td>
+<td>DR1 → R1 → R3 → R2 (clapet) → boîte BB <strong>neuve</strong> (domaine public, AC0131) → collecteur</td>
+<td>drain peu profond → puisard R1 + pompe → refoulement → R2 → boîte BB neuve</td>
+</tr>
+<tr>
+<td>Drain perforé</td>
+<td>14.8 m</td>
+<td>14.8 m</td>
+<td>14.8 m</td>
+</tr>
+<tr>
+<td>Collecteur / refoulement privé</td>
+<td>12.7 m</td>
+<td>8.7 m</td>
+<td>1.3 m + 7.4 m PE</td>
+</tr>
+<tr>
+<td>Branchement public</td>
+<td>aucun</td>
+<td>7.4 m Ø160 (SAGe)</td>
+<td>7.4 m Ø160 (SAGe)</td>
+</tr>
+<tr>
+<td>Profondeur max. de tranchée</td>
+<td>0.75 m (puisard : TN−2.30 m)</td>
+<td>1.07 m</td>
+<td>1.07 m</td>
+</tr>
+<tr>
+<td>Fouilles (m³)</td>
+<td>17.0</td>
+<td>10.5</td>
+<td>8.9</td>
+</tr>
+<tr>
+<td>Condition déterminante</td>
+<td>k ≥ 1e-6 m/s, nappe ≥ 1 m sous le fond, vidange ≤ 48 h</td>
+<td>fil d'eau public ≤ 167.18 m NGF</td>
+<td>fil d'eau public ≤ 167.18 m NGF</td>
+</tr>
+<tr>
+<td>Simulation</td>
+<td>DEFAVORABLE (k = 1e-7 m/s : vidange ≈ 1407 h ; 2.74 m³ utiles &lt; 2.24 m³ entrants)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.23 m, collecteur à TN−1,30 m)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.23 m, collecteur à TN−1,30 m)</td>
+</tr>
+<tr>
+<td>Faisabilité réelle</td>
+<td>INCONNU (perméabilité, nappe)</td>
+<td>INCONNU (fil d'eau)</td>
+<td>INCONNU (fil d'eau)</td>
+</tr>
+<tr>
+<td>Énergie / pompe</td>
+<td>non</td>
+<td>non</td>
+<td>oui (alarme, entretien)</td>
+</tr>
+<tr>
+<td>Autorisations</td>
+<td>aucune au SAGe a priori (pas de rejet) ; DT-DICT</td>
+<td>demande de raccordement EP + accord drainage ; travaux SAGe sous l'impasse ; statut d'AC0131</td>
+<td>idem B + acceptation du relevage</td>
+</tr>
+<tr>
+<td>Avantages</td>
+<td>pas de travaux publics ; gestion à la parcelle (REF-PLU-C2-2)</td>
+<td>gravitaire, pas d'énergie, tracé court</td>
+<td>drain moins profond (0,35 m) ; indépendant du profil privé</td>
+</tr>
+<tr>
+<td>Risques</td>
+<td>argile probable : défavorable ; infiltration près des fondations ; nappe</td>
+<td>marge simulée faible (+0.23 m) ; position du collecteur ±5 m</td>
+<td><strong>aucun gain altimétrique</strong> sur B ; panne de pompe ; entretien</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Variante D (écartée en l'état)</strong> : drain en pied de murs du sous-sol avec relevage obligatoire. Elle n'est pertinente qu'en cas de venues
+d'eau dans le sous-sol, et seulement après une étude G5/G12 et un avis structure, compte tenu des argiles B2 et du mur mitoyen. Le manuel
+ATE place le drain « sous le dallage le plus profond » (REF-ATE), ce qui contredit le repère PPR de 2 m : c'est au géotechnicien de trancher.</p>
+<p><strong>Variante V1 « branchement existant » supprimée</strong> : aucun branchement EP connu côté nord. Si le levé en découvrait un, il serait à
+examiner comme une option de B.</p>
+<p><strong>Quantités et coûts :</strong> voir <code>nomenclature.csv</code> et <code>quantitatif.csv/xlsx</code> (A inclut la fouille, le granulat et l'essai du puisard).
+Aucune base de prix sourcée n'étant disponible, <strong>aucun coût n'est estimé</strong> ; la partie publique fera l'objet d'un devis du SAGe (REF-NOT-4).</p>
+<h2 id="7-plans-associes-dossier-04_plans">7. Plans associés (dossier <code>04_plans/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Titre</th>
+<th>Échelle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P01_Situation</td>
+<td>Plan de situation</td>
+<td>1:2000</td>
+</tr>
+<tr>
+<td>P02_Masse_Existant</td>
+<td>Plan cadastral et de masse — existant</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>P03_Masse_Projet_A</td>
+<td>Plan de masse projeté — variante A</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>P03_Masse_Projet_B</td>
+<td>Plan de masse projeté — variante B</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>P03_Masse_Projet_C</td>
+<td>Plan de masse projeté — variante C</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>P04_Nivellement</td>
+<td>Plan de nivellement / topographie</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>P05_Profils_A</td>
+<td>Profil en long — variante A (infiltration)</td>
+<td>H 1:250 / V 1:20</td>
+</tr>
+<tr>
+<td>P05_Profils_B</td>
+<td>Profil en long — variante B (gravitaire)</td>
+<td>H 1:250 / V 1:20</td>
+</tr>
+<tr>
+<td>P05_Profils_C</td>
+<td>Profil en long — variante C (relevage)</td>
+<td>H 1:250 / V 1:20</td>
+</tr>
+<tr>
+<td>P06_Coupes_1_Facade_NO</td>
+<td>Coupe type 1 — façade nord-ouest / drain DR1</td>
+<td>1:25</td>
+</tr>
+<tr>
+<td>P06_Coupes_2_Limite_Branchement</td>
+<td>Coupe type 2 — limite AC0131 / branchement</td>
+<td>1:50</td>
+</tr>
+<tr>
+<td>P07_Details_Regards</td>
+<td>Détails techniques de principe</td>
+<td>1:10</td>
+</tr>
+<tr>
+<td>P08_Reseaux_Contraintes</td>
+<td>Réseaux et contraintes</td>
+<td>1:200</td>
+</tr>
+<tr>
+<td>P09_Phasage_Metres</td>
+<td>Phasage, zones de travaux et métrés</td>
+<td>1:200</td>
+</tr>
+</tbody>
+</table>
+<h2 id="8-donnees-et-decisions-necessaires-avant-execution">8. Données et décisions nécessaires avant exécution</h2>
+<ol>
+<li>Levé topographique (±2 cm) : TN, seuils, pieds de façades, plancher bas du sous-sol, regards existants (tampon <strong>et fil d'eau</strong>),
+   limite AC0268/AC0270 au droit du mur mitoyen.</li>
+<li>Fil d'eau, diamètre et position du collecteur EP de l'<strong>impasse du Haumont</strong> au droit d'AC0268 ; extrait de récolement (SAGe).</li>
+<li><strong>Statut d'AC0131</strong> (domaine public communal ou communautaire ? rétrocession ?) et classement de l'impasse (mairie).</li>
+<li><strong>Essai de perméabilité</strong> (Porchet/Matsuo) au niveau TN−2.30 m et <strong>sondage de nappe</strong> en saison humide.</li>
+<li>Positions et exutoires des descentes de gouttières ; boîte EP existante éventuelle.</li>
+<li>Étude géotechnique (G12 ou G5 selon le cas) : nature du sol, fondations (maison et mur mitoyen), recul et profondeur admissibles du drain,
+   avis sur l'infiltration.</li>
+<li>DT-DICT ; titre de propriété (AC0268) ; information du voisin (AC0270) avant tout travail près du mur mitoyen.</li>
+<li>Accord écrit du SAGe (B, C) : admission des eaux de drainage, débit admissible, prétraitement, anti-refoulement, relevage éventuel.</li>
+</ol>
+<h2 id="9-plan-dinvestigation-et-dentretien">9. Plan d'investigation et d'entretien</h2>
+<ul>
+<li><strong>Investigation</strong> : photos datées des flaques (position, durée), écoulement des gouttières pendant la pluie, inspection visuelle et
+  caméra des regards trouvés, test au colorant pour identifier EU/EP, essai de perméabilité et piézomètre ou sondage à la tarière en
+  saison humide, recherche du regard public de l'impasse le plus proche.</li>
+<li><strong>Entretien (si travaux)</strong> : inspection des regards 2 fois par an et après un orage, curage de la décantation R1 une fois par an,
+  essai du clapet (B, C), contrôle du niveau dans le puisard après pluie (A), test de la pompe et de l'alarme (C) tous les trimestres,
+  surveillance des fissures, y compris sur le mur mitoyen (repères datés).</li>
+</ul><p class='pied'>Projet drainage Villate — révision AVP-0.2 — généré le 20/12/2026 par 05_etudes/generer_etudes.py — AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA.</p></body></html>

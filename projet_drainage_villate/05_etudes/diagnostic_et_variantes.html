@@ -1,0 +1,329 @@
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><title>Diagnostic et variantes</title><style>
+@page { size: A4; margin: 16mm 14mm 18mm 14mm; }
+body { font-family: "DejaVu Sans", system-ui, sans-serif; font-size: 10pt; color: #1d1d1d; line-height: 1.45; max-width: 980px; margin: auto; }
+h1 { font-size: 18pt; border-bottom: 3px solid #1a66e6; padding-bottom: 4px; }
+h2 { font-size: 13.5pt; color: #0f3d8a; margin-top: 1.4em; border-bottom: 1px solid #ccd; }
+h3 { font-size: 11pt; color: #333; }
+table { border-collapse: collapse; margin: 8px 0; font-size: 8.6pt; width: 100%; }
+th, td { border: 1px solid #b9b9c6; padding: 3px 5px; vertical-align: top; }
+th { background: #eef1f8; }
+code { background: #f3f3f3; padding: 0 3px; }
+.statut { background: #fde2c8; border: 2px solid #b23b00; color: #7a2900; padding: 8px 12px; font-weight: bold; margin: 10px 0; }
+blockquote { border-left: 4px solid #e69500; background: #fff7e6; margin: 8px 0; padding: 6px 12px; }
+img { max-width: 100%; border: 1px solid #ccc; }
+.pied { font-size: 8pt; color: #666; margin-top: 2em; border-top: 1px solid #ccc; }
+</style></head><body><div class='statut'>AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA. Ni plan d'exécution, ni étude géotechnique, ni autorisation de raccordement. Toute valeur marquée hypothèse/simulation doit être remplacée par des mesures avant décision.</div><h1 id="diagnostic-et-variantes-drainage-91-avenue-des-platanes-villate">Diagnostic et variantes — drainage, 91 avenue des Platanes, Villate</h1>
+<h2 id="1-resume-executif-et-decision-conditionnelle">1. Résumé exécutif et décision conditionnelle</h2>
+<ul>
+<li><strong>Symptôme</strong> déclaré par le propriétaire : flaques près des façades après la pluie. La maison a un <strong>sous-sol</strong> de profondeur inconnue.
+  Aucun regard EP/EU n'est identifié. Aucun relevé n'existe.</li>
+<li><strong>Diagnostic sur données publiques</strong> : le jardin nord-ouest forme une <strong>cuvette</strong> (≈ 168,0–168,1 m NGF) plus basse que l'avenue
+  (≈ 168,3–168,4) et que les fonds voisins. Elle n'a pas d'exutoire naturel. La commune entière est classée en zone <strong>B2</strong> du PPR argiles
+  (REF-PPR-CARTE). Un réseau EP busé est <strong>présumé</strong> sous la RD56 (plan PLU 2018, tracé ±5 m), mais sa profondeur et l'existence d'un
+  branchement au n° 91 sont inconnues.</li>
+<li><strong>Recommandation conditionnelle :</strong>
+  1. <strong>Étape 1 (immédiate, faible risque)</strong> : investigations (levé, recherche des descentes EP et des regards, DT-DICT, sondage/perméabilité,
+     avis G12/G5) et <strong>mesures de surface</strong> : descentes de gouttières étanches et éloignées, contre-pente ≥ 3 % sur 2 m autour des
+     façades (≈ 140 m²), caniveau si nécessaire (REF-PPR-IV-2). Observer ensuite au moins un épisode pluvieux.
+  2. <strong>Si les flaques persistent</strong> et après <strong>accord écrit du SAGe</strong> (REF-SAGE-31 à 33) : <strong>variante B</strong> (gravitaire) <strong>seulement si</strong> le fil
+     d'eau public mesuré est ≤ 167.04 m NGF avec une marge suffisante. Sinon,
+     <strong>variante C</strong> (relevage). La variante A ne s'applique que si un branchement EP privé existant est trouvé, conforme et réutilisable.
+  3. <strong>Ne pas réaliser</strong> de drain en pied de fondation du sous-sol (variante D) sans étude géotechnique G12/G5 et avis structure.
+  4. Si aucune solution de rejet sûre n'est démontrée, <strong>ne pas réaliser le drain</strong> : s'en tenir aux mesures de surface.</li>
+</ul>
+<h2 id="2-donnees-utilisees-et-qualite">2. Données utilisées et qualité</h2>
+<table>
+<thead>
+<tr>
+<th>Donnée</th>
+<th>Source / date</th>
+<th>Qualité</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orthophoto</td>
+<td>IGN BD ORTHO HR, 16-17/06/2025, GSD 0,20 m</td>
+<td>exactitude ~0,5–1 m</td>
+<td>fond, recalage</td>
+</tr>
+<tr>
+<td>MNT / MNS</td>
+<td>IGN LiDAR HD, pas 0,5 m</td>
+<td>±0,10–0,15 m (dégradé au pied du bâti)</td>
+<td>TN, points bas, profils</td>
+</tr>
+<tr>
+<td>Parcelles, bâti</td>
+<td>PCI Express IGN, BD TOPO V3</td>
+<td>limites indicatives, non bornées</td>
+<td>emprise, propriété présumée</td>
+</tr>
+<tr>
+<td>Réseau EP</td>
+<td>annexe pluviale PLU (données 2018) recalée</td>
+<td>RMSE 0.58 m sur bâti ; tracé schématique ±5 m</td>
+<td>réseau présumé</td>
+</tr>
+<tr>
+<td>Photos drone</td>
+<td>2 images 2048×1152, sans EXIF</td>
+<td>rectification 2D, contrôle indépendant médiane 0.26/0.30 m, RMSE 0.47/0.45 m</td>
+<td>illustratif uniquement</td>
+</tr>
+<tr>
+<td>Réglementation</td>
+<td>règlement SAGe, cahier EP, PLU, PPR, voirie</td>
+<td>97 références vérifiées (page, citation)</td>
+<td>voir references_reglementaires.md</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Constats géométriques :</strong> l'emprise bâtie PCI (168 m²) est à cheval sur <strong>AC0268 (106 m²) et AC0270 (62 m²)</strong>. La propriété
+étudiée est donc présumée être AC0268 + AC0270 (927 m² SIG), ce que le titre de propriété doit confirmer. L'angle est de la maison
+est à <strong>1.0 m</strong> de la limite côté avenue : un drain déporté à 2 m y est impossible.</p>
+<p><strong>Limites du diagnostic :</strong> l'imagerie ne permet ni de diagnostiquer l'humidité, ni de connaître la profondeur des fondations ou des
+conduites. Les points bas LiDAR près des façades peuvent correspondre à un saut-de-loup, à une descente de garage ou à un artefact : à vérifier sur
+site. L'eau observée peut aussi provenir d'une fuite, d'une nappe perchée ou d'un défaut de gouttière.</p>
+<h2 id="3-analyse-des-risques">3. Analyse des risques</h2>
+<table>
+<thead>
+<tr>
+<th>Risque</th>
+<th>Gravité</th>
+<th>Mesure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retrait-gonflement des argiles (B2) : un drain trop proche ou trop profond assèche le sol et peut provoquer des mouvements différentiels</td>
+<td>élevée</td>
+<td>drain peu profond, déporté ; étude G12 si l'encastrement est modifié (REF-PPR-IV-1) ; écran anti-évaporation à étudier</td>
+</tr>
+<tr>
+<td>Fondations / sous-sol inconnus : déchaussement, venues d'eau</td>
+<td>élevée</td>
+<td>aucune tranchée dans la bande de 2 m sans étude ; levé du plancher bas</td>
+</tr>
+<tr>
+<td>Absence d'exutoire gravitaire (cote publique inconnue)</td>
+<td>élevée</td>
+<td>levé du fil d'eau ; variante C si défavorable</td>
+</tr>
+<tr>
+<td>Refoulement du réseau public vers le sous-sol</td>
+<td>élevée</td>
+<td>clapet anti-retour visitable (REF-SAGE-41.2.8), EP de toiture hors clapet, surverse loin du bâti</td>
+</tr>
+<tr>
+<td>Réseaux enterrés tiers (EU, AEP, élec., télécom, gaz)</td>
+<td>moyenne</td>
+<td>DT-DICT, détection, sondages manuels</td>
+</tr>
+<tr>
+<td>Nappe ou écoulement permanent capté (pas seulement de la pluie)</td>
+<td>moyenne</td>
+<td>signaler au SAGe (procédure différente possible) ; mesurer les débits</td>
+</tr>
+<tr>
+<td>Colmatage, entretien</td>
+<td>moyenne</td>
+<td>regards de curage tous les ≤ 15 m (REF-ATE), décantation R1, curage annuel</td>
+</tr>
+<tr>
+<td>Sécurité des fouilles &gt; 1,30 m</td>
+<td>moyenne</td>
+<td>blindage obligatoire (tronçons CP3/BR1 en A/B)</td>
+</tr>
+<tr>
+<td>Autorisation SAGe refusée</td>
+<td>moyenne</td>
+<td>gestion de surface seule, ou infiltration éloignée après essais</td>
+</tr>
+<tr>
+<td>Panne de pompe (C)</td>
+<td>moyenne</td>
+<td>alarme, surverse de sécurité, entretien contractuel</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-reglementation-synthese-details-dans-references_reglementairesmd">4. Réglementation (synthèse ; détails dans <code>references_reglementaires.md</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Référence</th>
+<th>Règle (texte)</th>
+<th>Interprétation pour le projet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REF-SAGE-6.2</td>
+<td>Interdiction d'envoyer des eaux pluviales/de drainage au réseau EU</td>
+<td>aucun raccordement EU</td>
+</tr>
+<tr>
+<td>REF-SAGE-31</td>
+<td>Les eaux de drainage ne sont pas systématiquement assimilées aux EP : admission au cas par cas</td>
+<td>demande spécifique obligatoire</td>
+</tr>
+<tr>
+<td>REF-SAGE-32 / 33.5</td>
+<td>Débit limité ; l'acceptation de la demande vaut autorisation</td>
+<td>aucun débit n'est acquis</td>
+</tr>
+<tr>
+<td>REF-SAGE-35, 39.2</td>
+<td>Domaine public : boîte et branchement réalisés par le SAGe ; interdiction de se raccorder sur grille/avaloir</td>
+<td>aucun piquage par le particulier</td>
+</tr>
+<tr>
+<td>REF-SAGE-41.2.8</td>
+<td>Protection contre le reflux pour les appareils sous le niveau de la chaussée</td>
+<td>clapet obligatoire (sous-sol)</td>
+</tr>
+<tr>
+<td>REF-CTEP-3.3.1 / 6.3 / 6.5</td>
+<td>Branchement Ø160 mini, pente ≥ 1 %, PVC SN16 sans collage, boîte Ø100/Ø160</td>
+<td>modélisé (BR1, BB)</td>
+</tr>
+<tr>
+<td>REF-CTEP-3.1.3</td>
+<td>Couverture ≥ 0,80 m (réseau public)</td>
+<td>contrôlée (C calée sur cette valeur)</td>
+</tr>
+<tr>
+<td>REF-PLU-C2-2</td>
+<td>Gestion à la parcelle prioritaire si le sol le permet ; pas de rejet sur voirie ni chez le voisin</td>
+<td>infiltration à étudier après essais, loin du bâti</td>
+</tr>
+<tr>
+<td>REF-PPR-II-2-2-2a/c/d</td>
+<td>(neuf) drain ≥ 2 m, écran 1,50 m, rejet ≥ 5 m</td>
+<td><strong>repères</strong> pour l'existant, non imposés</td>
+</tr>
+<tr>
+<td>REF-PPR-IV-1 / IV-2</td>
+<td>(existant) étude G12 si l'encastrement est modifié ; collecte du ruissellement des abords recommandée</td>
+<td>justifie l'étape 1 et la prudence sur le drain</td>
+</tr>
+<tr>
+<td>REF-DEM-NA-3, REF-NOT-2/7</td>
+<td>dossier ≥ 3 mois avant travaux ; RD56 : ≥ 75 jours de programmation</td>
+<td>calendrier</td>
+</tr>
+</tbody>
+</table>
+<p><em>Distinction : « règle » = texte cité ; « interprétation » = lecture pour ce projet ; les recommandations d'ingénierie sont en section 1.</em>
+<em>Divergences relevées avec la note initiale : voir <code>references_reglementaires.md</code> §« Divergences » (PPR « prescrit » et non « préconisé »,
+étude G12 et non G5 dans le texte, RD56 départementale, contact travaux.branchements@sivom-sag.fr, etc.).</em></p>
+<h2 id="5-variantes">5. Variantes</h2>
+<table>
+<thead>
+<tr>
+<th>Critère</th>
+<th>A — branchement existant</th>
+<th>B — nouveau branchement SAGe</th>
+<th>C — puisard + relevage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principe</td>
+<td>drain DR1 → R1 → CP → R2 (clapet) → boîte <strong>existante présumée</strong></td>
+<td>idem, boîte et branchement <strong>neufs</strong> (SAGe)</td>
+<td>drain peu profond → puisard R1 + pompe → refoulement → R2 → boîte neuve</td>
+</tr>
+<tr>
+<td>Drain perforé</td>
+<td>26.5 m</td>
+<td>26.5 m</td>
+<td>26.5 m</td>
+</tr>
+<tr>
+<td>Collecteur / refoulement privé</td>
+<td>33.8 m</td>
+<td>33.8 m</td>
+<td>1.3 m + 32.5 m PE</td>
+</tr>
+<tr>
+<td>Branchement public</td>
+<td>existant ? (à relever)</td>
+<td>4.3 m Ø160 (SAGe)</td>
+<td>4.3 m Ø160 (SAGe)</td>
+</tr>
+<tr>
+<td>Profondeur max. de tranchée</td>
+<td>1.32 m</td>
+<td>1.32 m</td>
+<td>0.98 m</td>
+</tr>
+<tr>
+<td>Fouilles (m³)</td>
+<td>22.3</td>
+<td>22.3</td>
+<td>15.1</td>
+</tr>
+<tr>
+<td>Fil d'eau public requis</td>
+<td>≤ 167.04</td>
+<td>≤ 167.04</td>
+<td>≤ 167.38</td>
+</tr>
+<tr>
+<td>Simulation (collecteur à TN−1,30 m)</td>
+<td>INDETERMINE (-0.02)</td>
+<td>INDETERMINE (-0.02)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.32)</td>
+</tr>
+<tr>
+<td>Énergie / pompe</td>
+<td>non</td>
+<td>non</td>
+<td>oui (alarme, entretien)</td>
+</tr>
+<tr>
+<td>Autorisations</td>
+<td>accord SAGe pour les eaux de drainage + contrôle du branchement existant</td>
+<td>demande de raccordement EP + accord drainage ; travaux SAGe sur RD56</td>
+<td>idem B + acceptation du relevage</td>
+</tr>
+<tr>
+<td>Avantages</td>
+<td>travaux publics évités</td>
+<td>gravitaire, pas d'énergie</td>
+<td>indépendant de la profondeur du collecteur ; tranchées peu profondes (moins de risque argiles)</td>
+</tr>
+<tr>
+<td>Risques</td>
+<td>existence non démontrée</td>
+<td>marge altimétrique nulle dans le scénario</td>
+<td>panne de pompe ; entretien</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Variante D (écartée en l'état)</strong> : drain en pied de murs du sous-sol avec relevage obligatoire. Elle n'est pertinente qu'en cas de venues
+d'eau dans le sous-sol, et seulement après une étude G5/G12 et un avis structure, compte tenu des argiles B2. Le manuel ATE place le drain
+« sous le dallage le plus profond » (REF-ATE), ce qui contredit le repère PPR de 2 m : c'est au géotechnicien de trancher.</p>
+<p><strong>Quantités et coûts :</strong> voir <code>nomenclature.csv</code> et <code>quantitatif.csv/xlsx</code>. Aucune base de prix sourcée n'étant disponible, <strong>aucun coût
+n'est estimé</strong> ; la partie publique fera l'objet d'un devis du SAGe (REF-NOT-4).</p>
+<h2 id="6-plans-associes">6. Plans associés</h2>
+<p>P01 situation · P02 existant · P03_A/B/C masse projet · P04 nivellement · P05 profils (AB, C) · P06 coupes · P07 détails · P08 réseaux
+et contraintes · P09 phasage et métrés (dossier <code>04_plans/</code>).</p>
+<h2 id="7-donnees-et-decisions-necessaires-avant-execution">7. Données et décisions nécessaires avant exécution</h2>
+<ol>
+<li>Levé topographique (±2 cm) : TN, seuils, pieds de façades, plancher bas du sous-sol, regards existants (tampon <strong>et fil d'eau</strong>).</li>
+<li>Fil d'eau, diamètre et position du collecteur EP de la RD56 au droit du n° 91 ; extrait de récolement (SAGe).</li>
+<li>Existence et état d'une boîte de branchement EP ; positions et exutoires des descentes de gouttières.</li>
+<li>Étude géotechnique (G12 ou G5 selon le cas) : nature du sol, fondations, recul et profondeur admissibles du drain, perméabilité.</li>
+<li>DT-DICT ; titre de propriété (AC0268 + AC0270 ?).</li>
+<li>Accord écrit du SAGe : admission des eaux de drainage, débit admissible, prétraitement, anti-refoulement, relevage éventuel.</li>
+</ol>
+<h2 id="8-plan-dinvestigation-et-dentretien">8. Plan d'investigation et d'entretien</h2>
+<ul>
+<li><strong>Investigation</strong> : photos datées des flaques (position, durée), écoulement des gouttières pendant la pluie, inspection visuelle et
+  caméra des regards trouvés, test au colorant pour identifier EU/EP, piézomètre ou sondage à la tarière en saison humide.</li>
+<li><strong>Entretien (si travaux)</strong> : inspection des regards 2 fois par an et après un orage, curage de la décantation R1 une fois par an,
+  essai du clapet, test de la pompe et de l'alarme (C) tous les trimestres, surveillance des fissures (repères datés).</li>
+</ul><p class='pied'>Projet drainage Villate — révision AVP-0.1 — généré le 20/12/2026 par 05_etudes/generer_etudes.py — conception assistée par IA.</p></body></html>

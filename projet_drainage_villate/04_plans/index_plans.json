@@ -1,0 +1,97 @@
+{
+ "revision": "AVP-0.1",
+ "date": "20/12/2026",
+ "plans": [
+  {
+   "fichier": "P01_Situation.pdf",
+   "num": "P01",
+   "titre": "Plan de situation",
+   "echelle": "1:2000",
+   "sous_titre": "Localisation, voirie, exutoire présumé"
+  },
+  {
+   "fichier": "P02_Masse_Existant.pdf",
+   "num": "P02",
+   "titre": "Plan cadastral et de masse — existant",
+   "echelle": "1:200",
+   "sous_titre": "État existant, données documentées"
+  },
+  {
+   "fichier": "P03_Masse_Projet_A.pdf",
+   "num": "P03",
+   "titre": "Plan de masse projeté — variante A",
+   "echelle": "1:200",
+   "sous_titre": "Variante A — réutilisation d'un branchement EP privé EXISTANT (existen"
+  },
+  {
+   "fichier": "P03_Masse_Projet_B.pdf",
+   "num": "P03",
+   "titre": "Plan de masse projeté — variante B",
+   "echelle": "1:200",
+   "sous_titre": "Variante B — création d'un branchement EP public par le SAGe (gravitai"
+  },
+  {
+   "fichier": "P03_Masse_Projet_C.pdf",
+   "num": "P03",
+   "titre": "Plan de masse projeté — variante C",
+   "echelle": "1:200",
+   "sous_titre": "Variante C — tranchée peu profonde + puisard + relevage vers boîte EP"
+  },
+  {
+   "fichier": "P04_Nivellement.pdf",
+   "num": "P04",
+   "titre": "Plan de nivellement / topographie",
+   "echelle": "1:200",
+   "sous_titre": "TN existant (LiDAR HD) et cotes à relever"
+  },
+  {
+   "fichier": "P05_Profils_AB.pdf",
+   "num": "P05",
+   "titre": "Profil en long — variante B (identique A)",
+   "echelle": "H 1:250 / V 1:20",
+   "sous_titre": "Chemin B-RC1 → B-COLL, L = 64.5 m"
+  },
+  {
+   "fichier": "P05_Profils_C.pdf",
+   "num": "P05",
+   "titre": "Profil en long — variante C",
+   "echelle": "H 1:250 / V 1:20",
+   "sous_titre": "Chemin C-RC1 → C-COLL, L = 64.5 m"
+  },
+  {
+   "fichier": "P06_Coupes_1_Facade_NO.pdf",
+   "num": "P06",
+   "titre": "Coupe type 1 — façade nord-ouest / drain DR1",
+   "echelle": "1:25",
+   "sous_titre": "Coupe de principe perpendiculaire à la façade"
+  },
+  {
+   "fichier": "P06_Coupes_2_Limite_Branchement.pdf",
+   "num": "P06",
+   "titre": "Coupe type 2 — limite de propriété / branchement",
+   "echelle": "1:25",
+   "sous_titre": "Regard R2, boîte BB, branchement public (variante B)"
+  },
+  {
+   "fichier": "P07_Details_Regards.pdf",
+   "num": "P07",
+   "titre": "Détails techniques de principe",
+   "echelle": "1:10",
+   "sous_titre": "Regard de collecte/décantation R1 et regard anti-refoulement R2"
+  },
+  {
+   "fichier": "P08_Reseaux_Contraintes.pdf",
+   "num": "P08",
+   "titre": "Réseaux et contraintes",
+   "echelle": "1:200",
+   "sous_titre": "Réseaux connus/présumés, contraintes, accès"
+  },
+  {
+   "fichier": "P09_Phasage_Metres.pdf",
+   "num": "P09",
+   "titre": "Phasage, zones de travaux et métrés",
+   "echelle": "1:200",
+   "sous_titre": "Variante B (référence) — quantités par variante en tableau"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# environnements et dépendances (recréés par les commandes du README)
+.venv/
+.venv_test/
+node_modules/
+__pycache__/
+.pytest_cache/
+# archives de livraison régénérables (> 100 Mo)
+archive_livraison.zip
+# site assemblé pour le déploiement (deploy/construire_site.sh)
+dist/

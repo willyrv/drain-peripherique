@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "propriete_presumee",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PROP-1", "parcelles": "AC0268", "surface_m2": 583.4, "statut": "DOCUMENTE", "note": "Terrain du projet = parcelle AC0268 seule (déclaration du propriétaire, 20/12/2026) ; limites cadastrales non bornées" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.37639747, 43.46720591 ], [ 1.37651927, 43.46727252 ], [ 1.37658512, 43.46722438 ], [ 1.37658575, 43.46722385 ], [ 1.37665653, 43.4671719 ], [ 1.37649316, 43.46697625 ], [ 1.37645298, 43.46690708 ], [ 1.37629009, 43.467132220000011 ], [ 1.37639747, 43.46720591 ] ] ] } }
+]
+}

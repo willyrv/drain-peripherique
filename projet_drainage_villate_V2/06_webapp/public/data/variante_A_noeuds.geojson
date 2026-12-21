@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "variante_A_noeuds",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "A-RC1", "cle": "RC1", "type": "regard_curage_amont", "tn": 168.05, "statut": "PROJETE", "tn_source": "MNT LiDAR HD IGN 0,5 m (±0.15 m)", "fe_entree": 167.55, "fe_sortie": 167.53, "diametre": 0.315, "fond_decantation": null, "fond_puisard": null, "volume_utile_m3": null, "surface_infiltration_m2": null, "distance_bati_m": null, "distance_limite_m": null, "note": null }, "geometry": { "type": "Point", "coordinates": [ 1.37643966667364, 43.467186138941251 ] } },
+{ "type": "Feature", "properties": { "id": "A-R1", "cle": "R1", "type": "regard_collecte_decantation", "tn": 168.135, "statut": "PROJETE", "tn_source": "MNT LiDAR HD IGN 0,5 m (±0.15 m)", "fe_entree": 167.456, "fe_sortie": 167.436, "diametre": 0.315, "fond_decantation": 167.136, "fond_puisard": null, "volume_utile_m3": null, "surface_infiltration_m2": null, "distance_bati_m": null, "distance_limite_m": null, "note": null }, "geometry": { "type": "Point", "coordinates": [ 1.376597011505564, 43.467118567702663 ] } },
+{ "type": "Feature", "properties": { "id": "A-PI", "cle": "PI", "type": "puisard_infiltration", "tn": 168.061, "statut": "PROJETE — sous réserve d'essai de perméabilité", "tn_source": "MNT LiDAR HD IGN 0,5 m (±0.15 m)", "fe_entree": 167.309, "fe_sortie": null, "diametre": 1.5, "fond_decantation": null, "fond_puisard": 165.761, "volume_utile_m3": 2.74, "surface_infiltration_m2": 5.41, "distance_bati_m": 7.86, "distance_limite_m": 4.79, "note": "buses béton perforées Ø1500 sur lit de gravier lavé, géotextile en pourtour ; nappe et perméabilité INCONNUES" }, "geometry": { "type": "Point", "coordinates": [ 1.376513585935046, 43.467215565642327 ] } }
+]
+}

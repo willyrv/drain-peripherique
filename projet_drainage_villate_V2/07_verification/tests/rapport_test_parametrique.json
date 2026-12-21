@@ -1,0 +1,104 @@
+{
+ "copie": "/tmp/villate_param_mlcnf625",
+ "modification": "recul_drain_facade 2,00->2,50 m ; pente_collecteur 1,0->1,5 %",
+ "revision_copie": "TEST-PARAM",
+ "freecad": {
+  "objets": 137,
+  "geometries_invalides": [],
+  "objets_en_erreur": [],
+  "collisions_reseau_bati_ou_enveloppe_sous_sol": [],
+  "techdraw": "3 pages (vue en plan 1:200) ; DXF exportés ; PDF/SVG TechDraw nécessitent l'interface graphique",
+  "fichier": "/tmp/villate_param_mlcnf625/03_freecad/Drainage_Villate.FCStd",
+  "revision": "TEST-PARAM"
+ },
+ "fcstd_existe": true,
+ "step_existe": true,
+ "troncons_B": {
+  "B-BR1": {
+   "reference": [
+    7.42,
+    167.179,
+    0.00997
+   ],
+   "modifie": [
+    7.42,
+    167.12,
+    0.00997
+   ]
+  },
+  "B-CP1": {
+   "reference": [
+    5.389,
+    167.382,
+    0.01002
+   ],
+   "modifie": [
+    4.912,
+    167.333,
+    0.01507
+   ]
+  },
+  "B-CP2": {
+   "reference": [
+    2.0,
+    167.342,
+    0.01
+   ],
+   "modifie": [
+    2.0,
+    167.283,
+    0.015
+   ]
+  },
+  "B-CP3": {
+   "reference": [
+    1.3,
+    167.273,
+    0.01462
+   ],
+   "modifie": [
+    1.3,
+    167.214,
+    0.01462
+   ]
+  },
+  "B-DR1": {
+   "reference": [
+    14.787,
+    167.456,
+    0.005
+   ],
+   "modifie": null
+  },
+  "B-DR1.1": {
+   "reference": null,
+   "modifie": [
+    7.644,
+    167.485,
+    0.00497
+   ]
+  },
+  "B-DR1.2": {
+   "reference": null,
+   "modifie": [
+    7.644,
+    167.427,
+    0.00497
+   ]
+  }
+ },
+ "longueur_drain_B_m": {
+  "reference": 14.787,
+  "modifie": 15.288
+ },
+ "cote_arrivee_branchement_B": {
+  "reference": 167.179,
+  "modifie": 167.12
+ },
+ "volume_fouille_B_m3": {
+  "reference": 10.49,
+  "modifie": 11.03
+ },
+ "modele_reference_inchange": true,
+ "verdict": "OK"
+}

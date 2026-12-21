@@ -1,0 +1,122 @@
+{
+ "manning": [
+  {
+   "d": 0.0936,
+   "i": 0.01,
+   "K": 100,
+   "q_l_s": 5.629271
+  },
+  {
+   "d": 0.08,
+   "i": 0.005,
+   "K": 70,
+   "q_l_s": 1.833185
+  },
+  {
+   "d": 0.1476,
+   "i": 0.01,
+   "K": 100,
+   "q_l_s": 18.964738
+  },
+  {
+   "d": 0.0936,
+   "i": 0.03,
+   "K": 100,
+   "q_l_s": 9.750183
+  }
+ ],
+ "faisabilite": [
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": null,
+   "incertitude": 0.15,
+   "statut": "INCONNU"
+  },
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": 166.5,
+   "incertitude": 0.15,
+   "statut": "FAVORABLE_SOUS_RESERVE"
+  },
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": 167.0,
+   "incertitude": 0.15,
+   "statut": "INDETERMINE"
+  },
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": 167.4,
+   "incertitude": 0.15,
+   "statut": "DEFAVORABLE"
+  }
+ ],
+ "infiltration": [
+  {
+   "permeabilite": 1e-07,
+   "permeabilite_min": 1e-06,
+   "volume_utile_m3": 0.98,
+   "surface_infiltration_m2": 2.75,
+   "surface_bassin_m2": 213.4,
+   "coef_ruissellement": 0.35,
+   "hauteur_pluie_mm": 30,
+   "duree_vidange_max_h": 48.0,
+   "duree_vidange_h": 989.9,
+   "volume_entrant_m3": 2.24,
+   "statut": "DEFAVORABLE"
+  },
+  {
+   "permeabilite": 1e-06,
+   "permeabilite_min": 1e-06,
+   "volume_utile_m3": 0.98,
+   "surface_infiltration_m2": 2.75,
+   "surface_bassin_m2": 213.4,
+   "coef_ruissellement": 0.35,
+   "hauteur_pluie_mm": 30,
+   "duree_vidange_max_h": 48.0,
+   "duree_vidange_h": 99.0,
+   "volume_entrant_m3": 2.24,
+   "statut": "INDETERMINE"
+  },
+  {
+   "permeabilite": 1e-05,
+   "permeabilite_min": 1e-06,
+   "volume_utile_m3": 0.98,
+   "surface_infiltration_m2": 2.75,
+   "surface_bassin_m2": 213.4,
+   "coef_ruissellement": 0.35,
+   "hauteur_pluie_mm": 30,
+   "duree_vidange_max_h": 48.0,
+   "duree_vidange_h": 9.9,
+   "volume_entrant_m3": 2.24,
+   "statut": "INDETERMINE"
+  },
+  {
+   "permeabilite": 1e-05,
+   "permeabilite_min": 1e-06,
+   "volume_utile_m3": 3.0,
+   "surface_infiltration_m2": 6.0,
+   "surface_bassin_m2": 100.0,
+   "coef_ruissellement": 0.35,
+   "hauteur_pluie_mm": 30,
+   "duree_vidange_max_h": 48.0,
+   "duree_vidange_h": 13.9,
+   "volume_entrant_m3": 1.05,
+   "statut": "FAVORABLE_SOUS_RESERVE"
+  },
+  {
+   "permeabilite": 5e-06,
+   "permeabilite_min": 1e-06,
+   "volume_utile_m3": 3.0,
+   "surface_infiltration_m2": 6.0,
+   "surface_bassin_m2": 100.0,
+   "coef_ruissellement": 0.35,
+   "hauteur_pluie_mm": 30,
+   "duree_vidange_max_h": 48.0,
+   "duree_vidange_h": 27.8,
+   "volume_entrant_m3": 1.05,
+   "statut": "FAVORABLE_SOUS_RESERVE"
+  }
+ ],
+ "_note": "Cas partag\u00e9s Python/JS. Valeurs Manning recalcul\u00e9es par villate/hydraulique.py et compar\u00e9es \u00e0 calc.js. Cas 'infiltration' (variante A, V2) : sorties de villate/conception.py faisabilite_infiltration (surface de bassin impos\u00e9e), compar\u00e9es \u00e0 calc.js faisabiliteInfiltration."
+}

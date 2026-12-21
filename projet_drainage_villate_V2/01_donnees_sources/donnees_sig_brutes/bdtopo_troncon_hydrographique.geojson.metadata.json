@@ -1,0 +1,18 @@
+{
+  "couche": "BDTOPO_V3:troncon_hydrographique",
+  "service": "https://data.geopf.fr/wfs/ows",
+  "emprise_wgs84": [
+    1.3745287389803267,
+    43.465472199168595,
+    1.3783993817048705,
+    43.46840975364703
+  ],
+  "crs": "EPSG:4326 (lon,lat dans GeoJSON)",
+  "nb_objets": 1,
+  "description": "Hydrographie (fossés, ruisseaux)",
+  "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Atroncon_hydrographique&BBOX=43.465472199168595%2C1.3745287389803267%2C43.46840975364703%2C1.3783993817048705%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&OUTPUTFORMAT=application%2Fjson&COUNT=2000",
+  "fichier": "bdtopo_troncon_hydrographique.geojson",
+  "telecharge_le": "2026-12-20T21:19:40",
+  "sha256": "a008e2efc3285c459372c919f59e86f618a7222207eeb9450e0053da07da5fc2",
+  "licence": "Licence Ouverte Etalab 2.0 — IGN / Géoplateforme"
+}

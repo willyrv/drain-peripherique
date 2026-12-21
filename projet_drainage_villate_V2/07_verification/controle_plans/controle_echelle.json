@@ -1,0 +1,74 @@
+{
+ "reference": "façade NO A–B = 13.187 m (controles_geom.facade_NO_m)",
+ "P02_Masse_Existant": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "P03_Masse_Projet_A": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "P03_Masse_Projet_B": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "P03_Masse_Projet_C": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "P04_Nivellement": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "P08_Reseaux_Contraintes": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "P09_Phasage_Metres": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_AB_mesuree_mm": 65.94,
+  "attendue_mm": 65.94,
+  "ecart_pct": -0.0,
+  "ecart_max_tous_cotes_pct": 0.0
+ },
+ "verdict": "OK (écart < 0,5 %)"
+}

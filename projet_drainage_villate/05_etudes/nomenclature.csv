@@ -1,0 +1,101 @@
+variante;id;type;longueur_m;domaine;poste;designation;quantite;unite;statut_quantite
+A;A-DR1.1;drain_perfore;13.24;privé;canalisation;drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider;13.9;m;CALCULEE (+5 % chutes)
+A;A-DR1.1;drain_perfore;13.24;privé;fouille;tranchée l=0.40 m, prof. moy. 0.61 m;3.23;m3;CALCULEE (TN LiDAR ±0,15 m)
+A;A-DR1.1;drain_perfore;13.24;privé;granulat;gravier roulé 10/20 lavé (enrobage drain) — si drain avec granulat;1.59;m3;ESTIMEE (mode de pose à choisir)
+A;A-DR1.1;drain_perfore;13.24;privé;geotextile;géotextile filtrant anticontaminant (si enrobage granulaire);21.3;m2;ESTIMEE (+15 % recouvrements)
+A;A-DR1.1;drain_perfore;13.24;privé;grillage;grillage avertisseur (vert EP);13.2;m;CALCULEE
+A;A-DR1.2;drain_perfore;13.24;privé;canalisation;drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider;13.9;m;CALCULEE (+5 % chutes)
+A;A-DR1.2;drain_perfore;13.24;privé;fouille;tranchée l=0.40 m, prof. moy. 0.62 m;3.28;m3;CALCULEE (TN LiDAR ±0,15 m)
+A;A-DR1.2;drain_perfore;13.24;privé;granulat;gravier roulé 10/20 lavé (enrobage drain) — si drain avec granulat;1.59;m3;ESTIMEE (mode de pose à choisir)
+A;A-DR1.2;drain_perfore;13.24;privé;geotextile;géotextile filtrant anticontaminant (si enrobage granulaire);21.3;m2;ESTIMEE (+15 % recouvrements)
+A;A-DR1.2;drain_perfore;13.24;privé;grillage;grillage avertisseur (vert EP);13.2;m;CALCULEE
+A;A-CP1;collecteur_prive;11.74;privé;canalisation;PVC assainissement Ø100 plein, joints élastomère;12.3;m;CALCULEE (+5 % chutes)
+A;A-CP1;collecteur_prive;11.74;privé;fouille;tranchée l=0.40 m, prof. moy. 0.74 m;3.46;m3;CALCULEE (TN LiDAR ±0,15 m)
+A;A-CP1;collecteur_prive;11.74;privé;lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;1.41;m3;CALCULEE
+A;A-CP1;collecteur_prive;11.74;privé;grillage;grillage avertisseur (vert EP);11.7;m;CALCULEE
+A;A-CP2;collecteur_prive;20.71;privé;canalisation;PVC assainissement Ø100 plein, joints élastomère;21.7;m;CALCULEE (+5 % chutes)
+A;A-CP2;collecteur_prive;20.71;privé;fouille;tranchée l=0.40 m, prof. moy. 1.11 m;9.21;m3;CALCULEE (TN LiDAR ±0,15 m)
+A;A-CP2;collecteur_prive;20.71;privé;lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;2.49;m3;CALCULEE
+A;A-CP2;collecteur_prive;20.71;privé;grillage;grillage avertisseur (vert EP);20.7;m;CALCULEE
+A;A-CP3;collecteur_prive;1.3;public (SAGe);canalisation;PVC assainissement Ø100 plein, joints élastomère;1.4;m;CALCULEE (+5 % chutes)
+A;A-CP3;collecteur_prive;1.3;public (SAGe);fouille;tranchée l=0.40 m, prof. moy. 1.40 m;0.73;m3;CALCULEE (TN LiDAR ±0,15 m)
+A;A-CP3;collecteur_prive;1.3;public (SAGe);lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;0.16;m3;CALCULEE
+A;A-CP3;collecteur_prive;1.3;public (SAGe);grillage;grillage avertisseur (vert EP);1.3;m;CALCULEE
+A;A-BR1;branchement_public;4.26;public (SAGe);canalisation;PVC SN16 Ø160 emboîtement non collé — réalisé par le SAGe;4.5;m;CALCULEE (+5 % chutes)
+A;A-BR1;branchement_public;4.26;public (SAGe);fouille;tranchée l=0.40 m, prof. moy. 1.41 m;2.4;m3;CALCULEE (TN LiDAR ±0,15 m)
+A;A-BR1;branchement_public;4.26;public (SAGe);lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;0.61;m3;CALCULEE
+A;A-BR1;branchement_public;4.26;public (SAGe);grillage;grillage avertisseur (vert EP);4.3;m;CALCULEE
+A;A-RC1;regard_curage_amont;;privé;ouvrage;regard de curage Ø315 PP + tampon (bouchon de tête drain);1;u;CALCULEE
+A;A-RC2;regard_curage;;privé;ouvrage;regard de curage Ø315 PP + tampon;1;u;CALCULEE
+A;A-R1;regard_collecte_decantation;;privé;ouvrage;regard de collecte/décantation Ø315 fond étanche, décantation 0,30 m;1;u;CALCULEE
+A;A-R3;regard_visite;;privé;ouvrage;regard de visite Ø315 PP à fond préformé;1;u;CALCULEE
+A;A-R2;regard_jonction_anti_refoulement;;privé;ouvrage;regard de jonction Ø315/400 avec clapet anti-retour visitable (NF EN 13564-1) — séparé des EP toiture;1;u;CALCULEE
+A;A-BB;boite_branchement_public;;public (SAGe);ouvrage;boîte de branchement EP Ø100/Ø160 PVC CR4 min. (SAGe, domaine public);0;u;A_VERIFIER (existant présumé)
+A;A-MS1;mesure_surface;;privé;reprofilage;reprofilage du TN en pente >= 3 % vers l'extérieur sur 2 m autour des façades (terre végétale);140.5;m2;CALCULEE (emprise propriété présumée)
+A;A-MS2;mesure_surface;;privé;gouttieres;contrôle/étanchéité descentes EP, raccord à un collecteur EP distinct (positions À RELEVER);1;forfait;A_VERIFIER
+B;B-DR1.1;drain_perfore;13.24;privé;canalisation;drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider;13.9;m;CALCULEE (+5 % chutes)
+B;B-DR1.1;drain_perfore;13.24;privé;fouille;tranchée l=0.40 m, prof. moy. 0.61 m;3.23;m3;CALCULEE (TN LiDAR ±0,15 m)
+B;B-DR1.1;drain_perfore;13.24;privé;granulat;gravier roulé 10/20 lavé (enrobage drain) — si drain avec granulat;1.59;m3;ESTIMEE (mode de pose à choisir)
+B;B-DR1.1;drain_perfore;13.24;privé;geotextile;géotextile filtrant anticontaminant (si enrobage granulaire);21.3;m2;ESTIMEE (+15 % recouvrements)
+B;B-DR1.1;drain_perfore;13.24;privé;grillage;grillage avertisseur (vert EP);13.2;m;CALCULEE
+B;B-DR1.2;drain_perfore;13.24;privé;canalisation;drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider;13.9;m;CALCULEE (+5 % chutes)
+B;B-DR1.2;drain_perfore;13.24;privé;fouille;tranchée l=0.40 m, prof. moy. 0.62 m;3.28;m3;CALCULEE (TN LiDAR ±0,15 m)
+B;B-DR1.2;drain_perfore;13.24;privé;granulat;gravier roulé 10/20 lavé (enrobage drain) — si drain avec granulat;1.59;m3;ESTIMEE (mode de pose à choisir)
+B;B-DR1.2;drain_perfore;13.24;privé;geotextile;géotextile filtrant anticontaminant (si enrobage granulaire);21.3;m2;ESTIMEE (+15 % recouvrements)
+B;B-DR1.2;drain_perfore;13.24;privé;grillage;grillage avertisseur (vert EP);13.2;m;CALCULEE
+B;B-CP1;collecteur_prive;11.74;privé;canalisation;PVC assainissement Ø100 plein, joints élastomère;12.3;m;CALCULEE (+5 % chutes)
+B;B-CP1;collecteur_prive;11.74;privé;fouille;tranchée l=0.40 m, prof. moy. 0.74 m;3.46;m3;CALCULEE (TN LiDAR ±0,15 m)
+B;B-CP1;collecteur_prive;11.74;privé;lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;1.41;m3;CALCULEE
+B;B-CP1;collecteur_prive;11.74;privé;grillage;grillage avertisseur (vert EP);11.7;m;CALCULEE
+B;B-CP2;collecteur_prive;20.71;privé;canalisation;PVC assainissement Ø100 plein, joints élastomère;21.7;m;CALCULEE (+5 % chutes)
+B;B-CP2;collecteur_prive;20.71;privé;fouille;tranchée l=0.40 m, prof. moy. 1.11 m;9.21;m3;CALCULEE (TN LiDAR ±0,15 m)
+B;B-CP2;collecteur_prive;20.71;privé;lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;2.49;m3;CALCULEE
+B;B-CP2;collecteur_prive;20.71;privé;grillage;grillage avertisseur (vert EP);20.7;m;CALCULEE
+B;B-CP3;collecteur_prive;1.3;public (SAGe);canalisation;PVC assainissement Ø100 plein, joints élastomère;1.4;m;CALCULEE (+5 % chutes)
+B;B-CP3;collecteur_prive;1.3;public (SAGe);fouille;tranchée l=0.40 m, prof. moy. 1.40 m;0.73;m3;CALCULEE (TN LiDAR ±0,15 m)
+B;B-CP3;collecteur_prive;1.3;public (SAGe);lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;0.16;m3;CALCULEE
+B;B-CP3;collecteur_prive;1.3;public (SAGe);grillage;grillage avertisseur (vert EP);1.3;m;CALCULEE
+B;B-BR1;branchement_public;4.26;public (SAGe);canalisation;PVC SN16 Ø160 emboîtement non collé — réalisé par le SAGe;4.5;m;CALCULEE (+5 % chutes)
+B;B-BR1;branchement_public;4.26;public (SAGe);fouille;tranchée l=0.40 m, prof. moy. 1.41 m;2.4;m3;CALCULEE (TN LiDAR ±0,15 m)
+B;B-BR1;branchement_public;4.26;public (SAGe);lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;0.61;m3;CALCULEE
+B;B-BR1;branchement_public;4.26;public (SAGe);grillage;grillage avertisseur (vert EP);4.3;m;CALCULEE
+B;B-RC1;regard_curage_amont;;privé;ouvrage;regard de curage Ø315 PP + tampon (bouchon de tête drain);1;u;CALCULEE
+B;B-RC2;regard_curage;;privé;ouvrage;regard de curage Ø315 PP + tampon;1;u;CALCULEE
+B;B-R1;regard_collecte_decantation;;privé;ouvrage;regard de collecte/décantation Ø315 fond étanche, décantation 0,30 m;1;u;CALCULEE
+B;B-R3;regard_visite;;privé;ouvrage;regard de visite Ø315 PP à fond préformé;1;u;CALCULEE
+B;B-R2;regard_jonction_anti_refoulement;;privé;ouvrage;regard de jonction Ø315/400 avec clapet anti-retour visitable (NF EN 13564-1) — séparé des EP toiture;1;u;CALCULEE
+B;B-BB;boite_branchement_public;;public (SAGe);ouvrage;boîte de branchement EP Ø100/Ø160 PVC CR4 min. (SAGe, domaine public);1;u;CALCULEE
+B;B-MS1;mesure_surface;;privé;reprofilage;reprofilage du TN en pente >= 3 % vers l'extérieur sur 2 m autour des façades (terre végétale);140.5;m2;CALCULEE (emprise propriété présumée)
+B;B-MS2;mesure_surface;;privé;gouttieres;contrôle/étanchéité descentes EP, raccord à un collecteur EP distinct (positions À RELEVER);1;forfait;A_VERIFIER
+C;C-DR1.1;drain_perfore;13.24;privé;canalisation;drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider;13.9;m;CALCULEE (+5 % chutes)
+C;C-DR1.1;drain_perfore;13.24;privé;fouille;tranchée l=0.40 m, prof. moy. 0.46 m;2.44;m3;CALCULEE (TN LiDAR ±0,15 m)
+C;C-DR1.1;drain_perfore;13.24;privé;granulat;gravier roulé 10/20 lavé (enrobage drain) — si drain avec granulat;1.59;m3;ESTIMEE (mode de pose à choisir)
+C;C-DR1.1;drain_perfore;13.24;privé;geotextile;géotextile filtrant anticontaminant (si enrobage granulaire);21.3;m2;ESTIMEE (+15 % recouvrements)
+C;C-DR1.1;drain_perfore;13.24;privé;grillage;grillage avertisseur (vert EP);13.2;m;CALCULEE
+C;C-DR1.2;drain_perfore;13.24;privé;canalisation;drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider;13.9;m;CALCULEE (+5 % chutes)
+C;C-DR1.2;drain_perfore;13.24;privé;fouille;tranchée l=0.40 m, prof. moy. 0.47 m;2.48;m3;CALCULEE (TN LiDAR ±0,15 m)
+C;C-DR1.2;drain_perfore;13.24;privé;granulat;gravier roulé 10/20 lavé (enrobage drain) — si drain avec granulat;1.59;m3;ESTIMEE (mode de pose à choisir)
+C;C-DR1.2;drain_perfore;13.24;privé;geotextile;géotextile filtrant anticontaminant (si enrobage granulaire);21.3;m2;ESTIMEE (+15 % recouvrements)
+C;C-DR1.2;drain_perfore;13.24;privé;grillage;grillage avertisseur (vert EP);13.2;m;CALCULEE
+C;C-RF1;refoulement;11.74;privé;canalisation;PE100 Ø40 PN10 (refoulement), clapet en sortie de pompe;12.3;m;CALCULEE (+5 % chutes)
+C;C-RF1;refoulement;11.74;privé;fouille;tranchée l=0.40 m, prof. moy. 0.60 m;2.82;m3;CALCULEE (TN LiDAR ±0,15 m)
+C;C-RF1;refoulement;11.74;privé;grillage;grillage avertisseur (vert EP);11.7;m;CALCULEE
+C;C-RF2;refoulement;20.71;privé;canalisation;PE100 Ø40 PN10 (refoulement), clapet en sortie de pompe;21.7;m;CALCULEE (+5 % chutes)
+C;C-RF2;refoulement;20.71;privé;fouille;tranchée l=0.40 m, prof. moy. 0.60 m;4.97;m3;CALCULEE (TN LiDAR ±0,15 m)
+C;C-RF2;refoulement;20.71;privé;grillage;grillage avertisseur (vert EP);20.7;m;CALCULEE
+C;C-CP3;collecteur_prive;1.3;privé;canalisation;PVC assainissement Ø100 plein, joints élastomère;1.4;m;CALCULEE (+5 % chutes)
+C;C-CP3;collecteur_prive;1.3;privé;fouille;tranchée l=0.40 m, prof. moy. 1.06 m;0.55;m3;CALCULEE (TN LiDAR ±0,15 m)
+C;C-CP3;collecteur_prive;1.3;privé;lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;0.16;m3;CALCULEE
+C;C-CP3;collecteur_prive;1.3;privé;grillage;grillage avertisseur (vert EP);1.3;m;CALCULEE
+C;C-BR1;branchement_public;4.26;public (SAGe);canalisation;PVC SN16 Ø160 emboîtement non collé — réalisé par le SAGe;4.5;m;CALCULEE (+5 % chutes)
+C;C-BR1;branchement_public;4.26;public (SAGe);fouille;tranchée l=0.40 m, prof. moy. 1.07 m;1.83;m3;CALCULEE (TN LiDAR ±0,15 m)
+C;C-BR1;branchement_public;4.26;public (SAGe);lit_pose;sable/gravillon 4/6 lit de pose + enrobage 0,10 m;0.61;m3;CALCULEE
+C;C-BR1;branchement_public;4.26;public (SAGe);grillage;grillage avertisseur (vert EP);4.3;m;CALCULEE
+C;C-RC1;regard_curage_amont;;privé;ouvrage;regard de curage Ø315 PP + tampon (bouchon de tête drain);1;u;CALCULEE
+C;C-RC2;regard_curage;;privé;ouvrage;regard de curage Ø315 PP + tampon;1;u;CALCULEE
+C;C-R1;puisard_relevage;;privé;ouvrage;puisard tampon Ø800 + pompe vide-cave/relevage EP, flotteur, alarme niveau haut;1;u;CALCULEE
+C;C-R3;regard_visite;;privé;ouvrage;regard de visite Ø315 PP à fond préformé;1;u;CALCULEE
+C;C-R2;regard_jonction_anti_refoulement;;privé;ouvrage;regard de jonction Ø315/400 avec clapet anti-retour visitable (NF EN 13564-1) — séparé des EP toiture;1;u;CALCULEE
+C;C-BB;boite_branchement_public;;public (SAGe);ouvrage;boîte de branchement EP Ø100/Ø160 PVC CR4 min. (SAGe, domaine public);1;u;CALCULEE
+C;C-MS1;mesure_surface;;privé;reprofilage;reprofilage du TN en pente >= 3 % vers l'extérieur sur 2 m autour des façades (terre végétale);140.5;m2;CALCULEE (emprise propriété présumée)
+C;C-MS2;mesure_surface;;privé;gouttieres;contrôle/étanchéité descentes EP, raccord à un collecteur EP distinct (positions À RELEVER);1;forfait;A_VERIFIER

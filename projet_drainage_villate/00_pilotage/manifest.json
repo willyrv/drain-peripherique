@@ -1,0 +1,1614 @@
+{
+ "projet": "Drainage périphérique — 91 av. des Platanes, Villate",
+ "revision": "AVP-0.1",
+ "date": "2026-12-20",
+ "statut": "AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA",
+ "nb_fichiers": 321,
+ "fichiers": [
+  {
+   "fichier": "00_pilotage/assumptions.csv",
+   "octets": 5221,
+   "sha256": "f91876cc88ea0f6ebb82f953123aa3f0e44b9e405efc9328217fc70e1f849478"
+  },
+  {
+   "fichier": "00_pilotage/decision_log.md",
+   "octets": 3287,
+   "sha256": "0e45aac0134e15135c0be43f1ccf1452fe990f7bf3b6f26429d4734d3364c67a"
+  },
+  {
+   "fichier": "00_pilotage/generer_pilotage.py",
+   "octets": 8145,
+   "sha256": "308906658a8c3f16398d6f6a246bd6c2acfc05ec571de2fa2578a5572e5882b5"
+  },
+  {
+   "fichier": "00_pilotage/inventaire_sources.csv",
+   "octets": 20780,
+   "sha256": "db4a1f27648f0465864ade3624429ad2d4ac7dbf49a90d3eec81cd3eb915f380"
+  },
+  {
+   "fichier": "00_pilotage/manifest.json",
+   "octets": 56833,
+   "sha256": "7028e1f8abffb3d4e265afff6ac2ffe10c3808eb84ef3a656ae1433f6fd24703"
+  },
+  {
+   "fichier": "00_pilotage/questions_et_validations.md",
+   "octets": 2396,
+   "sha256": "1a6ba481c8ad5bfcf25ee68ff0a1c97c0ecbfe9f926bf00821a9e8afa27fb4c9"
+  },
+  {
+   "fichier": "00_pilotage/registre_risques.md",
+   "octets": 1918,
+   "sha256": "e6c6fbc165cbd2d5427a869eba2c43b380939100a5c8a015540e6076b308b284"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/ATE_Manuel_pose_Batifibre.pdf",
+   "octets": 3752618,
+   "sha256": "95f5c6b31a5887158bfc48f2e38e33210c7900121931375e48154c4e173788df"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/Muretain_Formulaire_permission_voirie.pdf",
+   "octets": 125082,
+   "sha256": "1e9d630320575f71953d4589f46687b02b208aa746ebf156212e95c178fe936d"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/Muretain_Reglement_voirie.pdf",
+   "octets": 5135554,
+   "sha256": "c11c03960e3c01f7dfb37529d58d2dd117fafdb4598fed6947928067515dc326"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/PLU_Villate_Annexe_pluviale_et_plan.pdf",
+   "octets": 5050779,
+   "sha256": "01da877a825c3cdff8e1b641ccb7f1ce7330cebddd62f19c7bd744a7de6867d2"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/PLU_Villate_Plan_zonage.pdf",
+   "octets": 9826713,
+   "sha256": "b43bff5265d5e04e4e157dd729ab072c0cf7bf6e06f622d338bdb4a82bb8ad21"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/PLU_Villate_Reglement.pdf",
+   "octets": 2119563,
+   "sha256": "f096202ccffe24f2cb524ebf083f0b95b69de48b55d01286b52b0b79ea05c1cd"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/PPR_Reglement_2008_cantons.pdf",
+   "octets": 3723603,
+   "sha256": "8dfce2dfcd7001099df1d3c1fa31017d1dd58e37ca6ac21a8f6356ac3742362d"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/PPR_Secheresse_Villate.pdf",
+   "octets": 6583028,
+   "sha256": "de7986562e75d990090a532c0b8c1e0952dca77d158d8e4f598796065ab04a50"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/Proposition_drain_peripherique_Villate.md",
+   "octets": 15345,
+   "sha256": "32d0b2930bdfe1a0b23ea6f0ca7cd68231d084be9856bffe2cfdc4aab1585fd4"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/Reglement_Assainissement_SAGe.pdf",
+   "octets": 1847536,
+   "sha256": "8a4359151c0ab344f7bb5502d7e8dc0207c9836ecfbb1ef3b741d448958cd089"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/SAGe_Cahier_prescriptions_techniques_EP.pdf",
+   "octets": 4586184,
+   "sha256": "43804f710cd2b07b92b492b4e090b9078a0ce0cfa7cbb8bdc75bd3369de5aae3"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/SAGe_Demande_raccordement_EP.pdf",
+   "octets": 2590308,
+   "sha256": "e57e291129f98b976934e326181bfee378796054a81b7534f5257220693e2cef"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/SAGe_Notice_raccordement.pdf",
+   "octets": 1964650,
+   "sha256": "a74ad5b15982aad3031e398a3881387d51b4dd49f31a524d83c82091757c972c"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/address.json",
+   "octets": 612,
+   "sha256": "b8c412b2037ef25cc6d25a1b3a0b017ab7381a931dbb7d0587ab758be5091339"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/parcelle.json",
+   "octets": 774,
+   "sha256": "4d31369190a6803c89d157364adcb1b305cede6ec508578b94700db45fdca649"
+  },
+  {
+   "fichier": "01_donnees_sources/documents/zonage.json",
+   "octets": 10453,
+   "sha256": "50e3c780e97efa60da0e53617e1b969123ba52041dcb2fe7612e78e0f84e72d0"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_batiment.geojson",
+   "octets": 142789,
+   "sha256": "82c16984d86a49efff168728949ca4370c70bf4b1960e7b47949a04c8b15ea23"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_batiment.geojson.metadata.json",
+   "octets": 824,
+   "sha256": "5df9c68b658aa0dfbe820e040743192a887abeed229f86d50c24ac8794aa774f"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_construction_surfacique.geojson",
+   "octets": 160,
+   "sha256": "b62a52e234c486857c3c387a21f0f857a198cb82dfcb234efb658f6d8034839d"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_construction_surfacique.geojson.metadata.json",
+   "octets": 874,
+   "sha256": "cac3d63990874ae18babe47568cc92c6c79ab3a2628bb52ccf782400e77a7d69"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_haie.geojson",
+   "octets": 2610,
+   "sha256": "eeb2812ee9ce3ebf40209b2dc73a2f64014f43b22a6fca81010e802ab735b0ae"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_haie.geojson.metadata.json",
+   "octets": 797,
+   "sha256": "a887b14755a4d574c062c00dd5a312e227bc926d8fffd44b1e2c2d70cc8a4c64"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_troncon_de_route.geojson",
+   "octets": 83082,
+   "sha256": "beac669a8ce3decbbe285707d57c2cdd1155326556da04312a5729ae9ae2d264"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_troncon_de_route.geojson.metadata.json",
+   "octets": 847,
+   "sha256": "0c0770d81edea6e999c6965ffeff6e8990e420ba591d2ce7625929aadd6a2bb9"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_troncon_hydrographique.geojson",
+   "octets": 5292,
+   "sha256": "a008e2efc3285c459372c919f59e86f618a7222207eeb9450e0053da07da5fc2"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_troncon_hydrographique.geojson.metadata.json",
+   "octets": 879,
+   "sha256": "701c16847ecc8e28d80feac9594ca1a6366f7c6ae9dbc32a675612163ca83004"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_zone_de_vegetation.geojson",
+   "octets": 10429,
+   "sha256": "050bb5b0d7a4786090bd8c9ce01d7bd09dc44438304a77b2dec9a925f2651d43"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/bdtopo_zone_de_vegetation.geojson.metadata.json",
+   "octets": 846,
+   "sha256": "29d6c300eb0e8c4a61c41baab169f14a48827484208e9d0ab5969e63c979fe2b"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/graphe_mosaiquage_bdortho.geojson",
+   "octets": 7589096,
+   "sha256": "e341ecc4d7db70a675b210d6294dcde97f33b01d51fc1fc0a4139325b09d9cd0"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/graphe_mosaiquage_bdortho.geojson.metadata.json",
+   "octets": 945,
+   "sha256": "2eb696f331b9c06c514e744eff9f4ebad72bebc99c8c4130fdd873335c3c7641"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mns_lidarhd_0m50.tif",
+   "octets": 467429,
+   "sha256": "b887f194912498b07553db507cf6470152c975538dcb8a3e4079688ed9f3898b"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mns_lidarhd_0m50.tif.metadata.json",
+   "octets": 1001,
+   "sha256": "c4304182195c529f75c1605532d865983d3a430bfaea690a5c3fd64b670fe46c"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mnt_lidarhd_0m50.tif",
+   "octets": 417077,
+   "sha256": "00dc28506841401f338d3c6355b663617d93441a307bbaa81211b82bf8818746"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mnt_lidarhd_0m50.tif.metadata.json",
+   "octets": 974,
+   "sha256": "15d461fc029ee12c935c48f7f358fecd559a0aac2c3121a4661777c177a0bb3c"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mnt_rgealti_1m.tif",
+   "octets": 12021,
+   "sha256": "7b4dddcda50309ab04efaaed76edc99225a68c33c853cae53cfac3ef7cca6689"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mnt_rgealti_1m.tif.metadata.json",
+   "octets": 922,
+   "sha256": "6a3738e3d99b8dc0841285b5541122feda28b94529b68e6a6841cdc6adeca610"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mnt_rgealti_contexte_2m.tif",
+   "octets": 195256,
+   "sha256": "2111d25e7c52ec65fde8098023a5f253481852bbbb5b6eda1287b0d9d0d844ab"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/mnt_rgealti_contexte_2m.tif.metadata.json",
+   "octets": 935,
+   "sha256": "91ca9e326fb6142395fa2fc24fd7a4dafaa6083bdae58426b2c899d8f5e53ae5"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_1950_1965_detail.tif",
+   "octets": 640537,
+   "sha256": "63f21a3fde745e924aab8885de4d2390bd15b48e46c2389990b899b9ea44be2c"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_1950_1965_detail.tif.metadata.json",
+   "octets": 810,
+   "sha256": "f0ded2a295efdf5bf80cef5b0843277f5ae6cb5a308305250c0fbe8f904361cb"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_2000_2005_detail.tif",
+   "octets": 480523,
+   "sha256": "5fc40636c5f6ab104fcd49d51c3eb40dbf40a1f9e05865bef5ff53d3b2242463"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_2000_2005_detail.tif.metadata.json",
+   "octets": 802,
+   "sha256": "cc75951e19c07ca565e097bdb1940740b285b78c75b3b0b26c8592c3db58930c"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_bdortho_detail_0m20.tif",
+   "octets": 3000523,
+   "sha256": "7f19cc77ef9c879ca19383191d89e7d8ca982fd4bf7f4c8a8afde3d2433abb46"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_bdortho_detail_0m20.tif.metadata.json",
+   "octets": 790,
+   "sha256": "86d0a0783424b642ae349642d219618b9c58506ee33cd4fdc3789eb1f2abc952"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_contexte_0m50.tif",
+   "octets": 9720523,
+   "sha256": "03f4cb633051f88ce67c5f57b83bf6f1c58e9bee7bb5dd0da83a234f44e553ab"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_contexte_0m50.tif.metadata.json",
+   "octets": 750,
+   "sha256": "c5fbe46326bb6274609b328cd61dcd6bc2a0e752269be33959d208bf864042fd"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_hr_detail_0m10.tif",
+   "octets": 12000523,
+   "sha256": "9c07a4fb14ac4f51604b3a5f6695c965b68b9631f61072eb4f1ed943487c3ed2"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/ortho_hr_detail_0m10.tif.metadata.json",
+   "octets": 848,
+   "sha256": "a2953159786224d8a7c69a3fcfc15284ef4656373dd6d5e540ca15fdebe19b3e"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_batiment.geojson",
+   "octets": 52146,
+   "sha256": "eae7b73cbb144c126a1d4a041b208e10e516a5526c713e17df5db2395511e28e"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_batiment.geojson.metadata.json",
+   "octets": 876,
+   "sha256": "4ba1ccf552fd7f1abf960b932a93220091a2b1e5bfee59ece6692e405049cb11"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_batiment_contexte.geojson",
+   "octets": 124957,
+   "sha256": "0639b1f6f315222565b36010dac4ff6761b6d8b450e4919126e82fbd60706d64"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_borne_limite_propriete.geojson",
+   "octets": 11160,
+   "sha256": "7936c6f41892a1958d8cbf71fbf84f2ce75968f198e4aad078ea6e4bcfec5d9f"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_borne_limite_propriete.geojson.metadata.json",
+   "octets": 916,
+   "sha256": "bcf3577c3ae8311a2a12286f2b7edfc608b47f4d0fb872280ff300f6d8400320"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_commune_villate.geojson",
+   "octets": 7375,
+   "sha256": "452ea67709ef631a5b65f2b8fc6c00d08486fd2b999d39eafdcd25933befdd62"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_parcelle.geojson",
+   "octets": 96422,
+   "sha256": "c7a63f0b8ecfdb2c68d07328b9f03a0f2010480d547ed9c293ff8193b084af1e"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/pci_parcelle.geojson.metadata.json",
+   "octets": 878,
+   "sha256": "8092f50c9e004efb66219d765ec1442a70a6b36e95166acfb2b8597cb9814b74"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/plan_ign_contexte.tif",
+   "octets": 2430523,
+   "sha256": "347410efb5ab92a32c7fa46a7fa213bee67db4877a6634deb324d0e15b799121"
+  },
+  {
+   "fichier": "01_donnees_sources/donnees_sig_brutes/plan_ign_contexte.tif.metadata.json",
+   "octets": 753,
+   "sha256": "7dd3b29c55a62f7fe2fd6c80327c2245a641638ccf937b627c0ec4d78e4e5b0e"
+  },
+  {
+   "fichier": "01_donnees_sources/photos_drone_originales/img_drone-001.jpg",
+   "octets": 1191113,
+   "sha256": "90bd75e62f47b3bc91a9575e8093b8c66fa9f915389be1297b6024765b637221"
+  },
+  {
+   "fichier": "01_donnees_sources/photos_drone_originales/img_drone-002.jpg",
+   "octets": 1197702,
+   "sha256": "63164f16cf9b6375f1feccd95bf42c6d97f243f482178424b380e5c6a69215fe"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/points_controle/plan_pluvial_residus_batiments.csv",
+   "octets": 8146,
+   "sha256": "030914ea79f816fe933219b323eb47229c8405d1e92abc4351d6ed1b3b2e53e9"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/points_controle/points_controle_drone.csv",
+   "octets": 48219,
+   "sha256": "5a5caab0cf5e62efbb72850427a80f7fe3812c295c828b6786175d8fba84e880"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/points_controle/points_controle_drone.geojson",
+   "octets": 157174,
+   "sha256": "284fbe4da5c7b09b49596b6444038b511acf69df46305ff79be8a2218cd14f15"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rapports/carte_residus.png",
+   "octets": 748995,
+   "sha256": "2eb6716375b70938f6f2f81dd150a0d565c1943c7f30e0e12ffd05a48014c9bf"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rapports/comparaison_avant_apres.png",
+   "octets": 1129436,
+   "sha256": "564be2123403d2e61ac45032405115069ee66aa3905866305ae1434d379d7d6b"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rapports/damier_drone_ortho.png",
+   "octets": 1081364,
+   "sha256": "5dce0d902b5a54372846d6e053bbdb229cf79e3722a3488f7561284ffb62cc5b"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rapports/histogramme_residus.png",
+   "octets": 19619,
+   "sha256": "ba344f5769de9280abdf1b2af7f02e3787a7f4457118ecfd4376a5d7dafe61cf"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rapports/rapport_recalage.html",
+   "octets": 3978371,
+   "sha256": "96ab4281f80566e2abefb997b530240b9eed48383a8a3a230c3daf06c1ff6acd"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rasters/annexe_pluviale_p1_raster_original.jpg",
+   "octets": 3562161,
+   "sha256": "6a9cfc7ee9eb8f73c50e50a9a3ac3989d69e873814fb318b701fed2aebe4f8c2"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rasters/annexe_pluviale_recalee_l93.tif",
+   "octets": 3510150,
+   "sha256": "446d6ce44b17cf38a67448c15094a964f817c1c2c56dd1a40c39f619ffba6c72"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rasters/drone_aligned_img_drone-001.tif",
+   "octets": 7101488,
+   "sha256": "36d3a2ee2ea65a3450c9674ca81fc4f88dac816b8b760f41e1041bcc0fae89ae"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rasters/drone_aligned_img_drone-002.tif",
+   "octets": 6241857,
+   "sha256": "a73b5431d08060ea4af048de11df8b6ff6d0e87e55c8bd50273421b0eb5d1c09"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/rasters/drone_orthomosaic_georef.tif",
+   "octets": 7359631,
+   "sha256": "059fbd1a1dcded1f00edbb303942a3ad8f2a3ca51f2fd10377d4b7ed86a9ed70"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/scripts/01_telecharger_donnees.py",
+   "octets": 7999,
+   "sha256": "8c75102cb71ff0b3322e646fa0de9ec3979016ed9866132ac204dce06bc273ad"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/scripts/02_recaler_plan_pluvial.py",
+   "octets": 9973,
+   "sha256": "96bbb5f981c9bf1749c9346014de18cf5128fcf76b4de0d0da766c9b92a3f24d"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/scripts/03_recaler_drone.py",
+   "octets": 15705,
+   "sha256": "b934a1958ab10ef4beb7db51ee6ffce83855f3ca9663e932e3bccbd29d075170"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/scripts/04_rapport_recalage.py",
+   "octets": 10902,
+   "sha256": "6f7aef85d07db794a9087b7c1de254684383ff62955d2ad0cd0b038030790a22"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/scripts/05_export_rasters_web.py",
+   "octets": 4250,
+   "sha256": "95d78ae384c85e07515bec37dc465a2e4474438f6ee4ab6b2346b7f87823d388"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/scripts/referentiel.py",
+   "octets": 317,
+   "sha256": "70af41de668084dc5743cd269dcd1b7a012f84998720a504b712c0adfc2fe57b"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/transformations/transformation_drone.json",
+   "octets": 3245,
+   "sha256": "63de17affddf90a85ad6d8b4354155f235f9bc6b7d62466026aa176644952953"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/transformations/transformation_plan_pluvial.json",
+   "octets": 1110,
+   "sha256": "223efabc5c8b3f8c1e986616dd310a5a040ca2106d9e6515cfa15c9e044cf322"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/vecteurs/projet_villate.gpkg",
+   "octets": 528384,
+   "sha256": "7093799bb89dc167a9eff1eb2badd078050d2864324e977a7f2d4fbe8e06926c"
+  },
+  {
+   "fichier": "02_sig_photogrammetrie/vecteurs/reseau_pluvial_plan_PLU_emprise_l93.geojson",
+   "octets": 161235,
+   "sha256": "576443d2cae3cee2e2412269348f4bb5f2705397be917567e9c602dc22aeb4e7"
+  },
+  {
+   "fichier": "03_freecad/Drainage_Villate.20261220-214551.FCBak",
+   "octets": 1301742,
+   "sha256": "f464b3bd0feb03742efe0a9cab1b6842ff39b022c3e669c80d29450d92b6bf24"
+  },
+  {
+   "fichier": "03_freecad/Drainage_Villate.20261220-214635.FCBak",
+   "octets": 1301752,
+   "sha256": "66bba37d97e7f4c8dc61e4e2b0373fba97c0773aa7271fb491d5fb653de0a4ec"
+  },
+  {
+   "fichier": "03_freecad/Drainage_Villate.FCStd",
+   "octets": 1301749,
+   "sha256": "0ae4b44aeb6bc1487269211cb3a8991b32aacfe9721b163f73b6cdd998c55097"
+  },
+  {
+   "fichier": "03_freecad/exports/Drainage_Villate.glb",
+   "octets": 1077896,
+   "sha256": "6ebc78ebf75308aada3a41a2daa652e4614b867552fe76eb5ff8875c6600f9b5"
+  },
+  {
+   "fichier": "03_freecad/exports/Drainage_Villate.step",
+   "octets": 378760,
+   "sha256": "2934eb20d42bc2d8534df9d0cbde39bf49f029dbe13fed5a6a8b50a377b85f38"
+  },
+  {
+   "fichier": "03_freecad/exports/P03_A_TechDraw_vue_plan.dxf",
+   "octets": 10505,
+   "sha256": "f9ba74d2cb9fc58e77745dfa3f2e41b769025da7402216d5f814a58e03402bff"
+  },
+  {
+   "fichier": "03_freecad/exports/P03_B_TechDraw_vue_plan.dxf",
+   "octets": 10505,
+   "sha256": "ddf6cb9d2aa4d47aa2f2602dbb299243b99bf60d6e0964fca1904d1b791a5327"
+  },
+  {
+   "fichier": "03_freecad/exports/P03_C_TechDraw_vue_plan.dxf",
+   "octets": 10505,
+   "sha256": "1074a91435520018df95e0c1b126b6c4bf0bb4ae335599eea2d5957f3993a7ba"
+  },
+  {
+   "fichier": "03_freecad/exports/maillages_objets.json",
+   "octets": 2810037,
+   "sha256": "b9b86d0243987ad76d4b2a3c79b4d33ae1873f1fe72258966da03b276fae763e"
+  },
+  {
+   "fichier": "03_freecad/exports/rapport_generation.json",
+   "octets": 398,
+   "sha256": "d15efd776d47aeb715061a0b44f5d0d023ca9cbac030273b684ce05887b74477"
+  },
+  {
+   "fichier": "03_freecad/generation/convertir_glb.py",
+   "octets": 2822,
+   "sha256": "39832d8747f2a5e5740adfa5059595cea140c81f78fe955cfcc5c7fc6c431521"
+  },
+  {
+   "fichier": "03_freecad/generation/exporter_techdraw_pdf.py",
+   "octets": 1015,
+   "sha256": "0ff6d16e3990adf67c38f5aae4a62a0e3fd56697674a7dc3b537f70cb586bf94"
+  },
+  {
+   "fichier": "03_freecad/generation/generer_maquette.py",
+   "octets": 18011,
+   "sha256": "340ec4a32994e3eca3cb12b5c9f0bfe1ff84ce5279e535f5aa8e91b2ef0c7244"
+  },
+  {
+   "fichier": "03_freecad/generation/regenerer_donnees.py",
+   "octets": 458,
+   "sha256": "8628050d54799183fe463260397e13717805e6eeaa8f044a02dba461a21de2fb"
+  },
+  {
+   "fichier": "03_freecad/parametres/modele_donnees.json",
+   "octets": 235447,
+   "sha256": "b852be02ef5371e116770c39256021805cbf73749483ade2a5cc41bef10b2975"
+  },
+  {
+   "fichier": "03_freecad/parametres/parametres_projet.csv",
+   "octets": 4052,
+   "sha256": "340ecbee23c22fbddfffcfec8f1fb37224b3a48361e2b7d7a4addc5a50c692d5"
+  },
+  {
+   "fichier": "04_plans/P01_Situation.pdf",
+   "octets": 1956606,
+   "sha256": "5f02fdabc0127dc08489ba3ba2f04a23b49bd6b9590c4c1e090fdd0aabdbd73f"
+  },
+  {
+   "fichier": "04_plans/P02_Masse_Existant.pdf",
+   "octets": 681902,
+   "sha256": "93817a46ab36920aa2b822d8ba8a5e07e051e14cab7fe8baafffb0ade4fab1c7"
+  },
+  {
+   "fichier": "04_plans/P03_Masse_Projet_A.pdf",
+   "octets": 685006,
+   "sha256": "5a9e04e8145c876a26a15c1b9a22e077651f0ec606df9fa3dbfc7018d87b4759"
+  },
+  {
+   "fichier": "04_plans/P03_Masse_Projet_B.pdf",
+   "octets": 685049,
+   "sha256": "2ffaf7613be89dabdbe299ee113a893a58cb7d0bae7ce670e05f9c6b21b8b159"
+  },
+  {
+   "fichier": "04_plans/P03_Masse_Projet_C.pdf",
+   "octets": 685845,
+   "sha256": "8d00bddc247153a38260221a1ae2c3f3f13515878df619ef683f2698556bbacd"
+  },
+  {
+   "fichier": "04_plans/P04_Nivellement.pdf",
+   "octets": 115531,
+   "sha256": "6efd4884bf4b37f693c92da283b4ca4e60034264366aa8b252d8295003a850ee"
+  },
+  {
+   "fichier": "04_plans/P05_Profils_AB.pdf",
+   "octets": 66807,
+   "sha256": "ed2f56db3e0db205dc597aee8d07a47d04d0d1200f8118a89919d11ca334995e"
+  },
+  {
+   "fichier": "04_plans/P05_Profils_C.pdf",
+   "octets": 65435,
+   "sha256": "4f756373fbf8146c1d1ecf14207fb62fb851f079d0c179ee026edaa4dbc96cb3"
+  },
+  {
+   "fichier": "04_plans/P06_Coupes_1_Facade_NO.pdf",
+   "octets": 76195,
+   "sha256": "5e9bc931e75167eb4259cbb5f8652bdb11c9e429522978b6720fd493f2763edf"
+  },
+  {
+   "fichier": "04_plans/P06_Coupes_2_Limite_Branchement.pdf",
+   "octets": 58495,
+   "sha256": "91f5971e1e7f5c9e2f863254d5a8166ba153ce3344f9c0d2850d4ec36cd9a530"
+  },
+  {
+   "fichier": "04_plans/P07_Details_Regards.pdf",
+   "octets": 68762,
+   "sha256": "18f25788e95cf6b596cb081c4091f64bad9538c4792fd98698019baef36b5e07"
+  },
+  {
+   "fichier": "04_plans/P08_Reseaux_Contraintes.pdf",
+   "octets": 679721,
+   "sha256": "db770fe3d251563a1b91b07c0e87a2c2d80dc70da4bd1b206ff122f7a994936b"
+  },
+  {
+   "fichier": "04_plans/P09_Phasage_Metres.pdf",
+   "octets": 366260,
+   "sha256": "d7e991649cf1edac2bb56b2ce468e1a225512af3f30d79b48612b778968ec8bf"
+  },
+  {
+   "fichier": "04_plans/generer_plans.py",
+   "octets": 47078,
+   "sha256": "adca63748a4d58e9bcfc0e3af8359742763eabb4b5af917a00aea73cc971f667"
+  },
+  {
+   "fichier": "04_plans/index_plans.json",
+   "octets": 2860,
+   "sha256": "2c4de8352a3730d0c4562fdba78cd350a3969a6aafde1b84b55a2ff89ca86acd"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P01_Situation.svg",
+   "octets": 3118775,
+   "sha256": "21f6dc914ffbb5dd569b44d298fc8c3d8e67ae22ca55f7157e1450d9092201df"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P02_Masse_Existant.svg",
+   "octets": 970205,
+   "sha256": "a3fe81677fc4ddc828cccc6cf545117b004aa5450cd6fc1a450fdd71b825f932"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P03_Masse_Projet_A.svg",
+   "octets": 1022955,
+   "sha256": "73c6f0bcb03caa8e5db2338f9cfbb987921ab1b916f12ba616229800e960007e"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P03_Masse_Projet_B.svg",
+   "octets": 1021043,
+   "sha256": "500d330d3eb7856d1dcecf5d8a2d049664ab63d7bcf99f5c8744e3ebcca691b8"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P03_Masse_Projet_C.svg",
+   "octets": 1027859,
+   "sha256": "7adb1d0c401cbbc6842f9f439a9ba43bcfff16c19d88ffaafdc0c0033af912bb"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P04_Nivellement.svg",
+   "octets": 408243,
+   "sha256": "d8558c830f09328f99bab9bc498c3863b2dd8464b72a35bdb3c40e0ffe8da198"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P05_Profils_AB.svg",
+   "octets": 264646,
+   "sha256": "5b48efc29d4074ac0af01922b5542adb7fcdd8ed48452c24618ab8f557788980"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P05_Profils_C.svg",
+   "octets": 258963,
+   "sha256": "866db8d4ff01bb91c7b5defce440f53f4cad7c83f55119a553701bffc4017d23"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P06_Coupes_1_Facade_NO.svg",
+   "octets": 274699,
+   "sha256": "c33454bcb9f975d732d5aad478406274450091433a92ea6f978dbc9f9fd65bdb"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P06_Coupes_2_Limite_Branchement.svg",
+   "octets": 178145,
+   "sha256": "4086552b874835d5d732e8680b4474e6180ee019d0060890cee4b71d8031bd67"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P07_Details_Regards.svg",
+   "octets": 257025,
+   "sha256": "3b7435fb985b89dd1e56f5c8ae6ac19b995141364689140631c9a043ac36402f"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P08_Reseaux_Contraintes.svg",
+   "octets": 969006,
+   "sha256": "c28140a21f125a9ffb26bb27c7cbe9e958c487a992e47c695c0c7acda49cf51d"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/P09_Phasage_Metres.svg",
+   "octets": 697487,
+   "sha256": "aab4235dacf78ebde6b4de64b0c48487fffea61138890ac0307f0631ba7cc247"
+  },
+  {
+   "fichier": "04_plans/sources_vectorielles/masse_existant_et_variantes_L93.dxf",
+   "octets": 176745,
+   "sha256": "bfad56d8ed1a8da0d61ef9292150fc3308c188aa425a5f5c03451e776bcb83bb"
+  },
+  {
+   "fichier": "05_etudes/calculs_variantes.csv",
+   "octets": 3122,
+   "sha256": "6a259bdda8c314f747d6a822e88879be30374fdcc3d9cea11346ba7c12778574"
+  },
+  {
+   "fichier": "05_etudes/diagnostic_et_variantes.html",
+   "octets": 14791,
+   "sha256": "c735e84b6c96d915e5b5bc994314ac53f285b86a6a3df1112e4fffc3c51ed4a1"
+  },
+  {
+   "fichier": "05_etudes/diagnostic_et_variantes.md",
+   "octets": 10635,
+   "sha256": "49dd22182dea52c26450ce55d658d1844b9fa62252ced47577ccebcacaa5e701"
+  },
+  {
+   "fichier": "05_etudes/diagnostic_et_variantes.pdf",
+   "octets": 155124,
+   "sha256": "f569e0c1bb071af6739e4a5670223b4fae6c758287d1534c9e21b5e118aefad3"
+  },
+  {
+   "fichier": "05_etudes/dossier_avant_projet.html",
+   "octets": 1992463,
+   "sha256": "fcc2722b9ffb05b18c0151933d4a5adfdfa423c39cc15ad084309d9742c2ad57"
+  },
+  {
+   "fichier": "05_etudes/dossier_avant_projet.pdf",
+   "octets": 2205509,
+   "sha256": "b3b3ef2d53ad1ed98e08a1089a2508ff8abc0db7aeb11eb8e9e3c0af68e2b25e"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/LISEZMOI.md",
+   "octets": 252,
+   "sha256": "2575b34f736d4f4019dedcb90024c3bf55179383c0e7b097a24b2c9ae0ec18e7"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/P01_Situation.pdf",
+   "octets": 1956606,
+   "sha256": "5f02fdabc0127dc08489ba3ba2f04a23b49bd6b9590c4c1e090fdd0aabdbd73f"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/P03_Masse_Projet_B.pdf",
+   "octets": 685049,
+   "sha256": "2ffaf7613be89dabdbe299ee113a893a58cb7d0bae7ce670e05f9c6b21b8b159"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/P05_Profils_AB.pdf",
+   "octets": 66807,
+   "sha256": "ed2f56db3e0db205dc597aee8d07a47d04d0d1200f8118a89919d11ca334995e"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/P06_Coupes_2_Limite_Branchement.pdf",
+   "octets": 58495,
+   "sha256": "91f5971e1e7f5c9e2f863254d5a8166ba153ce3344f9c0d2850d4ec36cd9a530"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/lettre_demande_SAGe_BROUILLON.html",
+   "octets": 5382,
+   "sha256": "147e4cfa4058e595682effad1ce90ab9936304fb7ddc6b4dc23e25aa92ad881a"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/lettre_demande_SAGe_BROUILLON.md",
+   "octets": 3435,
+   "sha256": "a8ea8ca6135696dc713011d568170fd79955eff775c6034daf4b57548a3d6505"
+  },
+  {
+   "fichier": "05_etudes/dossier_demande_SAGe/lettre_demande_SAGe_BROUILLON.pdf",
+   "octets": 49733,
+   "sha256": "0ce4993e976889318223f9e63c11cc2c63b8072a3cd7babe850dfe6f5375d295"
+  },
+  {
+   "fichier": "05_etudes/generer_etudes.py",
+   "octets": 36095,
+   "sha256": "8cd18c28e7d9474dd0780312f4d7bb21493e689143643e83ab65e254e40a000d"
+  },
+  {
+   "fichier": "05_etudes/nomenclature.csv",
+   "octets": 12975,
+   "sha256": "7c87d3fd211bb7282e91100b8dae471149a5bab77a9149dbad12cfb2e27af23e"
+  },
+  {
+   "fichier": "05_etudes/note_hydraulique.html",
+   "octets": 14252,
+   "sha256": "44d35f73c321343c4d19c87823eada1fcd318e7afdb42494814cdbd1713dd1e9"
+  },
+  {
+   "fichier": "05_etudes/note_hydraulique.md",
+   "octets": 9555,
+   "sha256": "122ea1130783a4b9a9ae68e7d7c314ae7a7ff761a7d1696b8cdd6af537295499"
+  },
+  {
+   "fichier": "05_etudes/note_hydraulique.pdf",
+   "octets": 161570,
+   "sha256": "29a6e89671e939d204c56e5bdd5d4a89b1837aa62a8f67bfda3ab8139f4a20f9"
+  },
+  {
+   "fichier": "05_etudes/quantitatif.csv",
+   "octets": 1279,
+   "sha256": "0d766b27969e23291931701125db9f0811e478670c998d994de4a9f800e2c896"
+  },
+  {
+   "fichier": "05_etudes/quantitatif.xlsx",
+   "octets": 15920,
+   "sha256": "309db96b24ac68b3e7b7502b51d570659a18867fa6f9aaf2e31dd2e59a9641b7"
+  },
+  {
+   "fichier": "05_etudes/references_reglementaires.csv",
+   "octets": 40225,
+   "sha256": "b10a21b1b3a61ebb48e30b49160a398cd0587e246a881d3c669e78c9c8e952ed"
+  },
+  {
+   "fichier": "05_etudes/references_reglementaires.md",
+   "octets": 73850,
+   "sha256": "ebe1f72a3ae2f388a2fa19b8de319cd1b075e5cb273c58427ecdc47c4ba07301"
+  },
+  {
+   "fichier": "06_webapp/README.md",
+   "octets": 4946,
+   "sha256": "fab0d9c1fb9341c1fb69ffa596f94f4459938874091b7948a96e63610c472f09"
+  },
+  {
+   "fichier": "06_webapp/public/css/style.css",
+   "octets": 22107,
+   "sha256": "718e6a1e0ad0a3e3485e86c38d7cb0051ca8edb6efd86c2929e37c7f1ceccc06"
+  },
+  {
+   "fichier": "06_webapp/public/data/Drainage_Villate.glb",
+   "octets": 1077896,
+   "sha256": "6ebc78ebf75308aada3a41a2daa652e4614b867552fe76eb5ff8875c6600f9b5"
+  },
+  {
+   "fichier": "06_webapp/public/data/batiments_voisins.geojson",
+   "octets": 22935,
+   "sha256": "eeaa3505e315aef019d76cfe3e07fc9745e88c8ba56087198ca9e694dd833312"
+  },
+  {
+   "fichier": "06_webapp/public/data/contraintes.geojson",
+   "octets": 4278,
+   "sha256": "82e937acfad3bfdb0f5285833d702d96dabc71e1c2b24958c5fbf423f8d8085b"
+  },
+  {
+   "fichier": "06_webapp/public/data/documents.json",
+   "octets": 12204,
+   "sha256": "1ff4957800edf2d1d83b6784fdef95e7642bb85c512b2b3cbf6102702569ea19"
+  },
+  {
+   "fichier": "06_webapp/public/data/glb_index.json",
+   "octets": 23918,
+   "sha256": "8545d99d620c3abcf4c87acdf97c0f3e822daddc5770379417f2ee538946500c"
+  },
+  {
+   "fichier": "06_webapp/public/data/maison.geojson",
+   "octets": 816,
+   "sha256": "ebc72fcd59ada1f4d704561da593ff300a2518149910f8dc97da282123b04ed4"
+  },
+  {
+   "fichier": "06_webapp/public/data/modele_donnees.json",
+   "octets": 164710,
+   "sha256": "413179e70d499ac9ada0574ba913af8f3b57168f066c9a0f069d780be706f688"
+  },
+  {
+   "fichier": "06_webapp/public/data/nomenclature.json",
+   "octets": 27137,
+   "sha256": "6858a35e5a5bc1e12a3ad0081327eb22d3f45dfc567bc8185f9930e87e106c9a"
+  },
+  {
+   "fichier": "06_webapp/public/data/parcelles.geojson",
+   "octets": 51403,
+   "sha256": "48b552ba17e99d9151e5582ec0255e2995392c8e3a94870930da778d0f937769"
+  },
+  {
+   "fichier": "06_webapp/public/data/points_bas.geojson",
+   "octets": 973,
+   "sha256": "8530d85b39ea99cc5f3cf33b84e40e53c160f3f83a1dc9722a522569d3324c8d"
+  },
+  {
+   "fichier": "06_webapp/public/data/propriete_presumee.geojson",
+   "octets": 846,
+   "sha256": "4cdd04a70c84065360016a5d703675510fd8d287ed358c7995b1b022be2311c0"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters/drone_rectifie.png",
+   "octets": 4782687,
+   "sha256": "e734888c04e9e1660d5a53e847202cf52a2d33f904143c9d25eab1c137847aca"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters/mnt_lidar_ombre.png",
+   "octets": 255225,
+   "sha256": "148b280641e3197696822ac4ba84e68c392db948cf94f3b84d278601572c78f6"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters/ortho_ign_2000_2005.jpg",
+   "octets": 37469,
+   "sha256": "a91d984365e0a234f558853a5068e71efb273b2ab178369940d8a069e9665a90"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters/ortho_ign_2025.jpg",
+   "octets": 634357,
+   "sha256": "2776759da239f3e8c6c8d778ee5880e8a6fff85d7420265c21a2be49af75068f"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters/ortho_ign_contexte.jpg",
+   "octets": 721001,
+   "sha256": "30a0942dc252d1d1e704bd4a1c9cc9b5ead76991144357af3c98a0b83a4b58df"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters/plan_pluvial_plu.png",
+   "octets": 2456648,
+   "sha256": "b78296d19170381cc93558ff0a2dd957deb424377bf13a7dff67d639eefbe286"
+  },
+  {
+   "fichier": "06_webapp/public/data/rasters_web.json",
+   "octets": 4026,
+   "sha256": "80f1bf4abca9aaa0faec5e5ccb56ae1220c73b041b74ba8f48100f39f8410560"
+  },
+  {
+   "fichier": "06_webapp/public/data/reseau_ep_public_presume.geojson",
+   "octets": 113609,
+   "sha256": "41971644a2cfb54a6c85b38c3a5f222b4590c708a6644d8b95465ff3856de42b"
+  },
+  {
+   "fichier": "06_webapp/public/data/terrain_points_cotes.geojson",
+   "octets": 49006,
+   "sha256": "c020e36115a411ae316f8cbd0c61cdcf214fae87730d26af21fb348832a79422"
+  },
+  {
+   "fichier": "06_webapp/public/data/variante_A_noeuds.geojson",
+   "octets": 3400,
+   "sha256": "aa7ad4255ea91ea4270926c38088a74d7b4233bff8851a02b2ec2e883cf8da78"
+  },
+  {
+   "fichier": "06_webapp/public/data/variante_A_troncons.geojson",
+   "octets": 4626,
+   "sha256": "a2b821845f18b0154b9ad98ddf1e42b448c8bd62bb976e79de8dd6b1e267575c"
+  },
+  {
+   "fichier": "06_webapp/public/data/variante_B_noeuds.geojson",
+   "octets": 3378,
+   "sha256": "5d97c6ad2cb2e9490c4c5edc108f3c38d725b66baea542ffd7dc91b1c6831594"
+  },
+  {
+   "fichier": "06_webapp/public/data/variante_B_troncons.geojson",
+   "octets": 4628,
+   "sha256": "d91e8b881ac480d4ae9b70fb91cec0194144fde53cf0329a5c941cd92bc6db0e"
+  },
+  {
+   "fichier": "06_webapp/public/data/variante_C_noeuds.geojson",
+   "octets": 3510,
+   "sha256": "01ad59493822a5191ea505aa2b2a4bbcfd0376ae728c55eeaee9c238bd3c94d9"
+  },
+  {
+   "fichier": "06_webapp/public/data/variante_C_troncons.geojson",
+   "octets": 4593,
+   "sha256": "0f38b34ceddc017f7b14b885e3794e82ff59687be375e31d035956ff9b0a67dc"
+  },
+  {
+   "fichier": "06_webapp/public/data/voirie_axes.geojson",
+   "octets": 4193,
+   "sha256": "2c9f1fbca630f08193f292c95fb0ccef1770b9bbb08c81c3c050c82e8e4927ef"
+  },
+  {
+   "fichier": "06_webapp/public/data_recalage/points_controle_drone.geojson",
+   "octets": 157174,
+   "sha256": "284fbe4da5c7b09b49596b6444038b511acf69df46305ff79be8a2218cd14f15"
+  },
+  {
+   "fichier": "06_webapp/public/data_recalage/transformation_drone.json",
+   "octets": 3245,
+   "sha256": "63de17affddf90a85ad6d8b4354155f235f9bc6b7d62466026aa176644952953"
+  },
+  {
+   "fichier": "06_webapp/public/docs/ATE_Manuel_pose_Batifibre.pdf",
+   "octets": 3752618,
+   "sha256": "95f5c6b31a5887158bfc48f2e38e33210c7900121931375e48154c4e173788df"
+  },
+  {
+   "fichier": "06_webapp/public/docs/Drainage_Villate.FCStd",
+   "octets": 1301749,
+   "sha256": "0ae4b44aeb6bc1487269211cb3a8991b32aacfe9721b163f73b6cdd998c55097"
+  },
+  {
+   "fichier": "06_webapp/public/docs/Drainage_Villate.glb",
+   "octets": 1077896,
+   "sha256": "6ebc78ebf75308aada3a41a2daa652e4614b867552fe76eb5ff8875c6600f9b5"
+  },
+  {
+   "fichier": "06_webapp/public/docs/Drainage_Villate.step",
+   "octets": 378760,
+   "sha256": "2934eb20d42bc2d8534df9d0cbde39bf49f029dbe13fed5a6a8b50a377b85f38"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P01_Situation.pdf",
+   "octets": 1956606,
+   "sha256": "5f02fdabc0127dc08489ba3ba2f04a23b49bd6b9590c4c1e090fdd0aabdbd73f"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P01_Situation.png",
+   "octets": 781256,
+   "sha256": "9b72a7744b8a3c587393bb333c55672ea532f2003976b1b2101e3e5d78d1dd9b"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P02_Masse_Existant.pdf",
+   "octets": 681902,
+   "sha256": "93817a46ab36920aa2b822d8ba8a5e07e051e14cab7fe8baafffb0ade4fab1c7"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P02_Masse_Existant.png",
+   "octets": 285809,
+   "sha256": "ca4b3d1f3cdbdc41609ecbe447c395bf9a9d02339b752ad56a8659265bc81426"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P03_Masse_Projet_A.pdf",
+   "octets": 685006,
+   "sha256": "5a9e04e8145c876a26a15c1b9a22e077651f0ec606df9fa3dbfc7018d87b4759"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P03_Masse_Projet_A.png",
+   "octets": 282929,
+   "sha256": "ab1aa30a6e0ec1b03038a76be9b7a67afd1062d9412b0c8604be1167914e4b0e"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P03_Masse_Projet_B.pdf",
+   "octets": 685049,
+   "sha256": "2ffaf7613be89dabdbe299ee113a893a58cb7d0bae7ce670e05f9c6b21b8b159"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P03_Masse_Projet_B.png",
+   "octets": 283096,
+   "sha256": "4ad900770e17ef4a60c54c81537eb795633e6aac7bd9f810978bcea086a55063"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P03_Masse_Projet_C.pdf",
+   "octets": 685845,
+   "sha256": "8d00bddc247153a38260221a1ae2c3f3f13515878df619ef683f2698556bbacd"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P03_Masse_Projet_C.png",
+   "octets": 282851,
+   "sha256": "c77eaaa7cb52dccefdf09ef308eed075968327bcf8f5f5003979868b15824175"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P04_Nivellement.pdf",
+   "octets": 115531,
+   "sha256": "6efd4884bf4b37f693c92da283b4ca4e60034264366aa8b252d8295003a850ee"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P04_Nivellement.png",
+   "octets": 186206,
+   "sha256": "a636a00884afac609fc14a31a62d05c98331163682c1a0fafe871eb857f5780d"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P05_Profils_AB.pdf",
+   "octets": 66807,
+   "sha256": "ed2f56db3e0db205dc597aee8d07a47d04d0d1200f8118a89919d11ca334995e"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P05_Profils_AB.png",
+   "octets": 61019,
+   "sha256": "febf50efaa55be199ed42071a2ef2e7e9c497275e47ce1230ff55f305e7d3a3b"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P05_Profils_C.pdf",
+   "octets": 65435,
+   "sha256": "4f756373fbf8146c1d1ecf14207fb62fb851f079d0c179ee026edaa4dbc96cb3"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P05_Profils_C.png",
+   "octets": 61818,
+   "sha256": "073bb59961ee4b321e94bfb436334565528ed42f6ff8ae428978bf41e7d9aa9b"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P06_Coupes_1_Facade_NO.pdf",
+   "octets": 76195,
+   "sha256": "5e9bc931e75167eb4259cbb5f8652bdb11c9e429522978b6720fd493f2763edf"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P06_Coupes_1_Facade_NO.png",
+   "octets": 47314,
+   "sha256": "5ecc5d5e85f6faf63a061b8cc3a36811ffc162bface26204c7ff50eb33fa7b75"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P06_Coupes_2_Limite_Branchement.pdf",
+   "octets": 58495,
+   "sha256": "91f5971e1e7f5c9e2f863254d5a8166ba153ce3344f9c0d2850d4ec36cd9a530"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P06_Coupes_2_Limite_Branchement.png",
+   "octets": 39016,
+   "sha256": "b81936df19ada1fd8267eb94f1dfe8f55b0e834add2adcbc3db35edb3a2b9844"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P07_Details_Regards.pdf",
+   "octets": 68762,
+   "sha256": "18f25788e95cf6b596cb081c4091f64bad9538c4792fd98698019baef36b5e07"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P07_Details_Regards.png",
+   "octets": 39919,
+   "sha256": "00c9b360dbecc5ec954e25b4282e80a8c36e229cf55b660678c6322313c3fcab"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P08_Reseaux_Contraintes.pdf",
+   "octets": 679721,
+   "sha256": "db770fe3d251563a1b91b07c0e87a2c2d80dc70da4bd1b206ff122f7a994936b"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P08_Reseaux_Contraintes.png",
+   "octets": 269618,
+   "sha256": "5482e6d2a0319acd65addd085a981badf0d6e408bc6c8b8baa31f60ab63a38b0"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P09_Phasage_Metres.pdf",
+   "octets": 366260,
+   "sha256": "d7e991649cf1edac2bb56b2ce468e1a225512af3f30d79b48612b778968ec8bf"
+  },
+  {
+   "fichier": "06_webapp/public/docs/P09_Phasage_Metres.png",
+   "octets": 160289,
+   "sha256": "f6c7f00be4f8809d4caaa07f19f946fe0c762bf2967835576eea039e2533ddce"
+  },
+  {
+   "fichier": "06_webapp/public/docs/PLU_Villate_Annexe_pluviale_et_plan.pdf",
+   "octets": 5050779,
+   "sha256": "01da877a825c3cdff8e1b641ccb7f1ce7330cebddd62f19c7bd744a7de6867d2"
+  },
+  {
+   "fichier": "06_webapp/public/docs/PLU_Villate_Reglement.pdf",
+   "octets": 2119563,
+   "sha256": "f096202ccffe24f2cb524ebf083f0b95b69de48b55d01286b52b0b79ea05c1cd"
+  },
+  {
+   "fichier": "06_webapp/public/docs/PPR_Reglement_2008_cantons.pdf",
+   "octets": 3723603,
+   "sha256": "8dfce2dfcd7001099df1d3c1fa31017d1dd58e37ca6ac21a8f6356ac3742362d"
+  },
+  {
+   "fichier": "06_webapp/public/docs/PPR_Secheresse_Villate.pdf",
+   "octets": 6583028,
+   "sha256": "de7986562e75d990090a532c0b8c1e0952dca77d158d8e4f598796065ab04a50"
+  },
+  {
+   "fichier": "06_webapp/public/docs/Reglement_Assainissement_SAGe.pdf",
+   "octets": 1847536,
+   "sha256": "8a4359151c0ab344f7bb5502d7e8dc0207c9836ecfbb1ef3b741d448958cd089"
+  },
+  {
+   "fichier": "06_webapp/public/docs/SAGe_Cahier_prescriptions_techniques_EP.pdf",
+   "octets": 4586184,
+   "sha256": "43804f710cd2b07b92b492b4e090b9078a0ce0cfa7cbb8bdc75bd3369de5aae3"
+  },
+  {
+   "fichier": "06_webapp/public/docs/SAGe_Demande_raccordement_EP.pdf",
+   "octets": 2590308,
+   "sha256": "e57e291129f98b976934e326181bfee378796054a81b7534f5257220693e2cef"
+  },
+  {
+   "fichier": "06_webapp/public/docs/SAGe_Notice_raccordement.pdf",
+   "octets": 1964650,
+   "sha256": "a74ad5b15982aad3031e398a3881387d51b4dd49f31a524d83c82091757c972c"
+  },
+  {
+   "fichier": "06_webapp/public/docs/decision_log.md",
+   "octets": 3287,
+   "sha256": "0e45aac0134e15135c0be43f1ccf1452fe990f7bf3b6f26429d4734d3364c67a"
+  },
+  {
+   "fichier": "06_webapp/public/docs/diagnostic_et_variantes.pdf",
+   "octets": 155124,
+   "sha256": "f569e0c1bb071af6739e4a5670223b4fae6c758287d1534c9e21b5e118aefad3"
+  },
+  {
+   "fichier": "06_webapp/public/docs/dossier_avant_projet.pdf",
+   "octets": 2205509,
+   "sha256": "b3b3ef2d53ad1ed98e08a1089a2508ff8abc0db7aeb11eb8e9e3c0af68e2b25e"
+  },
+  {
+   "fichier": "06_webapp/public/docs/dossier_synthese.pdf",
+   "octets": 43440,
+   "sha256": "f757d68fa27a0762ee7b156c5908ede6bc23a42d273601197c0547e8933d7ec7"
+  },
+  {
+   "fichier": "06_webapp/public/docs/drone_orthomosaic_georef.tif",
+   "octets": 7359631,
+   "sha256": "059fbd1a1dcded1f00edbb303942a3ad8f2a3ca51f2fd10377d4b7ed86a9ed70"
+  },
+  {
+   "fichier": "06_webapp/public/docs/lettre_demande_SAGe_BROUILLON.pdf",
+   "octets": 49733,
+   "sha256": "0ce4993e976889318223f9e63c11cc2c63b8072a3cd7babe850dfe6f5375d295"
+  },
+  {
+   "fichier": "06_webapp/public/docs/masse_existant_et_variantes_L93.dxf",
+   "octets": 176745,
+   "sha256": "bfad56d8ed1a8da0d61ef9292150fc3308c188aa425a5f5c03451e776bcb83bb"
+  },
+  {
+   "fichier": "06_webapp/public/docs/nomenclature.csv",
+   "octets": 12975,
+   "sha256": "7c87d3fd211bb7282e91100b8dae471149a5bab77a9149dbad12cfb2e27af23e"
+  },
+  {
+   "fichier": "06_webapp/public/docs/note_hydraulique.pdf",
+   "octets": 161570,
+   "sha256": "29a6e89671e939d204c56e5bdd5d4a89b1837aa62a8f67bfda3ab8139f4a20f9"
+  },
+  {
+   "fichier": "06_webapp/public/docs/parametres_projet.csv",
+   "octets": 4052,
+   "sha256": "340ecbee23c22fbddfffcfec8f1fb37224b3a48361e2b7d7a4addc5a50c692d5"
+  },
+  {
+   "fichier": "06_webapp/public/docs/points_controle_drone.csv",
+   "octets": 48219,
+   "sha256": "5a5caab0cf5e62efbb72850427a80f7fe3812c295c828b6786175d8fba84e880"
+  },
+  {
+   "fichier": "06_webapp/public/docs/projet_villate.gpkg",
+   "octets": 528384,
+   "sha256": "7093799bb89dc167a9eff1eb2badd078050d2864324e977a7f2d4fbe8e06926c"
+  },
+  {
+   "fichier": "06_webapp/public/docs/quantitatif.xlsx",
+   "octets": 15920,
+   "sha256": "309db96b24ac68b3e7b7502b51d570659a18867fa6f9aaf2e31dd2e59a9641b7"
+  },
+  {
+   "fichier": "06_webapp/public/docs/questions_et_validations.md",
+   "octets": 2396,
+   "sha256": "1a6ba481c8ad5bfcf25ee68ff0a1c97c0ecbfe9f926bf00821a9e8afa27fb4c9"
+  },
+  {
+   "fichier": "06_webapp/public/docs/rapport_recalage.html",
+   "octets": 3978371,
+   "sha256": "96ab4281f80566e2abefb997b530240b9eed48383a8a3a230c3daf06c1ff6acd"
+  },
+  {
+   "fichier": "06_webapp/public/docs/references_reglementaires.csv",
+   "octets": 40225,
+   "sha256": "b10a21b1b3a61ebb48e30b49160a398cd0587e246a881d3c669e78c9c8e952ed"
+  },
+  {
+   "fichier": "06_webapp/public/docs/references_reglementaires.md",
+   "octets": 73850,
+   "sha256": "ebe1f72a3ae2f388a2fa19b8de319cd1b075e5cb273c58427ecdc47c4ba07301"
+  },
+  {
+   "fichier": "06_webapp/public/docs/registre_risques.md",
+   "octets": 1918,
+   "sha256": "e6c6fbc165cbd2d5427a869eba2c43b380939100a5c8a015540e6076b308b284"
+  },
+  {
+   "fichier": "06_webapp/public/docs/transformation_drone.json",
+   "octets": 3245,
+   "sha256": "63de17affddf90a85ad6d8b4354155f235f9bc6b7d62466026aa176644952953"
+  },
+  {
+   "fichier": "06_webapp/public/index.html",
+   "octets": 17097,
+   "sha256": "6d0382c0eb8eb3f9c023625e05e156572f671a2b629d7d19221d6946932750d8"
+  },
+  {
+   "fichier": "06_webapp/public/js/app.js",
+   "octets": 17084,
+   "sha256": "b734ba6000e291e0f60b0b5b146a0e3f8b8e2d48c1b7c7bf0533ae1412263390"
+  },
+  {
+   "fichier": "06_webapp/public/js/calc.js",
+   "octets": 12441,
+   "sha256": "a54d40c895adcf561a28d61892b63a0ce4840fb9292a4b74f235273c67b360e2"
+  },
+  {
+   "fichier": "06_webapp/public/js/carte.js",
+   "octets": 33648,
+   "sha256": "46767994fa9c668dd81062b2604cd3a62e6af36d602a4cf9791f03de3acda671"
+  },
+  {
+   "fichier": "06_webapp/public/js/docs.js",
+   "octets": 13899,
+   "sha256": "d8181499f118fbf3648cef6358edc4a5af586b604e644c2e85441761816515e0"
+  },
+  {
+   "fichier": "06_webapp/public/js/etat.js",
+   "octets": 5768,
+   "sha256": "b522f5c8d7ab4a7c6b8aaa3a31cdc9de5b185b2aaaa41447133fb061d088e2aa"
+  },
+  {
+   "fichier": "06_webapp/public/js/profils.js",
+   "octets": 15402,
+   "sha256": "f05420ce8cf1916b63f2bf4c19a049216b200e226203bfdb0cf3630df9a4fc95"
+  },
+  {
+   "fichier": "06_webapp/public/js/variantes.js",
+   "octets": 9582,
+   "sha256": "4494d05be77737306591381521550cf98fc62fef2659db917c73d416c8704daa"
+  },
+  {
+   "fichier": "06_webapp/public/js/vue3d.js",
+   "octets": 15135,
+   "sha256": "da0ba0c16f1824c903d82c3c810a1ee03565dd5d59cbdbcbb92effa02f37cba3"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/maplibre-gl/LICENSE.txt",
+   "octets": 5984,
+   "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/maplibre-gl/maplibre-gl.css",
+   "octets": 65534,
+   "sha256": "576b085fdd9487a65a19215328c1e086c07ce5bf6da09b666b3806d3d008dae9"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/maplibre-gl/maplibre-gl.js",
+   "octets": 803086,
+   "sha256": "be9633c4d870e26fb37f1cfe5c5a77181667114003ea16207ac7850d8da8add1"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/proj4/LICENSE.md",
+   "octets": 1454,
+   "sha256": "d514fd8b286fc00a5c97a29f8a99b73f1a4053bbdd00c400aee5f24a1b6b301e"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/proj4/proj4.js",
+   "octets": 93527,
+   "sha256": "5c73f2719b0c33c8d8e709fc3d71056b39623d5f9182fb06a7b8e5173cfd8651"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/three/LICENSE",
+   "octets": 1081,
+   "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/three/addons/controls/OrbitControls.js",
+   "octets": 32134,
+   "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/three/addons/loaders/GLTFLoader.js",
+   "octets": 110273,
+   "sha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/three/addons/utils/BufferGeometryUtils.js",
+   "octets": 31768,
+   "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6"
+  },
+  {
+   "fichier": "06_webapp/public/vendor/three/three.module.js",
+   "octets": 1314681,
+   "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+  },
+  {
+   "fichier": "06_webapp/scripts_demarrage/copier_donnees.sh",
+   "octets": 770,
+   "sha256": "de19fb7eb3a41706292dc3c56af167c259fa4af26f4b71d2e4ea73412ba066d3"
+  },
+  {
+   "fichier": "06_webapp/scripts_demarrage/demarrer.sh",
+   "octets": 573,
+   "sha256": "933ddd9709117f558e71c0e579f7699a9d5aac1add472dc37280150f5bb8113a"
+  },
+  {
+   "fichier": "06_webapp/source/copier_vendor.mjs",
+   "octets": 1532,
+   "sha256": "525a7909d29738bb18755a3412759e55809107ed87fcde9ef45ab71b49511c44"
+  },
+  {
+   "fichier": "06_webapp/source/package-lock.json",
+   "octets": 17172,
+   "sha256": "22b6888e1d63315909058dc68564f70e6662acaa700317e6650460f7a203ba92"
+  },
+  {
+   "fichier": "06_webapp/source/package.json",
+   "octets": 353,
+   "sha256": "2bc3a5031bf82e3f8d91bb7b1cc6a0c814222e8803ff0082362802dbd54a8954"
+  },
+  {
+   "fichier": "07_verification/captures_interface/01_synthese_bureau.png",
+   "octets": 225103,
+   "sha256": "889bb7a7c32e5beedc511471b93317a88fb967aaeb6c1ba7e04dbddd23ea3ef0"
+  },
+  {
+   "fichier": "07_verification/captures_interface/02_carte_bureau.png",
+   "octets": 693836,
+   "sha256": "0154dc7523c877e8c671bb1a7608b264138b6fa7f06ff86356f745fb0ebc737d"
+  },
+  {
+   "fichier": "07_verification/captures_interface/02b_carte_swipe_bureau.png",
+   "octets": 1194651,
+   "sha256": "74761ee5a56852372d7f83a279b92ace03530b04bd0099f4847d4e0a5f06211c"
+  },
+  {
+   "fichier": "07_verification/captures_interface/03_vue3d_bureau.png",
+   "octets": 202865,
+   "sha256": "6abf060c73c0fb6fadb493dc864a18a39ac4ea77ad81fc454bf039d78c7f07b7"
+  },
+  {
+   "fichier": "07_verification/captures_interface/04_profils_simulation_bureau.png",
+   "octets": 220292,
+   "sha256": "0ea2a13cfe9ffae7fdf7ca93371a871348f6317ad9fc15ddd67339c2ed92ebc6"
+  },
+  {
+   "fichier": "07_verification/captures_interface/04b_profil_troncon_bureau.png",
+   "octets": 160229,
+   "sha256": "a85b7406f77d8d4f3cb3edad859906982bae5af2b2c91398c498d27149775658"
+  },
+  {
+   "fichier": "07_verification/captures_interface/05_comparateur_bureau.png",
+   "octets": 238343,
+   "sha256": "d92cc1d088ac0aa9cdb869361f54ba7ad1d3bf3e228856ce0b6bea75a0434861"
+  },
+  {
+   "fichier": "07_verification/captures_interface/06_documents_plans_bureau.png",
+   "octets": 433128,
+   "sha256": "62bc9b826475056f87ed7e39b39c2e49e19eb19d547564231c31a4e3e6c00ce1"
+  },
+  {
+   "fichier": "07_verification/captures_interface/06b_nomenclature_bureau.png",
+   "octets": 157083,
+   "sha256": "cc12393dcf34b269446198e84a2caf20fcf5bbde91babd93fc80e016c9adf565"
+  },
+  {
+   "fichier": "07_verification/captures_interface/06c_checklist_bureau.png",
+   "octets": 145838,
+   "sha256": "2d19489f2fe46d1a5dc958bdbfe1f410195f2da5dd28815ac4071513fe7e764c"
+  },
+  {
+   "fichier": "07_verification/captures_interface/07_aide_bureau.png",
+   "octets": 181242,
+   "sha256": "a3071ff1e415ba58c1c86bb69f312209292c9d7fad5b58b53c82aaa03b369da0"
+  },
+  {
+   "fichier": "07_verification/captures_interface/10_mobile_synthese.png",
+   "octets": 77731,
+   "sha256": "cef2e5e6e7265ec2c5dc471a820fd7a4bdff516e07aee1b875b769b029eb850d"
+  },
+  {
+   "fichier": "07_verification/captures_interface/11_mobile_menu.png",
+   "octets": 45505,
+   "sha256": "2e349b577ee08d5f90300dbb132c58923fdacba71ad148c4dac35c56cf862e59"
+  },
+  {
+   "fichier": "07_verification/captures_interface/12_mobile_carte.png",
+   "octets": 272539,
+   "sha256": "411705002f49c9d65dc6702c819a3e7ce22824173af09185edbe3279acc86297"
+  },
+  {
+   "fichier": "07_verification/captures_interface/13_mobile_3d.png",
+   "octets": 74106,
+   "sha256": "c8e423ce1661eab316366ced9c6dc2c1ce971de18cc358ca18a0fecf9e543f87"
+  },
+  {
+   "fichier": "07_verification/captures_interface/14_mobile_profils.png",
+   "octets": 54705,
+   "sha256": "c618d70be42ced6692504d7b7157b9b07ae782b9ef80fe864bbc7705f92da8a1"
+  },
+  {
+   "fichier": "07_verification/captures_interface/15_mobile_comparateur.png",
+   "octets": 71181,
+   "sha256": "a09b40134c98536fe4055261d4782e84a8752c84c5e74ae38924741fbacdef43"
+  },
+  {
+   "fichier": "07_verification/captures_interface/16_mobile_checklist.png",
+   "octets": 69455,
+   "sha256": "b096b7f9131a8d0a870c574ddf0b0036f6bde40bf5860075d12df65a904f095c"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P01_Situation.png",
+   "octets": 781256,
+   "sha256": "9b72a7744b8a3c587393bb333c55672ea532f2003976b1b2101e3e5d78d1dd9b"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P02_Masse_Existant.png",
+   "octets": 285809,
+   "sha256": "ca4b3d1f3cdbdc41609ecbe447c395bf9a9d02339b752ad56a8659265bc81426"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P03_Masse_Projet_A.png",
+   "octets": 282929,
+   "sha256": "ab1aa30a6e0ec1b03038a76be9b7a67afd1062d9412b0c8604be1167914e4b0e"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P03_Masse_Projet_B.png",
+   "octets": 283096,
+   "sha256": "4ad900770e17ef4a60c54c81537eb795633e6aac7bd9f810978bcea086a55063"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P03_Masse_Projet_C.png",
+   "octets": 282851,
+   "sha256": "c77eaaa7cb52dccefdf09ef308eed075968327bcf8f5f5003979868b15824175"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P04_Nivellement.png",
+   "octets": 186206,
+   "sha256": "a636a00884afac609fc14a31a62d05c98331163682c1a0fafe871eb857f5780d"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P05_Profils_AB.png",
+   "octets": 61019,
+   "sha256": "febf50efaa55be199ed42071a2ef2e7e9c497275e47ce1230ff55f305e7d3a3b"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P05_Profils_C.png",
+   "octets": 61818,
+   "sha256": "073bb59961ee4b321e94bfb436334565528ed42f6ff8ae428978bf41e7d9aa9b"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P06_Coupes_1_Facade_NO.png",
+   "octets": 47314,
+   "sha256": "5ecc5d5e85f6faf63a061b8cc3a36811ffc162bface26204c7ff50eb33fa7b75"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P06_Coupes_2_Limite_Branchement.png",
+   "octets": 39016,
+   "sha256": "b81936df19ada1fd8267eb94f1dfe8f55b0e834add2adcbc3db35edb3a2b9844"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P07_Details_Regards.png",
+   "octets": 39919,
+   "sha256": "00c9b360dbecc5ec954e25b4282e80a8c36e229cf55b660678c6322313c3fcab"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P08_Reseaux_Contraintes.png",
+   "octets": 269618,
+   "sha256": "5482e6d2a0319acd65addd085a981badf0d6e408bc6c8b8baa31f60ab63a38b0"
+  },
+  {
+   "fichier": "07_verification/controle_plans/P09_Phasage_Metres.png",
+   "octets": 160289,
+   "sha256": "f6c7f00be4f8809d4caaa07f19f946fe0c762bf2967835576eea039e2533ddce"
+  },
+  {
+   "fichier": "07_verification/controle_plans/controle_echelle.json",
+   "octets": 1075,
+   "sha256": "d118300af49d39a4c11381fd45ac1c527a170201ed5f1b2263dcb761ad9a23c3"
+  },
+  {
+   "fichier": "07_verification/controle_plans/controle_echelle.py",
+   "octets": 1973,
+   "sha256": "54a5af4d9f18e6e738dc25a6946599a194133ed0349ab28791e406022a2dca6f"
+  },
+  {
+   "fichier": "07_verification/rapport_qualite.md",
+   "octets": 6511,
+   "sha256": "d95294ae3edfcfbd228ea1dcad4b3b1462f4b6787813c92df6d5bc4f27f03bfc"
+  },
+  {
+   "fichier": "07_verification/tests/cas_calcul.json",
+   "octets": 913,
+   "sha256": "30fb86bb81df8f46100835089b68e364ebf759f52816439b7c970811a69d8ee6"
+  },
+  {
+   "fichier": "07_verification/tests/rapport_test_parametrique.json",
+   "octets": 1609,
+   "sha256": "f20da12ee033c32f2d42d46ed5364da4c2f65f8c75a7b770193ace11bb8510e2"
+  },
+  {
+   "fichier": "07_verification/tests/test_calc.mjs",
+   "octets": 4003,
+   "sha256": "0ba611dc0a2fc85d54218f1aef00749d9c79fd619553043e6bd3c1fe389dbfb3"
+  },
+  {
+   "fichier": "07_verification/tests/test_hydraulique.py",
+   "octets": 6294,
+   "sha256": "bedb2717c8721c7722476ff30df4425376f7ce2a5b2603533a4ce7502c04ff06"
+  },
+  {
+   "fichier": "07_verification/tests/test_modification_parametre.py",
+   "octets": 4066,
+   "sha256": "efdd6697d6e96090728d55edff9ea7d7558ea03931779c6782ab7ef0bb4b537d"
+  },
+  {
+   "fichier": "07_verification/tests/test_webapp_playwright.py",
+   "octets": 24714,
+   "sha256": "f6013b8bba723e84993c761cdb4aa27b9e114c06b29cfe8e10ff9c5922130e48"
+  },
+  {
+   "fichier": "08_livraison/dossier_synthese.html",
+   "octets": 4411,
+   "sha256": "65fdbed0a3ea58c957cadffa357d74947b0f647c86dc1ff64f0c975d7fe048fa"
+  },
+  {
+   "fichier": "08_livraison/dossier_synthese.pdf",
+   "octets": 43440,
+   "sha256": "f757d68fa27a0762ee7b156c5908ede6bc23a42d273601197c0547e8933d7ec7"
+  },
+  {
+   "fichier": "08_livraison/generer_livraison.py",
+   "octets": 10950,
+   "sha256": "958bd0cc90ddcfd7e7d9d6dc2c684992b7a69aff0ac6464e9796dc2291bcdfb9"
+  },
+  {
+   "fichier": "08_livraison/index_livrables.html",
+   "octets": 71550,
+   "sha256": "5afd2d68b36675153edc094942e5c3ab33b6951837a2635c150bf33775bd804b"
+  },
+  {
+   "fichier": "README.md",
+   "octets": 4909,
+   "sha256": "61241c2ebbb6da6f1c5640745024d840d09f272df1bf63f2aa892251efdff762"
+  },
+  {
+   "fichier": "regenerer_tout.sh",
+   "octets": 931,
+   "sha256": "cc9cca97431d991a9bd1f9368ebe04168661bf10ddf989660cdbc3b138f8eae7"
+  },
+  {
+   "fichier": "requirements.lock",
+   "octets": 963,
+   "sha256": "45c569351762b5af4ddb9e34343db35edbbaa21aea06fbef5ed9010cd86fbe34"
+  },
+  {
+   "fichier": "villate/__init__.py",
+   "octets": 96,
+   "sha256": "30ce66f65d4ca56ad94d4e6c18dbf80d3c7be5f613c2ab2e8fcc2aa5ceaef0f2"
+  },
+  {
+   "fichier": "villate/conception.py",
+   "octets": 36159,
+   "sha256": "83dd33672bc253e5b808abb2ca44f1722ec4b30d61b816d7811839798ea1dcbb"
+  },
+  {
+   "fichier": "villate/hydraulique.py",
+   "octets": 4907,
+   "sha256": "04a28153e344d5ba6ee0b6aeea90fb14307628a70844f848cec8f667c46d742b"
+  },
+  {
+   "fichier": "villate/referentiel.py",
+   "octets": 1980,
+   "sha256": "d930f032993393d7ee2cc4746e1e2d0baac9f34f42e0add083e52f1b2698e7d8"
+  }
+ ]
+}

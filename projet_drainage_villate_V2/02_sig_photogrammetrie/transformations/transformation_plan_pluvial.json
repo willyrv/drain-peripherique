@@ -1,0 +1,36 @@
+{
+  "source": "PLU_Villate_Annexe_pluviale_et_plan.pdf",
+  "raster": "annexe_pluviale_p1_raster_original.jpg",
+  "modele": "affine, ICP sur centroïdes de bâtiments + RANSAC, initialisé par corrélation de masques bâti",
+  "grille_l93": {
+    "origine_haut_gauche": [
+      568123.61,
+      6264895.07
+    ],
+    "pas_m": 0.5,
+    "largeur": 1800,
+    "hauteur": 1800
+  },
+  "warp_grille_vers_plan_px": [
+    [
+      0.984059242960211,
+      -0.00029730405368986535,
+      -194.61788935683313
+    ],
+    [
+      -0.00015355138708320363,
+      0.9840511665963276,
+      2000.4692511659412
+    ]
+  ],
+  "taux_appariement_derniere_iteration": 0.9714285714285714,
+  "controle": {
+    "nb_points": 156,
+    "rmse_x_m": 0.41081155714834694,
+    "rmse_y_m": 0.41393502496395823,
+    "rmse_plani_m": 0.583188083193203,
+    "mediane_m": 0.21423469363365785,
+    "max_m": 2.6020723890836974,
+    "remarque": "Centroïdes de bâtiments dessinés sur le plan vs PCI Express, appariés à < 3 m (seuil qui tronque les grandes erreurs ; contrôle de cohérence, pas une validation indépendante du tracé réseau)."
+  }
+}

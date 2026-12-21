@@ -1,0 +1,21124 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+OpenSans
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+0.175
+  9
+$DIMEXO
+ 40
+0.125
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+0.375
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+0.25
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+12
+  9
+$DIMBLK
+  1
+ARCHTICK
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+100.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+EZDXF
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+0.5
+  9
+$DIMGAP
+ 40
+0.1
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+1
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+OpenSansCondensed-Light
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+2
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+3
+  9
+$DIMDSEP
+ 70
+46
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+2
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461395.9910185183
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461395.9910185183
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+10E
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+6
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{68708806-EECA-4E75-9662-337BDB6C0A93}
+  9
+$VERSIONGUID
+  2
+{AA2EBE10-599C-434C-9890-C7BD1FCDCCAD}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+21
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+2F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+Center ____ _ ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+5.08
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+30
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTERX2
+ 70
+0
+  3
+Center (2x) ________  __  ________  __  ________
+ 72
+65
+ 73
+4
+ 40
+8.89
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+31
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER2
+ 70
+0
+  3
+Center (.5x) ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+2.54
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+32
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _
+ 72
+65
+ 73
+2
+ 40
+1.524
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+33
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHEDX2
+ 70
+0
+  3
+Dashed (2x) ____  ____  ____  ____  ____  ____
+ 72
+65
+ 73
+2
+ 40
+3.048
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+34
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED2
+ 70
+0
+  3
+Dashed (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ 72
+65
+ 73
+2
+ 40
+0.762
+ 49
+0.635
+ 74
+0
+ 49
+-0.127
+ 74
+0
+  0
+LTYPE
+  5
+35
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM
+ 70
+0
+  3
+Phantom ______  __  __  ______  __  __  ______
+ 72
+65
+ 73
+6
+ 40
+6.35
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+36
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOMX2
+ 70
+0
+  3
+Phantom (2x)____________    ____    ____    ____________
+ 72
+65
+ 73
+6
+ 40
+10.795
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+37
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM2
+ 70
+0
+  3
+Phantom (.5x) ___ _ _ ___ _ _ ___ _ _ ___ _ _ ___
+ 72
+65
+ 73
+6
+ 40
+3.175
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+38
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT
+ 70
+0
+  3
+Dash dot __ . __ . __ . __ . __ . __ . __ . __
+ 72
+65
+ 73
+4
+ 40
+3.556
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+39
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOTX2
+ 70
+0
+  3
+Dash dot (2x) ____  .  ____  .  ____  .  ____
+ 72
+65
+ 73
+4
+ 40
+6.096
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3A
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT2
+ 70
+0
+  3
+Dash dot (.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+4
+ 40
+1.778
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3B
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT
+ 70
+0
+  3
+Dot .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+ 72
+65
+ 73
+2
+ 40
+0.508
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3C
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOTX2
+ 70
+0
+  3
+Dot (2x) .    .    .    .    .    .    .    . 
+ 72
+65
+ 73
+2
+ 40
+1.016
+ 49
+0.0
+ 74
+0
+ 49
+-1.016
+ 74
+0
+  0
+LTYPE
+  5
+3D
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT2
+ 70
+0
+  3
+Dot (.5) . . . . . . . . . . . . . . . . . . . 
+ 72
+65
+ 73
+2
+ 40
+0.254
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3E
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE
+ 70
+0
+  3
+Divide __ . . __ . . __ . . __ . . __ . . __
+ 72
+65
+ 73
+6
+ 40
+4.064
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDEX2
+ 70
+0
+  3
+Divide (2x) ____  . .  ____  . .  ____  . .  ____
+ 72
+65
+ 73
+6
+ 40
+6.604
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+40
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE2
+ 70
+0
+  3
+Divide(.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+6
+ 40
+2.032
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+17
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+PARCELLES
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+PROPRIETE
+ 70
+0
+ 62
+2
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+MAISON
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+MAISON_VOISINE
+ 70
+0
+ 62
+9
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8E
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+MUR_MITOYEN
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+LIMITE_MITOYENNE
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+90
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+LIMITE_AC0131
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+91
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ZONE_INFILTRATION
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+92
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+EP_PUBLIC_PRESUME
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+93
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+RESEAU_EP_NORD_PRESUME
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+94
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+AXE_IMPASSE
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+95
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+AXE_RD56
+ 70
+0
+ 62
+9
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+D2
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VARIANTE_A
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+DD
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VARIANTE_B
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+F4
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VARIANTE_C
+ 70
+0
+ 62
+6
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+26
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+41
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Light.ttf
+  4
+
+  0
+STYLE
+  5
+42
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+43
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+44
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+45
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBold.ttf
+  4
+
+  0
+STYLE
+  5
+46
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+47
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+48
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+49
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBold.ttf
+  4
+
+  0
+STYLE
+  5
+4A
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4B
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+4C
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Light.ttf
+  4
+
+  0
+STYLE
+  5
+4D
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4E
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+4F
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+50
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+51
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+52
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+53
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+54
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+55
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+56
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+57
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+58
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+59
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Italic.ttf
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+10B
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+10C
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+73
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZDXF
+ 70
+0
+ 40
+1.0
+ 41
+0.175
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+74
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7C
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_100_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7D
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_50_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.125
+ 42
+0.0625
+ 43
+3.75
+ 44
+0.1875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.125
+141
+2.5
+142
+0.0625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.05
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7E
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_25_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0625
+ 42
+0.03125
+ 43
+3.75
+ 44
+0.09375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0625
+141
+2.5
+142
+0.03125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.025
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7F
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_20_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.05
+ 42
+0.025
+ 43
+3.75
+ 44
+0.07500000000000001
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.05
+141
+2.5
+142
+0.025
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.020000000000000004
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+80
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_10_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.025
+ 42
+0.0125
+ 43
+3.75
+ 44
+0.037500000000000006
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.025
+141
+2.5
+142
+0.0125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.010000000000000002
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+81
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_5_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0125
+ 42
+0.00625
+ 43
+3.75
+ 44
+0.018750000000000003
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0125
+141
+2.5
+142
+0.00625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.005000000000000001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+82
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_1_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0025
+ 42
+0.00125
+ 43
+3.75
+ 44
+0.00375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0025
+141
+2.5
+142
+0.00125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+83
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+1
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+88
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS_INSIDE
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+1
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+0
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+89
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_CURVED
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+2
+ 90
+2
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+74
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_ARCHTICK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+78
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDFILLED
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+84
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDBLANK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+75
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_ARCHTICK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_ARCHTICK
+  1
+
+  0
+LWPOLYLINE
+  5
+77
+330
+74
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+0.15
+ 10
+-0.5
+ 20
+-0.5
+ 10
+0.5
+ 20
+0.5
+  0
+ENDBLK
+  5
+76
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+79
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDFILLED
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDFILLED
+  1
+
+  0
+SOLID
+  5
+7B
+330
+78
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbTrace
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 30
+0.0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
+ 12
+-1.0
+ 22
+-0.16439898372402537
+ 32
+0.0
+ 13
+-1.0
+ 23
+-0.16439898372402537
+ 33
+0.0
+  0
+ENDBLK
+  5
+7A
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+85
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDBLANK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDBLANK
+  1
+
+  0
+LWPOLYLINE
+  5
+87
+330
+84
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+3
+ 70
+1
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 10
+0.0
+ 20
+0.0
+ 10
+-1.0
+ 20
+-0.16439898372402537
+  0
+ENDBLK
+  5
+86
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+96
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568559.2500955362
+ 20
+6264467.709898487
+ 10
+568559.9700004302
+ 20
+6264466.610032384
+ 10
+568559.2801173944
+ 20
+6264465.980521706
+ 10
+568557.4397203856
+ 20
+6264466.4197106855
+ 10
+568559.2500955362
+ 20
+6264467.709898487
+  0
+LWPOLYLINE
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+6
+ 70
+0
+ 10
+568614.5550555766
+ 20
+6264415.0
+ 10
+568616.0702601119
+ 20
+6264418.139658414
+ 10
+568619.4502708262
+ 20
+6264425.11973521
+ 10
+568622.989934241
+ 20
+6264423.440505245
+ 10
+568618.915546788
+ 20
+6264415.0
+ 10
+568614.5550555766
+ 20
+6264415.0
+  0
+LWPOLYLINE
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568630.0
+ 20
+6264415.0
+ 10
+568618.915546788
+ 20
+6264415.0
+ 10
+568622.989934241
+ 20
+6264423.440505245
+ 10
+568630.0
+ 20
+6264420.147959668
+ 10
+568630.0
+ 20
+6264415.0
+  0
+LWPOLYLINE
+  5
+99
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+6
+ 70
+0
+ 10
+568630.0
+ 20
+6264437.711885908
+ 10
+568622.989934241
+ 20
+6264423.440505245
+ 10
+568619.4502708262
+ 20
+6264425.11973521
+ 10
+568628.179784629
+ 20
+6264443.10949761
+ 10
+568630.0
+ 20
+6264442.325254228
+ 10
+568630.0
+ 20
+6264437.711885908
+  0
+LWPOLYLINE
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568630.0
+ 20
+6264420.147959668
+ 10
+568622.989934241
+ 20
+6264423.440505245
+ 10
+568630.0
+ 20
+6264437.711885908
+ 10
+568630.0
+ 20
+6264420.147959668
+  0
+LWPOLYLINE
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568630.0
+ 20
+6264442.325254228
+ 10
+568628.179784629
+ 20
+6264443.10949761
+ 10
+568628.8703199519
+ 20
+6264444.519445376
+ 10
+568630.0
+ 20
+6264444.018625144
+ 10
+568630.0
+ 20
+6264442.325254228
+  0
+LWPOLYLINE
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+6
+ 70
+0
+ 10
+568557.4397203856
+ 20
+6264466.4197106855
+ 10
+568559.2801173944
+ 20
+6264465.980521706
+ 10
+568550.2498441943
+ 20
+6264458.139465035
+ 10
+568549.5600264517
+ 20
+6264457.710067629
+ 10
+568548.2803137518
+ 20
+6264459.819793668
+ 10
+568557.4397203856
+ 20
+6264466.4197106855
+  0
+LWPOLYLINE
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568568.829636271
+ 20
+6264474.620260525
+ 10
+568559.9700004302
+ 20
+6264466.610032384
+ 10
+568559.2500955362
+ 20
+6264467.709898487
+ 10
+568568.829636271
+ 20
+6264474.620260525
+  0
+LWPOLYLINE
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+20
+ 70
+0
+ 10
+568583.1402586191
+ 20
+6264484.909769784
+ 10
+568582.9802235056
+ 20
+6264484.569532171
+ 10
+568582.7602407428
+ 20
+6264484.070436365
+ 10
+568582.5902343573
+ 20
+6264483.560307248
+ 10
+568582.4603088977
+ 20
+6264483.0304543525
+ 10
+568582.3496030819
+ 20
+6264482.490200574
+ 10
+568582.2899115657
+ 20
+6264481.950009555
+ 10
+568582.2601902633
+ 20
+6264481.410314011
+ 10
+568582.279636
+ 20
+6264480.859601788
+ 10
+568582.3398025259
+ 20
+6264480.320281407
+ 10
+568582.4202037792
+ 20
+6264479.78054495
+ 10
+568582.5501834125
+ 20
+6264479.249794716
+ 10
+568582.7101333035
+ 20
+6264478.719539963
+ 10
+568582.9201186035
+ 20
+6264478.220496888
+ 10
+568583.1497120741
+ 20
+6264477.729944569
+ 10
+568583.4200035317
+ 20
+6264477.24967283
+ 10
+568583.7200728433
+ 20
+6264476.799917584
+ 10
+568584.0600307641
+ 20
+6264476.3604595745
+ 10
+568578.8402093324
+ 20
+6264481.819719707
+ 10
+568583.1402586191
+ 20
+6264484.909769784
+  0
+LWPOLYLINE
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+7
+ 70
+0
+ 10
+568608.7197628205
+ 20
+6264457.069452698
+ 10
+568605.0196513848
+ 20
+6264455.63021708
+ 10
+568604.1597997018
+ 20
+6264455.279908029
+ 10
+568594.1003914364
+ 20
+6264465.8303774055
+ 10
+568602.6499197194
+ 20
+6264470.889793466
+ 10
+568610.8701950386
+ 20
+6264458.240378077
+ 10
+568608.7197628205
+ 20
+6264457.069452698
+  0
+LWPOLYLINE
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+28
+ 70
+0
+ 10
+568583.2097360877
+ 20
+6264485.059538087
+ 10
+568592.5000541792
+ 20
+6264491.650140403
+ 10
+568598.5898955844
+ 20
+6264481.010073977
+ 10
+568611.750319851
+ 20
+6264458.710339391
+ 10
+568610.8701950386
+ 20
+6264458.240378077
+ 10
+568602.6499197194
+ 20
+6264470.889793466
+ 10
+568594.1003914364
+ 20
+6264465.8303774055
+ 10
+568589.7199653427
+ 20
+6264470.409658264
+ 10
+568584.1098112131
+ 20
+6264476.300513643
+ 10
+568584.0600307641
+ 20
+6264476.3604595745
+ 10
+568583.7200728433
+ 20
+6264476.799917584
+ 10
+568583.4200035317
+ 20
+6264477.24967283
+ 10
+568583.1497120741
+ 20
+6264477.729944569
+ 10
+568582.9201186035
+ 20
+6264478.220496888
+ 10
+568582.7101333035
+ 20
+6264478.719539963
+ 10
+568582.5501834125
+ 20
+6264479.249794716
+ 10
+568582.4202037792
+ 20
+6264479.78054495
+ 10
+568582.3398025259
+ 20
+6264480.320281407
+ 10
+568582.279636
+ 20
+6264480.859601788
+ 10
+568582.2601902633
+ 20
+6264481.410314011
+ 10
+568582.2899115657
+ 20
+6264481.950009555
+ 10
+568582.3496030819
+ 20
+6264482.490200574
+ 10
+568582.4603088977
+ 20
+6264483.0304543525
+ 10
+568582.5902343573
+ 20
+6264483.560307248
+ 10
+568582.7602407428
+ 20
+6264484.070436365
+ 10
+568582.9802235056
+ 20
+6264484.569532171
+ 10
+568583.1402586191
+ 20
+6264484.909769784
+ 10
+568583.2097360877
+ 20
+6264485.059538087
+  0
+LWPOLYLINE
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+10
+ 70
+0
+ 10
+568630.0
+ 20
+6264470.513695477
+ 10
+568626.8302822058
+ 20
+6264468.100295881
+ 10
+568626.2803483709
+ 20
+6264467.700255497
+ 10
+568620.5998917455
+ 20
+6264463.870338593
+ 10
+568614.739948863
+ 20
+6264460.329833998
+ 10
+568611.750319851
+ 20
+6264458.710339391
+ 10
+568598.5898955844
+ 20
+6264481.010073977
+ 10
+568620.4400001753
+ 20
+6264493.749469054
+ 10
+568630.0
+ 20
+6264477.173770007
+ 10
+568630.0
+ 20
+6264470.513695477
+  0
+LWPOLYLINE
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+7
+ 70
+0
+ 10
+568616.8352060214
+ 20
+6264500.0
+ 10
+568618.6603833507
+ 20
+6264496.830001522
+ 10
+568620.4400001753
+ 20
+6264493.749469054
+ 10
+568598.5898955844
+ 20
+6264481.010073977
+ 10
+568592.5000541792
+ 20
+6264491.650140403
+ 10
+568604.1127381541
+ 20
+6264500.0
+ 10
+568616.8352060214
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568604.1127381541
+ 20
+6264500.0
+ 10
+568592.5000541792
+ 20
+6264491.650140403
+ 10
+568587.7173603937
+ 20
+6264500.0
+ 10
+568604.1127381541
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568548.1277152508
+ 20
+6264415.0
+ 10
+568553.8803154841
+ 20
+6264418.750243959
+ 10
+568563.4686657466
+ 20
+6264415.0
+ 10
+568548.1277152508
+ 20
+6264415.0
+  0
+LWPOLYLINE
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+20
+ 70
+0
+ 10
+568630.0
+ 20
+6264446.834052668
+ 10
+568628.8703199519
+ 20
+6264444.519445376
+ 10
+568628.179784629
+ 20
+6264443.10949761
+ 10
+568619.4502708262
+ 20
+6264425.11973521
+ 10
+568616.0702601119
+ 20
+6264418.139658414
+ 10
+568614.5550555766
+ 20
+6264415.0
+ 10
+568613.3289729196
+ 20
+6264415.0
+ 10
+568594.1603103967
+ 20
+6264419.909737775
+ 10
+568595.2096212854
+ 20
+6264423.370141181
+ 10
+568596.5801128724
+ 20
+6264427.880096505
+ 10
+568599.9398134353
+ 20
+6264439.109659968
+ 10
+568600.1602958953
+ 20
+6264439.829982977
+ 10
+568601.2303122806
+ 20
+6264443.510086073
+ 10
+568606.8098097165
+ 20
+6264445.499905466
+ 10
+568612.2802997894
+ 20
+6264447.819934541
+ 10
+568617.6103852415
+ 20
+6264450.439689642
+ 10
+568622.7798307189
+ 20
+6264453.359586344
+ 10
+568626.1597316212
+ 20
+6264455.490247487
+ 10
+568630.0
+ 20
+6264451.772500538
+ 10
+568630.0
+ 20
+6264446.834052668
+  0
+LWPOLYLINE
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568592.7220402507
+ 20
+6264415.0
+ 10
+568593.7296822439
+ 20
+6264418.459985461
+ 10
+568594.1603103967
+ 20
+6264419.909737775
+ 10
+568613.3289729196
+ 20
+6264415.0
+ 10
+568592.7220402507
+ 20
+6264415.0
+  0
+LWPOLYLINE
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+16
+ 70
+0
+ 10
+568587.7173603937
+ 20
+6264500.0
+ 10
+568592.5000541792
+ 20
+6264491.650140403
+ 10
+568583.1402586191
+ 20
+6264484.909769784
+ 10
+568583.2097360877
+ 20
+6264485.059538087
+ 10
+568583.4997927754
+ 20
+6264485.540516891
+ 10
+568583.7997316539
+ 20
+6264485.99016372
+ 10
+568584.1403551615
+ 20
+6264486.410068705
+ 10
+568584.5097281302
+ 20
+6264486.810482934
+ 10
+568584.9102558708
+ 20
+6264487.190245215
+ 10
+568585.3198792645
+ 20
+6264487.539803459
+ 10
+568585.5302586516
+ 20
+6264487.690009779
+ 10
+568584.7796516721
+ 20
+6264489.029528664
+ 10
+568580.2398190716
+ 20
+6264496.999571627
+ 10
+568577.9799178698
+ 20
+6264496.490171081
+ 10
+568575.9716287734
+ 20
+6264500.0
+ 10
+568587.7173603937
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+8
+ 70
+0
+ 10
+568535.0
+ 20
+6264448.557788757
+ 10
+568549.5600264517
+ 20
+6264457.710067629
+ 10
+568550.0996179932
+ 20
+6264456.819581293
+ 10
+568559.4099720886
+ 20
+6264433.709525952
+ 10
+568544.9599336009
+ 20
+6264424.6803116575
+ 10
+568540.1901841103
+ 20
+6264421.629963047
+ 10
+568535.0
+ 20
+6264429.60822187
+ 10
+568535.0
+ 20
+6264448.557788757
+  0
+LWPOLYLINE
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+6
+ 70
+0
+ 10
+568535.0
+ 20
+6264471.617532715
+ 10
+568557.4397203856
+ 20
+6264466.4197106855
+ 10
+568548.2803137518
+ 20
+6264459.819793668
+ 10
+568549.5600264517
+ 20
+6264457.710067629
+ 10
+568535.0
+ 20
+6264448.557788757
+ 10
+568535.0
+ 20
+6264471.617532715
+  0
+LWPOLYLINE
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+7
+ 70
+0
+ 10
+568535.0
+ 20
+6264500.0
+ 10
+568540.6231637546
+ 20
+6264500.0
+ 10
+568548.3296979639
+ 20
+6264486.629556259
+ 10
+568559.2500955362
+ 20
+6264467.709898487
+ 10
+568557.4397203856
+ 20
+6264466.4197106855
+ 10
+568535.0
+ 20
+6264471.617532715
+ 10
+568535.0
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568571.0431868688
+ 20
+6264500.0
+ 10
+568548.3296979639
+ 20
+6264486.629556259
+ 10
+568540.6231637546
+ 20
+6264500.0
+ 10
+568571.0431868688
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+10
+ 70
+0
+ 10
+568575.9716287734
+ 20
+6264500.0
+ 10
+568577.9799178698
+ 20
+6264496.490171081
+ 10
+568580.2398190716
+ 20
+6264496.999571627
+ 10
+568584.7796516721
+ 20
+6264489.029528664
+ 10
+568577.8897018892
+ 20
+6264482.809816025
+ 10
+568568.829636271
+ 20
+6264474.620260525
+ 10
+568559.2500955362
+ 20
+6264467.709898487
+ 10
+568548.3296979639
+ 20
+6264486.629556259
+ 10
+568571.0431868688
+ 20
+6264500.0
+ 10
+568575.9716287734
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+13
+ 70
+0
+ 10
+568583.1402586191
+ 20
+6264484.909769784
+ 10
+568578.8402093324
+ 20
+6264481.819719707
+ 10
+568577.8897018892
+ 20
+6264482.809816025
+ 10
+568584.7796516721
+ 20
+6264489.029528664
+ 10
+568585.5302586516
+ 20
+6264487.690009779
+ 10
+568585.3198792645
+ 20
+6264487.539803459
+ 10
+568584.9102558708
+ 20
+6264487.190245215
+ 10
+568584.5097281302
+ 20
+6264486.810482934
+ 10
+568584.1403551615
+ 20
+6264486.410068705
+ 10
+568583.7997316539
+ 20
+6264485.99016372
+ 10
+568583.4997927754
+ 20
+6264485.540516891
+ 10
+568583.2097360877
+ 20
+6264485.059538087
+ 10
+568583.1402586191
+ 20
+6264484.909769784
+  0
+LWPOLYLINE
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568535.0
+ 20
+6264429.60822187
+ 10
+568540.1901841103
+ 20
+6264421.629963047
+ 10
+568535.0
+ 20
+6264418.305568226
+ 10
+568535.0
+ 20
+6264429.60822187
+  0
+LWPOLYLINE
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+9
+ 70
+0
+ 10
+568578.8402093324
+ 20
+6264481.819719707
+ 10
+568584.0600307641
+ 20
+6264476.3604595745
+ 10
+568584.1098112131
+ 20
+6264476.300513643
+ 10
+568589.7199653427
+ 20
+6264470.409658264
+ 10
+568576.0498742678
+ 20
+6264448.939509161
+ 10
+568572.6396671956
+ 20
+6264441.319712923
+ 10
+568559.9700004302
+ 20
+6264466.610032384
+ 10
+568568.829636271
+ 20
+6264474.620260525
+ 10
+568578.8402093324
+ 20
+6264481.819719707
+  0
+LWPOLYLINE
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+7
+ 70
+0
+ 10
+568550.2498441943
+ 20
+6264458.139465035
+ 10
+568559.2801173944
+ 20
+6264465.980521706
+ 10
+568559.9700004302
+ 20
+6264466.610032384
+ 10
+568572.6396671956
+ 20
+6264441.319712923
+ 10
+568562.8303974704
+ 20
+6264435.840432881
+ 10
+568550.0996179932
+ 20
+6264456.819581293
+ 10
+568550.2498441943
+ 20
+6264458.139465035
+  0
+LWPOLYLINE
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+8
+ 70
+0
+ 10
+568594.1003914364
+ 20
+6264465.8303774055
+ 10
+568604.1597997018
+ 20
+6264455.279908029
+ 10
+568591.2499634721
+ 20
+6264450.029980801
+ 10
+568577.6297456417
+ 20
+6264444.099847605
+ 10
+568572.6396671956
+ 20
+6264441.319712923
+ 10
+568576.0498742678
+ 20
+6264448.939509161
+ 10
+568589.7199653427
+ 20
+6264470.409658264
+ 10
+568594.1003914364
+ 20
+6264465.8303774055
+  0
+LWPOLYLINE
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568562.8303974704
+ 20
+6264435.840432881
+ 10
+568559.4099720886
+ 20
+6264433.709525952
+ 10
+568550.0996179932
+ 20
+6264456.819581293
+ 10
+568562.8303974704
+ 20
+6264435.840432881
+  0
+LWPOLYLINE
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568568.829636271
+ 20
+6264474.620260525
+ 10
+568577.8897018892
+ 20
+6264482.809816025
+ 10
+568578.8402093324
+ 20
+6264481.819719707
+ 10
+568568.829636271
+ 20
+6264474.620260525
+  0
+LWPOLYLINE
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+16
+ 70
+0
+ 10
+568563.4686657466
+ 20
+6264415.0
+ 10
+568553.8803154841
+ 20
+6264418.750243959
+ 10
+568558.829868249
+ 20
+6264421.960331082
+ 10
+568565.5903116676
+ 20
+6264426.170436602
+ 10
+568572.3203377889
+ 20
+6264430.280005891
+ 10
+568576.339688802
+ 20
+6264432.86998265
+ 10
+568580.5301927514
+ 20
+6264435.159607216
+ 10
+568584.8799376128
+ 20
+6264437.160242304
+ 10
+568587.1403889903
+ 20
+6264438.049850526
+ 10
+568592.8401824636
+ 20
+6264438.879860657
+ 10
+568588.8199890163
+ 20
+6264425.300316598
+ 10
+568587.3902903895
+ 20
+6264420.510309245
+ 10
+568584.0196517066
+ 20
+6264421.4701214
+ 10
+568581.6997125497
+ 20
+6264415.640041342
+ 10
+568581.4579872307
+ 20
+6264415.0
+ 10
+568563.4686657466
+ 20
+6264415.0
+  0
+LWPOLYLINE
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+16
+ 70
+0
+ 10
+568581.4579872307
+ 20
+6264415.0
+ 10
+568581.6997125497
+ 20
+6264415.640041342
+ 10
+568584.0196517066
+ 20
+6264421.4701214
+ 10
+568587.3902903895
+ 20
+6264420.510309245
+ 10
+568588.8199890163
+ 20
+6264425.300316598
+ 10
+568592.8401824636
+ 20
+6264438.879860657
+ 10
+568593.3101867116
+ 20
+6264440.63008529
+ 10
+568601.2303122806
+ 20
+6264443.510086073
+ 10
+568600.1602958953
+ 20
+6264439.829982977
+ 10
+568599.9398134353
+ 20
+6264439.109659968
+ 10
+568596.5801128724
+ 20
+6264427.880096505
+ 10
+568595.2096212854
+ 20
+6264423.370141181
+ 10
+568594.1603103967
+ 20
+6264419.909737775
+ 10
+568593.7296822439
+ 20
+6264418.459985461
+ 10
+568592.7220402507
+ 20
+6264415.0
+ 10
+568581.4579872307
+ 20
+6264415.0
+  0
+LWPOLYLINE
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+568624.1717617302
+ 20
+6264500.0
+ 10
+568618.6603833507
+ 20
+6264496.830001522
+ 10
+568616.8352060214
+ 20
+6264500.0
+ 10
+568624.1717617302
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+PARCELLES
+100
+AcDbPolyline
+ 90
+6
+ 70
+0
+ 10
+568630.0
+ 20
+6264500.0
+ 10
+568630.0
+ 20
+6264477.173770007
+ 10
+568620.4400001753
+ 20
+6264493.749469054
+ 10
+568618.6603833507
+ 20
+6264496.830001522
+ 10
+568624.1717617302
+ 20
+6264500.0
+ 10
+568630.0
+ 20
+6264500.0
+  0
+LWPOLYLINE
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+PROPRIETE
+100
+AcDbPolyline
+ 90
+9
+ 70
+0
+ 10
+568568.829636271
+ 20
+6264474.620260525
+ 10
+568578.8402093324
+ 20
+6264481.819719707
+ 10
+568584.0600307641
+ 20
+6264476.3604595745
+ 10
+568584.1098112131
+ 20
+6264476.300513643
+ 10
+568589.7199653427
+ 20
+6264470.409658264
+ 10
+568576.0498742678
+ 20
+6264448.939509161
+ 10
+568572.6396671956
+ 20
+6264441.319712923
+ 10
+568559.9700004302
+ 20
+6264466.610032384
+ 10
+568568.829636271
+ 20
+6264474.620260525
+  0
+LWPOLYLINE
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+MAISON
+100
+AcDbPolyline
+ 90
+7
+ 70
+0
+ 10
+568584.0700337456
+ 20
+6264462.670260005
+ 10
+568583.2100136685
+ 20
+6264461.130392993
+ 10
+568583.6423299178
+ 20
+6264460.86416672
+ 10
+568580.4365109013
+ 20
+6264455.829129871
+ 10
+568568.6700564472
+ 20
+6264463.080321945
+ 10
+568572.8503694739
+ 20
+6264469.600329659
+ 10
+568584.0700337456
+ 20
+6264462.670260005
+  0
+LWPOLYLINE
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+MAISON_VOISINE
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568592.4998688891
+ 20
+6264455.40957279
+ 10
+568589.3597360674
+ 20
+6264450.330105518
+ 10
+568580.4365109013
+ 20
+6264455.829129871
+ 10
+568583.6423299178
+ 20
+6264460.86416672
+ 10
+568592.4998688891
+ 20
+6264455.40957279
+  0
+LWPOLYLINE
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+MUR_MITOYEN
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+568583.6423299178
+ 20
+6264460.86416672
+ 10
+568580.4365109013
+ 20
+6264455.829129871
+  0
+LWPOLYLINE
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+LIMITE_MITOYENNE
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568589.6855255
+ 20
+6264470.445821287
+ 10
+568589.7199653427
+ 20
+6264470.409658264
+ 10
+568576.0498742678
+ 20
+6264448.939509161
+ 10
+568572.6396671956
+ 20
+6264441.319712923
+ 10
+568572.6107350135
+ 20
+6264441.37746536
+  0
+LWPOLYLINE
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+LIMITE_AC0131
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+568589.7199653427
+ 20
+6264470.409658264
+ 10
+568584.1098112131
+ 20
+6264476.300513643
+  0
+LWPOLYLINE
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+ZONE_INFILTRATION
+100
+AcDbPolyline
+ 90
+11
+ 70
+0
+ 10
+568578.4743487794
+ 20
+6264477.861324046
+ 10
+568581.8368120769
+ 20
+6264474.344621019
+ 10
+568581.9373634725
+ 20
+6264474.231583771
+ 10
+568585.9285649648
+ 20
+6264470.040684514
+ 10
+568584.7214504057
+ 20
+6264468.144798858
+ 10
+568575.4779099043
+ 20
+6264473.854272687
+ 10
+568575.053017498
+ 20
+6264474.089020078
+ 10
+568574.6073638217
+ 20
+6264474.281458888
+ 10
+568574.1451494269
+ 20
+6264474.429775266
+ 10
+568573.8053014256
+ 20
+6264474.503412802
+ 10
+568578.4743487794
+ 20
+6264477.861324046
+  0
+LWPOLYLINE
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+1205
+ 70
+0
+ 10
+568500.1786595443
+ 20
+6264399.962464872
+ 10
+568500.4039881764
+ 20
+6264400.506456311
+ 10
+568500.4047454065
+ 20
+6264400.508572627
+ 10
+568500.4254209307
+ 20
+6264400.55228735
+ 10
+568500.4619290184
+ 20
+6264400.613197414
+ 10
+568500.7394931228
+ 20
+6264401.13248333
+ 10
+568500.8285010605
+ 20
+6264401.347367502
+ 10
+568500.925420932
+ 20
+6264401.552287353
+ 10
+568500.9502816902
+ 20
+6264401.593765022
+ 10
+568500.9790882609
+ 20
+6264401.632606186
+ 10
+568501.0115632189
+ 20
+6264401.6684367815
+ 10
+568501.0473938136
+ 20
+6264401.700911739
+ 10
+568501.0862349791
+ 20
+6264401.729718311
+ 10
+568501.267645513
+ 20
+6264401.838451601
+ 10
+568501.4995185399
+ 20
+6264401.962390315
+ 10
+568501.9890979026
+ 20
+6264402.289516784
+ 10
+568502.4442558058
+ 20
+6264402.663055221
+ 10
+568502.8606088299
+ 20
+6264403.079408242
+ 10
+568503.2341472678
+ 20
+6264403.534566144
+ 10
+568503.5612737401
+ 20
+6264404.024145505
+ 10
+568503.8388378401
+ 20
+6264404.54343141
+ 10
+568504.0641664737
+ 20
+6264405.08742285
+ 10
+568504.2350896031
+ 20
+6264405.65088089
+ 10
+568504.349961145
+ 20
+6264406.228379123
+ 10
+568504.4076748237
+ 20
+6264406.814355924
+ 10
+568504.4076748248
+ 20
+6264407.403168016
+ 10
+568504.3499611486
+ 20
+6264407.989144817
+ 10
+568504.235089609
+ 20
+6264408.56664305
+ 10
+568504.064166482
+ 20
+6264409.130101091
+ 10
+568503.8388378506
+ 20
+6264409.674092532
+ 10
+568503.5612737527
+ 20
+6264410.193378437
+ 10
+568503.2341472824
+ 20
+6264410.6829578
+ 10
+568503.0841841892
+ 20
+6264410.865688358
+ 10
+568502.9502816917
+ 20
+6264411.0462349765
+ 10
+568502.925420932
+ 20
+6264411.087712648
+ 10
+568502.9047454066
+ 20
+6264411.131427374
+ 10
+568502.8884542312
+ 20
+6264411.176958159
+ 10
+568502.8767043013
+ 20
+6264411.223866508
+ 10
+568502.8696087726
+ 20
+6264411.271700678
+ 10
+568502.86
+ 20
+6264411.467291734
+ 10
+568502.86
+ 20
+6264413.1727082655
+ 10
+568502.8696087726
+ 20
+6264413.368299322
+ 10
+568502.8767043013
+ 20
+6264413.416133492
+ 10
+568502.8884542317
+ 20
+6264413.463041843
+ 10
+568502.9784047186
+ 20
+6264413.714436613
+ 10
+568503.0365912223
+ 20
+6264413.854911259
+ 10
+568503.2075143496
+ 20
+6264414.418369301
+ 10
+568503.3223858896
+ 20
+6264414.995867533
+ 10
+568503.3382374248
+ 20
+6264415.156810873
+ 10
+568503.3767043013
+ 20
+6264415.416133492
+ 10
+568503.3884542317
+ 20
+6264415.463041843
+ 10
+568503.4047454073
+ 20
+6264415.508572629
+ 10
+568503.4254209307
+ 20
+6264415.55228735
+ 10
+568503.4619290184
+ 20
+6264415.613197414
+ 10
+568503.7394931228
+ 20
+6264416.13248333
+ 10
+568503.8285010605
+ 20
+6264416.347367502
+ 10
+568503.925420932
+ 20
+6264416.552287353
+ 10
+568503.9502816902
+ 20
+6264416.593765022
+ 10
+568503.9790882609
+ 20
+6264416.632606186
+ 10
+568504.1105975932
+ 20
+6264416.777704375
+ 10
+568504.402295625
+ 20
+6264417.069402407
+ 10
+568504.5473938136
+ 20
+6264417.200911739
+ 10
+568504.5862349806
+ 20
+6264417.229718312
+ 10
+568504.725089141
+ 20
+6264417.312944293
+ 10
+568505.2146685023
+ 20
+6264417.640070764
+ 10
+568505.6698264041
+ 20
+6264418.013609202
+ 10
+568506.0861794265
+ 20
+6264418.429962224
+ 10
+568506.27746674
+ 20
+6264418.663046491
+ 10
+568506.4302629381
+ 20
+6264418.15934493
+ 10
+568506.6555915708
+ 20
+6264417.615353489
+ 10
+568506.93315567
+ 20
+6264417.096067584
+ 10
+568507.2602821414
+ 20
+6264416.606488222
+ 10
+568507.2697183099
+ 20
+6264416.593765022
+ 10
+568507.294579068
+ 20
+6264416.552287353
+ 10
+568507.3152545927
+ 20
+6264416.508572629
+ 10
+568507.3315457684
+ 20
+6264416.463041843
+ 10
+568507.3432956986
+ 20
+6264416.416133492
+ 10
+568507.3503912274
+ 20
+6264416.368299322
+ 10
+568507.36
+ 20
+6264416.1727082655
+ 10
+568507.36
+ 20
+6264412.967291727
+ 10
+568507.3581256951
+ 20
+6264412.929139374
+ 10
+568507.3581256963
+ 20
+6264412.340327282
+ 10
+568507.4158393748
+ 20
+6264411.7543504825
+ 10
+568507.5307109164
+ 20
+6264411.1768522505
+ 10
+568507.7016340452
+ 20
+6264410.61339421
+ 10
+568507.9269626782
+ 20
+6264410.069402771
+ 10
+568508.2045267774
+ 20
+6264409.550116868
+ 10
+568508.5316532489
+ 20
+6264409.060537507
+ 10
+568508.9051916859
+ 20
+6264408.605379606
+ 10
+568509.321544709
+ 20
+6264408.189026583
+ 10
+568509.7767026111
+ 20
+6264407.815488148
+ 10
+568510.2662819728
+ 20
+6264407.488361677
+ 10
+568510.785567877
+ 20
+6264407.210797579
+ 10
+568511.329559317
+ 20
+6264406.985468947
+ 10
+568511.8930173574
+ 20
+6264406.81454582
+ 10
+568512.4705155896
+ 20
+6264406.699674279
+ 10
+568513.0564923899
+ 20
+6264406.641960602
+ 10
+568513.6453044811
+ 20
+6264406.641960603
+ 10
+568514.2312812813
+ 20
+6264406.69967428
+ 10
+568514.7180670705
+ 20
+6264406.796501994
+ 10
+568514.8117006782
+ 20
+6264406.810391228
+ 10
+568515.0072917297
+ 20
+6264406.82
+ 10
+568515.7127082703
+ 20
+6264406.82
+ 10
+568515.9082993218
+ 20
+6264406.810391228
+ 10
+568515.9561334919
+ 20
+6264406.803295699
+ 10
+568516.0030418441
+ 20
+6264406.791545768
+ 10
+568516.0478895735
+ 20
+6264406.775498995
+ 10
+568516.6113476142
+ 20
+6264406.604575866
+ 10
+568517.1888458467
+ 20
+6264406.489704325
+ 10
+568517.7748226472
+ 20
+6264406.431990647
+ 10
+568518.363634739
+ 20
+6264406.431990647
+ 10
+568518.9496115396
+ 20
+6264406.489704323
+ 10
+568519.5271097723
+ 20
+6264406.604575863
+ 10
+568520.0905678133
+ 20
+6264406.775498991
+ 10
+568520.6345592535
+ 20
+6264407.000827623
+ 10
+568521.1538451582
+ 20
+6264407.278391721
+ 10
+568521.6434245202
+ 20
+6264407.605518191
+ 10
+568522.0985824226
+ 20
+6264407.9790566275
+ 10
+568522.514935446
+ 20
+6264408.39540965
+ 10
+568522.888473883
+ 20
+6264408.850567552
+ 10
+568523.2156003546
+ 20
+6264409.340146913
+ 10
+568523.4931644539
+ 20
+6264409.859432817
+ 10
+568523.7184930868
+ 20
+6264410.403424257
+ 10
+568523.8871204491
+ 20
+6264410.95931417
+ 10
+568523.9047454073
+ 20
+6264411.008572629
+ 10
+568523.9254209307
+ 20
+6264411.05228735
+ 10
+568523.9619290184
+ 20
+6264411.113197414
+ 10
+568524.2394931228
+ 20
+6264411.63248333
+ 10
+568524.3285010605
+ 20
+6264411.847367502
+ 10
+568524.425420932
+ 20
+6264412.052287353
+ 10
+568524.4502816902
+ 20
+6264412.093765022
+ 10
+568524.4790882609
+ 20
+6264412.132606186
+ 10
+568524.6105975932
+ 20
+6264412.277704375
+ 10
+568524.902295625
+ 20
+6264412.569402407
+ 10
+568525.0473938136
+ 20
+6264412.700911739
+ 10
+568525.0862349791
+ 20
+6264412.729718311
+ 10
+568525.1458687449
+ 20
+6264412.765461414
+ 10
+568525.6278632301
+ 20
+6264413.023092834
+ 10
+568526.1174425886
+ 20
+6264413.350219304
+ 10
+568526.5200692135
+ 20
+6264413.680646434
+ 10
+568526.5862349791
+ 20
+6264413.729718311
+ 10
+568526.6458687449
+ 20
+6264413.765461414
+ 10
+568527.1278632301
+ 20
+6264414.023092834
+ 10
+568527.6174425886
+ 20
+6264414.350219304
+ 10
+568528.0200692135
+ 20
+6264414.680646434
+ 10
+568528.0862349791
+ 20
+6264414.729718311
+ 10
+568528.1277126495
+ 20
+6264414.75457907
+ 10
+568528.1714273738
+ 20
+6264414.775254594
+ 10
+568528.2169581545
+ 20
+6264414.791545768
+ 10
+568528.263866508
+ 20
+6264414.803295699
+ 10
+568528.3117006782
+ 20
+6264414.810391228
+ 10
+568528.5072917297
+ 20
+6264414.82
+ 10
+568529.7127082703
+ 20
+6264414.82
+ 10
+568529.9082993218
+ 20
+6264414.810391228
+ 10
+568529.9561334874
+ 20
+6264414.8032957
+ 10
+568530.0311726249
+ 20
+6264414.784499374
+ 10
+568530.6086708573
+ 20
+6264414.669627833
+ 10
+568531.1946476579
+ 20
+6264414.611914155
+ 10
+568531.7834597497
+ 20
+6264414.611914154
+ 10
+568532.3694365504
+ 20
+6264414.669627831
+ 10
+568532.9469347831
+ 20
+6264414.784499371
+ 10
+568533.5103928241
+ 20
+6264414.955422498
+ 10
+568534.0543842645
+ 20
+6264415.18075113
+ 10
+568534.5736701692
+ 20
+6264415.458315228
+ 10
+568535.0632495313
+ 20
+6264415.7854416985
+ 10
+568535.5184074338
+ 20
+6264416.158980135
+ 10
+568535.9347604573
+ 20
+6264416.575333158
+ 10
+568536.3082988944
+ 20
+6264417.030491059
+ 10
+568536.6354253661
+ 20
+6264417.520070421
+ 10
+568536.9129894655
+ 20
+6264418.039356325
+ 10
+568537.1383180985
+ 20
+6264418.583347764
+ 10
+568537.3092412272
+ 20
+6264419.146805805
+ 10
+568537.3884542313
+ 20
+6264419.463041842
+ 10
+568537.4047454073
+ 20
+6264419.508572629
+ 10
+568537.4254209307
+ 20
+6264419.55228735
+ 10
+568537.4619290184
+ 20
+6264419.613197414
+ 10
+568537.7394931228
+ 20
+6264420.13248333
+ 10
+568537.8285010605
+ 20
+6264420.347367502
+ 10
+568537.925420932
+ 20
+6264420.552287353
+ 10
+568537.9502816902
+ 20
+6264420.593765022
+ 10
+568537.9790882609
+ 20
+6264420.632606186
+ 10
+568538.0115632189
+ 20
+6264420.6684367815
+ 10
+568538.0473938136
+ 20
+6264420.700911739
+ 10
+568538.0862349791
+ 20
+6264420.729718311
+ 10
+568538.1458687449
+ 20
+6264420.765461414
+ 10
+568538.6278632301
+ 20
+6264421.023092834
+ 10
+568539.1174425886
+ 20
+6264421.350219304
+ 10
+568539.5200692135
+ 20
+6264421.680646434
+ 10
+568539.5862349791
+ 20
+6264421.729718311
+ 10
+568539.6277126495
+ 20
+6264421.75457907
+ 10
+568539.6714273738
+ 20
+6264421.775254594
+ 10
+568539.7169581545
+ 20
+6264421.791545768
+ 10
+568540.0418721195
+ 20
+6264421.87293248
+ 10
+568540.0578724247
+ 20
+6264421.876115139
+ 10
+568540.6213304063
+ 20
+6264422.047038257
+ 10
+568541.1653217906
+ 20
+6264422.272366869
+ 10
+568541.3326325034
+ 20
+6264422.351498943
+ 10
+568541.5475166837
+ 20
+6264422.440506885
+ 10
+568542.0668025828
+ 20
+6264422.718070981
+ 10
+568542.1277126484
+ 20
+6264422.754579069
+ 10
+568542.1714273738
+ 20
+6264422.775254594
+ 10
+568542.2169581545
+ 20
+6264422.791545768
+ 10
+568542.263866508
+ 20
+6264422.803295699
+ 10
+568542.3117006782
+ 20
+6264422.810391228
+ 10
+568542.5072917297
+ 20
+6264422.82
+ 10
+568543.7127082703
+ 20
+6264422.82
+ 10
+568543.9082993234
+ 20
+6264422.810391228
+ 10
+568544.1354887561
+ 20
+6264422.776690859
+ 10
+568544.7214655561
+ 20
+6264422.718977182
+ 10
+568545.3102776472
+ 20
+6264422.718977182
+ 10
+568545.8962544472
+ 20
+6264422.776690859
+ 10
+568546.4737526791
+ 20
+6264422.891562399
+ 10
+568547.0372107192
+ 20
+6264423.062485527
+ 10
+568547.5812021588
+ 20
+6264423.287814159
+ 10
+568548.100488063
+ 20
+6264423.565378256
+ 10
+568548.5900674243
+ 20
+6264423.892504727
+ 10
+568549.0452253262
+ 20
+6264424.266043162
+ 10
+568549.4615783491
+ 20
+6264424.682396185
+ 10
+568549.835116786
+ 20
+6264425.137554086
+ 10
+568550.1622432573
+ 20
+6264425.627133446
+ 10
+568550.4398073565
+ 20
+6264426.146419349
+ 10
+568550.6651359894
+ 20
+6264426.690410788
+ 10
+568550.8360591183
+ 20
+6264427.2538688285
+ 10
+568550.8884542306
+ 20
+6264427.46304184
+ 10
+568550.9047454073
+ 20
+6264427.508572629
+ 10
+568550.9254209307
+ 20
+6264427.55228735
+ 10
+568550.9619290184
+ 20
+6264427.613197414
+ 10
+568551.2394931228
+ 20
+6264428.13248333
+ 10
+568551.3285010605
+ 20
+6264428.347367502
+ 10
+568551.425420932
+ 20
+6264428.552287353
+ 10
+568551.4502816902
+ 20
+6264428.593765022
+ 10
+568551.4790882609
+ 20
+6264428.632606186
+ 10
+568551.6105975932
+ 20
+6264428.777704375
+ 10
+568552.902295625
+ 20
+6264430.069402407
+ 10
+568553.0473938136
+ 20
+6264430.200911739
+ 10
+568553.0862349791
+ 20
+6264430.229718311
+ 10
+568553.1458687449
+ 20
+6264430.265461414
+ 10
+568553.6278632301
+ 20
+6264430.523092834
+ 10
+568554.1174425886
+ 20
+6264430.850219304
+ 10
+568554.5200692135
+ 20
+6264431.180646434
+ 10
+568554.5862349791
+ 20
+6264431.229718311
+ 10
+568554.6277126495
+ 20
+6264431.25457907
+ 10
+568554.6714273738
+ 20
+6264431.275254594
+ 10
+568554.7169581545
+ 20
+6264431.291545768
+ 10
+568555.0418721195
+ 20
+6264431.37293248
+ 10
+568555.0578724247
+ 20
+6264431.376115139
+ 10
+568555.6213304063
+ 20
+6264431.547038257
+ 10
+568556.1653217906
+ 20
+6264431.772366869
+ 10
+568556.1714273714
+ 20
+6264431.775254593
+ 10
+568556.2169581545
+ 20
+6264431.791545768
+ 10
+568556.263866508
+ 20
+6264431.803295699
+ 10
+568556.3117006782
+ 20
+6264431.810391228
+ 10
+568556.36
+ 20
+6264431.812764022
+ 10
+568556.4082993218
+ 20
+6264431.810391228
+ 10
+568556.4561334919
+ 20
+6264431.803295699
+ 10
+568556.5030418456
+ 20
+6264431.791545768
+ 10
+568556.7880570237
+ 20
+6264431.689565707
+ 10
+568556.8626318597
+ 20
+6264431.658675798
+ 10
+568557.4260899002
+ 20
+6264431.487752672
+ 10
+568558.0035881322
+ 20
+6264431.372881133
+ 10
+568558.5895649323
+ 20
+6264431.315167457
+ 10
+568559.1783770233
+ 20
+6264431.315167459
+ 10
+568559.764353823
+ 20
+6264431.372881137
+ 10
+568560.3418520546
+ 20
+6264431.487752679
+ 10
+568560.9053100944
+ 20
+6264431.6586758075
+ 10
+568561.4493015334
+ 20
+6264431.88400444
+ 10
+568561.9685874368
+ 20
+6264432.161568539
+ 10
+568562.4581667975
+ 20
+6264432.488695011
+ 10
+568562.9133246985
+ 20
+6264432.862233447
+ 10
+568563.3296777206
+ 20
+6264433.27858647
+ 10
+568563.7032161563
+ 20
+6264433.733744372
+ 10
+568564.0303426266
+ 20
+6264434.223323733
+ 10
+568564.3079067247
+ 20
+6264434.742609637
+ 10
+568564.5332353566
+ 20
+6264435.286601076
+ 10
+568564.7041584842
+ 20
+6264435.850059116
+ 10
+568564.8190300247
+ 20
+6264436.427557348
+ 10
+568564.8482726974
+ 20
+6264436.724463185
+ 10
+568564.8767043013
+ 20
+6264436.916133492
+ 10
+568564.8884542317
+ 20
+6264436.963041843
+ 10
+568564.9047454073
+ 20
+6264437.008572629
+ 10
+568564.925420932
+ 20
+6264437.052287353
+ 10
+568564.9502816902
+ 20
+6264437.093765022
+ 10
+568564.9790882609
+ 20
+6264437.132606186
+ 10
+568565.1105975932
+ 20
+6264437.277704375
+ 10
+568565.902295625
+ 20
+6264438.069402407
+ 10
+568566.0473938136
+ 20
+6264438.200911739
+ 10
+568566.0862349791
+ 20
+6264438.229718311
+ 10
+568566.1458687449
+ 20
+6264438.265461414
+ 10
+568566.6278632301
+ 20
+6264438.523092834
+ 10
+568567.1174425886
+ 20
+6264438.850219304
+ 10
+568567.5200692135
+ 20
+6264439.180646434
+ 10
+568567.5862349791
+ 20
+6264439.229718311
+ 10
+568567.6277126495
+ 20
+6264439.25457907
+ 10
+568567.8326325051
+ 20
+6264439.351498943
+ 10
+568568.0475166837
+ 20
+6264439.440506885
+ 10
+568568.5668025828
+ 20
+6264439.718070981
+ 10
+568568.6277126484
+ 20
+6264439.754579069
+ 10
+568568.8326325051
+ 20
+6264439.851498943
+ 10
+568569.0475166837
+ 20
+6264439.940506885
+ 10
+568569.5668025828
+ 20
+6264440.218070981
+ 10
+568569.6277126484
+ 20
+6264440.254579069
+ 10
+568569.6714273738
+ 20
+6264440.275254594
+ 10
+568569.7169581545
+ 20
+6264440.291545768
+ 10
+568569.763866508
+ 20
+6264440.303295699
+ 10
+568569.8117006782
+ 20
+6264440.310391228
+ 10
+568570.0072917297
+ 20
+6264440.32
+ 10
+568570.2127082703
+ 20
+6264440.32
+ 10
+568570.4082993218
+ 20
+6264440.310391228
+ 10
+568570.4561334919
+ 20
+6264440.303295699
+ 10
+568570.5030418441
+ 20
+6264440.291545768
+ 10
+568570.5478895735
+ 20
+6264440.275498995
+ 10
+568571.1113476142
+ 20
+6264440.104575866
+ 10
+568571.6888458467
+ 20
+6264439.989704325
+ 10
+568572.2748226472
+ 20
+6264439.931990647
+ 10
+568572.863634739
+ 20
+6264439.931990647
+ 10
+568573.4496115396
+ 20
+6264439.989704323
+ 10
+568574.0271097723
+ 20
+6264440.104575863
+ 10
+568574.5905678133
+ 20
+6264440.275498991
+ 10
+568575.1345592535
+ 20
+6264440.500827623
+ 10
+568575.6538451582
+ 20
+6264440.778391721
+ 10
+568576.1434245202
+ 20
+6264441.105518191
+ 10
+568576.5985824226
+ 20
+6264441.4790566275
+ 10
+568577.014935446
+ 20
+6264441.89540965
+ 10
+568577.388473883
+ 20
+6264442.350567552
+ 10
+568577.7156003546
+ 20
+6264442.840146913
+ 10
+568577.9931644539
+ 20
+6264443.359432817
+ 10
+568578.2184930868
+ 20
+6264443.903424257
+ 10
+568578.3871204491
+ 20
+6264444.45931417
+ 10
+568578.4047454073
+ 20
+6264444.508572629
+ 10
+568578.4254209307
+ 20
+6264444.55228735
+ 10
+568578.4619290184
+ 20
+6264444.613197414
+ 10
+568578.7394931228
+ 20
+6264445.13248333
+ 10
+568578.8285010605
+ 20
+6264445.347367502
+ 10
+568578.925420932
+ 20
+6264445.552287353
+ 10
+568578.9502816902
+ 20
+6264445.593765022
+ 10
+568578.9790882609
+ 20
+6264445.632606186
+ 10
+568579.0115632189
+ 20
+6264445.6684367815
+ 10
+568579.0473938136
+ 20
+6264445.700911739
+ 10
+568579.0862349791
+ 20
+6264445.729718311
+ 10
+568579.1277126495
+ 20
+6264445.75457907
+ 10
+568579.3326325051
+ 20
+6264445.851498943
+ 10
+568579.5475166837
+ 20
+6264445.940506885
+ 10
+568580.0668025828
+ 20
+6264446.218070981
+ 10
+568580.1277126484
+ 20
+6264446.254579069
+ 10
+568580.1714273738
+ 20
+6264446.275254594
+ 10
+568580.4549823923
+ 20
+6264446.376712202
+ 10
+568580.5351902863
+ 20
+6264446.401043001
+ 10
+568581.0791817384
+ 20
+6264446.626371635
+ 10
+568581.598467654
+ 20
+6264446.903935738
+ 10
+568582.0842999349
+ 20
+6264447.22855849
+ 10
+568582.1277126495
+ 20
+6264447.25457907
+ 10
+568582.1714273738
+ 20
+6264447.275254594
+ 10
+568582.2169581545
+ 20
+6264447.291545768
+ 10
+568582.263866508
+ 20
+6264447.303295699
+ 10
+568582.3117006782
+ 20
+6264447.310391228
+ 10
+568582.5072917297
+ 20
+6264447.32
+ 10
+568584.7127082703
+ 20
+6264447.32
+ 10
+568584.9082993218
+ 20
+6264447.310391228
+ 10
+568584.9561334919
+ 20
+6264447.303295699
+ 10
+568585.0030418456
+ 20
+6264447.291545768
+ 10
+568585.0485726253
+ 20
+6264447.275254595
+ 10
+568585.07008939
+ 20
+6264447.2650779225
+ 10
+568585.6149936047
+ 20
+6264447.0394227775
+ 10
+568586.1794196754
+ 20
+6264446.868355368
+ 10
+568586.7579139785
+ 20
+6264446.75352859
+ 10
+568587.3448869601
+ 20
+6264446.696051927
+ 10
+568587.9346671428
+ 20
+6264446.696480734
+ 10
+568588.5215559257
+ 20
+6264446.754810867
+ 10
+568589.099882645
+ 20
+6264446.870478726
+ 10
+568589.6640593658
+ 20
+6264447.0423667
+ 10
+568590.208634874
+ 20
+6264447.268813965
+ 10
+568590.7283473471
+ 20
+6264447.547632531
+ 10
+568591.2181751956
+ 20
+6264447.876128386
+ 10
+568591.6733855825
+ 20
+6264448.2511275215
+ 10
+568592.089580153
+ 20
+6264448.669006604
+ 10
+568592.4627375329
+ 20
+6264449.125727982
+ 10
+568592.789252184
+ 20
+6264449.616878702
+ 10
+568593.0659692413
+ 20
+6264450.137713146
+ 10
+568593.2902149967
+ 20
+6264450.683198883
+ 10
+568593.4082772203
+ 20
+6264451.01604002
+ 10
+568593.425420932
+ 20
+6264451.052287353
+ 10
+568593.4502816902
+ 20
+6264451.093765022
+ 10
+568593.4790882609
+ 20
+6264451.132606186
+ 10
+568593.6105975932
+ 20
+6264451.277704375
+ 10
+568594.402295625
+ 20
+6264452.069402407
+ 10
+568594.5473938136
+ 20
+6264452.200911739
+ 10
+568594.5862349791
+ 20
+6264452.229718311
+ 10
+568594.6277126495
+ 20
+6264452.25457907
+ 10
+568594.8326325051
+ 20
+6264452.351498943
+ 10
+568595.0475166837
+ 20
+6264452.440506885
+ 10
+568595.5668025828
+ 20
+6264452.718070981
+ 10
+568595.6277126484
+ 20
+6264452.754579069
+ 10
+568595.8326325051
+ 20
+6264452.851498943
+ 10
+568596.0475166837
+ 20
+6264452.940506885
+ 10
+568596.5668025828
+ 20
+6264453.218070981
+ 10
+568596.6277126484
+ 20
+6264453.254579069
+ 10
+568596.6714273738
+ 20
+6264453.275254594
+ 10
+568596.7169581545
+ 20
+6264453.291545768
+ 10
+568597.0418721195
+ 20
+6264453.37293248
+ 10
+568597.0578724247
+ 20
+6264453.376115139
+ 10
+568597.6213304063
+ 20
+6264453.547038257
+ 10
+568598.1653217906
+ 20
+6264453.772366869
+ 10
+568598.1714273714
+ 20
+6264453.775254593
+ 10
+568598.2169581545
+ 20
+6264453.791545768
+ 10
+568598.263866508
+ 20
+6264453.803295699
+ 10
+568598.3117006782
+ 20
+6264453.810391228
+ 10
+568598.5072917297
+ 20
+6264453.82
+ 10
+568598.7127082703
+ 20
+6264453.82
+ 10
+568598.9082993218
+ 20
+6264453.810391228
+ 10
+568598.9561334919
+ 20
+6264453.803295699
+ 10
+568599.0030418456
+ 20
+6264453.791545768
+ 10
+568599.0485726263
+ 20
+6264453.775254594
+ 10
+568599.3049957283
+ 20
+6264453.6539755
+ 10
+568599.4097499914
+ 20
+6264453.597983179
+ 10
+568599.9537414319
+ 20
+6264453.372654546
+ 10
+568600.5171994733
+ 20
+6264453.201731417
+ 10
+568601.0946977065
+ 20
+6264453.086859876
+ 10
+568601.6806745079
+ 20
+6264453.029146198
+ 10
+568602.2694866004
+ 20
+6264453.029146197
+ 10
+568602.8554634019
+ 20
+6264453.086859874
+ 10
+568603.4329616353
+ 20
+6264453.201731415
+ 10
+568603.9964196768
+ 20
+6264453.372654543
+ 10
+568604.5404111177
+ 20
+6264453.597983176
+ 10
+568605.0596970229
+ 20
+6264453.875547275
+ 10
+568605.5492763852
+ 20
+6264454.202673746
+ 10
+568606.0044342878
+ 20
+6264454.576212184
+ 10
+568606.4207873112
+ 20
+6264454.992565207
+ 10
+568606.7943257482
+ 20
+6264455.44772311
+ 10
+568607.1214522194
+ 20
+6264455.937302472
+ 10
+568607.3990163183
+ 20
+6264456.456588377
+ 10
+568607.6243449504
+ 20
+6264457.000579818
+ 10
+568607.7952680783
+ 20
+6264457.56403786
+ 10
+568607.821336667
+ 20
+6264457.695093506
+ 10
+568607.8884542317
+ 20
+6264457.963041843
+ 10
+568607.9047454073
+ 20
+6264458.008572629
+ 10
+568607.925420932
+ 20
+6264458.052287353
+ 10
+568607.9502816902
+ 20
+6264458.093765022
+ 10
+568607.9790882609
+ 20
+6264458.132606186
+ 10
+568608.1105975932
+ 20
+6264458.277704375
+ 10
+568608.402295625
+ 20
+6264458.569402407
+ 10
+568608.5473938136
+ 20
+6264458.700911739
+ 10
+568608.5862349791
+ 20
+6264458.729718311
+ 10
+568608.6277126495
+ 20
+6264458.75457907
+ 10
+568608.8326325051
+ 20
+6264458.851498943
+ 10
+568609.0475166837
+ 20
+6264458.940506885
+ 10
+568609.5668025828
+ 20
+6264459.218070981
+ 10
+568609.6277126484
+ 20
+6264459.254579069
+ 10
+568609.8326325051
+ 20
+6264459.351498943
+ 10
+568610.0475166837
+ 20
+6264459.440506885
+ 10
+568610.5668025828
+ 20
+6264459.718070981
+ 10
+568610.6277126484
+ 20
+6264459.754579069
+ 10
+568610.6714273738
+ 20
+6264459.775254594
+ 10
+568610.7169581545
+ 20
+6264459.791545768
+ 10
+568611.0418721195
+ 20
+6264459.87293248
+ 10
+568611.0578724247
+ 20
+6264459.876115139
+ 10
+568611.6213304063
+ 20
+6264460.047038257
+ 10
+568612.1653217906
+ 20
+6264460.272366869
+ 10
+568612.1714273714
+ 20
+6264460.275254593
+ 10
+568612.2169581545
+ 20
+6264460.291545768
+ 10
+568612.263866508
+ 20
+6264460.303295699
+ 10
+568612.3117006782
+ 20
+6264460.310391228
+ 10
+568612.5072917297
+ 20
+6264460.32
+ 10
+568613.7127082703
+ 20
+6264460.32
+ 10
+568613.9082993218
+ 20
+6264460.310391228
+ 10
+568613.9561334919
+ 20
+6264460.303295699
+ 10
+568614.0030418456
+ 20
+6264460.291545768
+ 10
+568614.1427912518
+ 20
+6264460.241542631
+ 10
+568614.502103472
+ 20
+6264460.092710636
+ 10
+568615.0655615132
+ 20
+6264459.921787507
+ 10
+568615.6430597461
+ 20
+6264459.806915966
+ 10
+568616.2290365472
+ 20
+6264459.749202288
+ 10
+568616.8178486396
+ 20
+6264459.749202288
+ 10
+568617.4038254407
+ 20
+6264459.806915965
+ 10
+568617.9813236739
+ 20
+6264459.921787505
+ 10
+568618.5447817153
+ 20
+6264460.092710633
+ 10
+568619.0887731559
+ 20
+6264460.318039265
+ 10
+568619.608059061
+ 20
+6264460.595603364
+ 10
+568620.0976384233
+ 20
+6264460.922729835
+ 10
+568620.5527963258
+ 20
+6264461.296268271
+ 10
+568620.9691493493
+ 20
+6264461.712621295
+ 10
+568621.3426877863
+ 20
+6264462.167779197
+ 10
+568621.6698142578
+ 20
+6264462.65735856
+ 10
+568621.9473783567
+ 20
+6264463.176644464
+ 10
+568622.1727069892
+ 20
+6264463.720635905
+ 10
+568622.3436301174
+ 20
+6264464.284093946
+ 10
+568622.3884542327
+ 20
+6264464.463041846
+ 10
+568622.4047454073
+ 20
+6264464.508572629
+ 10
+568622.425420932
+ 20
+6264464.552287353
+ 10
+568622.4502816902
+ 20
+6264464.593765022
+ 10
+568622.4790882609
+ 20
+6264464.632606186
+ 10
+568622.6105975932
+ 20
+6264464.777704375
+ 10
+568623.402295625
+ 20
+6264465.569402407
+ 10
+568623.5473938136
+ 20
+6264465.700911739
+ 10
+568623.5862349791
+ 20
+6264465.729718311
+ 10
+568623.6784891323
+ 20
+6264465.785013323
+ 10
+568624.0148211315
+ 20
+6264465.962141849
+ 10
+568624.448439978
+ 20
+6264466.240470107
+ 10
+568624.8565800871
+ 20
+6264466.554975392
+ 10
+568625.2362315172
+ 20
+6264466.903338299
+ 10
+568625.402295625
+ 20
+6264467.069402407
+ 10
+568625.5473938136
+ 20
+6264467.200911739
+ 10
+568625.5862349791
+ 20
+6264467.229718311
+ 10
+568625.6277126495
+ 20
+6264467.25457907
+ 10
+568625.8326325051
+ 20
+6264467.351498943
+ 10
+568626.0475166837
+ 20
+6264467.440506885
+ 10
+568626.5668025828
+ 20
+6264467.718070981
+ 10
+568626.6277126484
+ 20
+6264467.754579069
+ 10
+568626.6714273738
+ 20
+6264467.775254594
+ 10
+568626.7169581545
+ 20
+6264467.791545768
+ 10
+568626.763866508
+ 20
+6264467.803295699
+ 10
+568626.8117006782
+ 20
+6264467.810391228
+ 10
+568627.0072917297
+ 20
+6264467.82
+ 10
+568627.7127082703
+ 20
+6264467.82
+ 10
+568627.9082993242
+ 20
+6264467.810391228
+ 10
+568627.9998510256
+ 20
+6264467.796810816
+ 10
+568628.5858278264
+ 20
+6264467.739097139
+ 10
+568629.1746399184
+ 20
+6264467.739097139
+ 10
+568629.7606167191
+ 20
+6264467.796810817
+ 10
+568630.3381149519
+ 20
+6264467.911682357
+ 10
+568630.9015729927
+ 20
+6264468.082605486
+ 10
+568631.4455644329
+ 20
+6264468.307934118
+ 10
+568631.9648503374
+ 20
+6264468.5854982175
+ 10
+568632.454429699
+ 20
+6264468.912624689
+ 10
+568632.909587601
+ 20
+6264469.286163125
+ 10
+568633.3259406239
+ 20
+6264469.702516149
+ 10
+568633.6994790604
+ 20
+6264470.157674051
+ 10
+568634.0266055313
+ 20
+6264470.647253413
+ 10
+568634.3041696298
+ 20
+6264471.166539318
+ 10
+568634.529498262
+ 20
+6264471.710530758
+ 10
+568634.7004213898
+ 20
+6264472.273988799
+ 10
+568634.8152929302
+ 20
+6264472.851487032
+ 10
+568634.8594479928
+ 20
+6264473.299800908
+ 10
+568634.8767043013
+ 20
+6264473.416133492
+ 10
+568634.8884542317
+ 20
+6264473.463041843
+ 10
+568634.9047454073
+ 20
+6264473.508572629
+ 10
+568634.925420932
+ 20
+6264473.552287353
+ 10
+568634.9502816902
+ 20
+6264473.593765022
+ 10
+568634.9790882609
+ 20
+6264473.632606186
+ 10
+568635.1105975932
+ 20
+6264473.777704375
+ 10
+568637.902295625
+ 20
+6264476.569402407
+ 10
+568638.0473938136
+ 20
+6264476.700911739
+ 10
+568638.0862349791
+ 20
+6264476.729718311
+ 10
+568638.1277126495
+ 20
+6264476.75457907
+ 10
+568638.3326325051
+ 20
+6264476.851498943
+ 10
+568638.5475166837
+ 20
+6264476.940506885
+ 10
+568639.0668025828
+ 20
+6264477.218070981
+ 10
+568639.1277126484
+ 20
+6264477.254579069
+ 10
+568639.1714273738
+ 20
+6264477.275254594
+ 10
+568639.2169581545
+ 20
+6264477.291545768
+ 10
+568639.263866508
+ 20
+6264477.303295699
+ 10
+568639.3117006782
+ 20
+6264477.310391228
+ 10
+568639.5072917297
+ 20
+6264477.32
+ 10
+568640.2127082703
+ 20
+6264477.32
+ 10
+568640.4082993242
+ 20
+6264477.310391228
+ 10
+568640.4998510256
+ 20
+6264477.296810816
+ 10
+568641.0858278264
+ 20
+6264477.239097139
+ 10
+568641.6746399184
+ 20
+6264477.239097139
+ 10
+568642.2606167191
+ 20
+6264477.296810817
+ 10
+568642.8381149519
+ 20
+6264477.411682357
+ 10
+568643.4015729927
+ 20
+6264477.582605486
+ 10
+568643.9455644329
+ 20
+6264477.807934118
+ 10
+568644.4648503374
+ 20
+6264478.0854982175
+ 10
+568644.954429699
+ 20
+6264478.412624689
+ 10
+568645.409587601
+ 20
+6264478.786163125
+ 10
+568645.8259406239
+ 20
+6264479.202516149
+ 10
+568646.1994790604
+ 20
+6264479.657674051
+ 10
+568646.5266055313
+ 20
+6264480.147253413
+ 10
+568646.8041696298
+ 20
+6264480.666539318
+ 10
+568647.029498262
+ 20
+6264481.210530758
+ 10
+568647.2004213898
+ 20
+6264481.773988799
+ 10
+568647.3152929302
+ 20
+6264482.351487032
+ 10
+568647.3594479928
+ 20
+6264482.799800908
+ 10
+568647.3767043013
+ 20
+6264482.916133492
+ 10
+568647.3884542317
+ 20
+6264482.963041843
+ 10
+568647.4047454073
+ 20
+6264483.008572629
+ 10
+568647.4254209307
+ 20
+6264483.05228735
+ 10
+568647.4619290184
+ 20
+6264483.113197414
+ 10
+568647.7394931228
+ 20
+6264483.63248333
+ 10
+568647.8285010605
+ 20
+6264483.847367502
+ 10
+568647.925420932
+ 20
+6264484.052287353
+ 10
+568647.9502816902
+ 20
+6264484.093765022
+ 10
+568647.9790882609
+ 20
+6264484.132606186
+ 10
+568648.1105975932
+ 20
+6264484.277704375
+ 10
+568648.902295625
+ 20
+6264485.069402407
+ 10
+568649.0473938136
+ 20
+6264485.200911739
+ 10
+568649.0862349791
+ 20
+6264485.229718311
+ 10
+568649.1784891323
+ 20
+6264485.285013323
+ 10
+568649.5148211315
+ 20
+6264485.462141849
+ 10
+568649.948439978
+ 20
+6264485.740470107
+ 10
+568650.3565800871
+ 20
+6264486.054975392
+ 10
+568650.7362315172
+ 20
+6264486.403338299
+ 10
+568650.902295625
+ 20
+6264486.569402407
+ 10
+568651.0473938136
+ 20
+6264486.700911739
+ 10
+568651.0862349791
+ 20
+6264486.729718311
+ 10
+568651.1277126495
+ 20
+6264486.75457907
+ 10
+568651.1714273738
+ 20
+6264486.775254594
+ 10
+568651.2169581545
+ 20
+6264486.791545768
+ 10
+568651.263866508
+ 20
+6264486.803295699
+ 10
+568651.3117006782
+ 20
+6264486.810391228
+ 10
+568651.5072917297
+ 20
+6264486.82
+ 10
+568653.36
+ 20
+6264486.82
+ 10
+568653.948102842
+ 20
+6264486.84889164
+ 10
+568654.5305419321
+ 20
+6264486.9352883175
+ 10
+568655.1017080635
+ 20
+6264487.078357985
+ 10
+568655.6561005942
+ 20
+6264487.276722805
+ 10
+568656.1883804209
+ 20
+6264487.528472414
+ 10
+568656.6934213982
+ 20
+6264487.831182326
+ 10
+568657.166359705
+ 20
+6264488.18193728
+ 10
+568657.6026406871
+ 20
+6264488.577359313
+ 10
+568657.9980627202
+ 20
+6264489.013640295
+ 10
+568658.3488176739
+ 20
+6264489.486578602
+ 10
+568658.651527586
+ 20
+6264489.9916195795
+ 10
+568658.9032771951
+ 20
+6264490.523899406
+ 10
+568659.1016420143
+ 20
+6264491.078291937
+ 10
+568659.2447116824
+ 20
+6264491.6494580675
+ 10
+568659.3311083601
+ 20
+6264492.231897158
+ 10
+568659.36
+ 20
+6264492.82
+ 10
+568659.36
+ 20
+6264493.6727082655
+ 10
+568659.3696087726
+ 20
+6264493.868299322
+ 10
+568659.3767043013
+ 20
+6264493.916133492
+ 10
+568659.3884542317
+ 20
+6264493.963041843
+ 10
+568659.4047454073
+ 20
+6264494.008572629
+ 10
+568659.4254209307
+ 20
+6264494.05228735
+ 10
+568659.4619290184
+ 20
+6264494.113197414
+ 10
+568659.7394931228
+ 20
+6264494.63248333
+ 10
+568659.8285010605
+ 20
+6264494.847367502
+ 10
+568659.925420932
+ 20
+6264495.052287353
+ 10
+568659.9502816902
+ 20
+6264495.093765022
+ 10
+568659.9790882609
+ 20
+6264495.132606186
+ 10
+568660.1105975932
+ 20
+6264495.277704375
+ 10
+568660.2766617021
+ 20
+6264495.443768484
+ 10
+568660.6250246089
+ 20
+6264495.823419914
+ 10
+568660.9395298943
+ 20
+6264496.231560023
+ 10
+568661.2178581522
+ 20
+6264496.66517887
+ 10
+568661.3949866798
+ 20
+6264497.001510871
+ 10
+568661.4502816901
+ 20
+6264497.093765022
+ 10
+568661.4597178586
+ 20
+6264497.106488222
+ 10
+568661.7868443304
+ 20
+6264497.596067585
+ 10
+568662.0644084297
+ 20
+6264498.11535349
+ 10
+568662.2897370624
+ 20
+6264498.659344932
+ 10
+568662.4606601907
+ 20
+6264499.222802973
+ 10
+568662.5755317312
+ 20
+6264499.800301207
+ 10
+568662.6272258931
+ 20
+6264500.325160843
+ 10
+568662.6797489142
+ 20
+6264500.226897182
+ 10
+568663.0068753848
+ 20
+6264499.737317821
+ 10
+568663.380413821
+ 20
+6264499.282159919
+ 10
+568663.7967668433
+ 20
+6264498.865806896
+ 10
+568664.2519247446
+ 20
+6264498.49226846
+ 10
+568664.5328743126
+ 20
+6264498.30454396
+ 10
+568664.6726061864
+ 20
+6264498.200911739
+ 10
+568664.817704375
+ 20
+6264498.069402407
+ 10
+568665.6094024067
+ 20
+6264497.277704375
+ 10
+568665.7409117392
+ 20
+6264497.132606186
+ 10
+568665.7697183097
+ 20
+6264497.093765022
+ 10
+568665.794579068
+ 20
+6264497.052287353
+ 10
+568665.8152545927
+ 20
+6264497.008572629
+ 10
+568665.8315457684
+ 20
+6264496.963041843
+ 10
+568665.8949255734
+ 20
+6264496.7100154795
+ 10
+568665.9269890762
+ 20
+6264496.548821365
+ 10
+568666.0979122045
+ 20
+6264495.985363324
+ 10
+568666.323240837
+ 20
+6264495.441371884
+ 10
+568666.6008049359
+ 20
+6264494.922085979
+ 10
+568666.9279314074
+ 20
+6264494.432506617
+ 10
+568667.3014698444
+ 20
+6264493.977348715
+ 10
+568667.7178228677
+ 20
+6264493.560995692
+ 10
+568668.1729807701
+ 20
+6264493.187457256
+ 10
+568668.6625601322
+ 20
+6264492.860330785
+ 10
+568669.181846037
+ 20
+6264492.582766686
+ 10
+568669.7258374775
+ 20
+6264492.357438054
+ 10
+568670.0
+ 20
+6264492.274271762
+ 10
+568670.0
+ 20
+6264481.494059271
+ 10
+568669.920278798
+ 20
+6264481.64320715
+ 10
+568669.5931523261
+ 20
+6264482.1327865105
+ 10
+568669.2196138884
+ 20
+6264482.587944413
+ 10
+568668.8032608647
+ 20
+6264483.004297435
+ 10
+568668.3481029618
+ 20
+6264483.377835871
+ 10
+568667.8585235993
+ 20
+6264483.704962341
+ 10
+568667.3392376943
+ 20
+6264483.982526439
+ 10
+568666.7952462535
+ 20
+6264484.207855071
+ 10
+568666.2317882122
+ 20
+6264484.378778198
+ 10
+568665.6542899791
+ 20
+6264484.493649737
+ 10
+568665.0683131783
+ 20
+6264484.551363414
+ 10
+568664.4795010862
+ 20
+6264484.551363412
+ 10
+568663.8935242854
+ 20
+6264484.493649734
+ 10
+568663.3160260528
+ 20
+6264484.378778192
+ 10
+568662.7525680121
+ 20
+6264484.2078550635
+ 10
+568662.2085765722
+ 20
+6264483.98252643
+ 10
+568661.6892906681
+ 20
+6264483.70496233
+ 10
+568661.1997113068
+ 20
+6264483.377835858
+ 10
+568660.7445534053
+ 20
+6264483.00429742
+ 10
+568660.6726061804
+ 20
+6264482.939088256
+ 10
+568660.6337650241
+ 20
+6264482.910281692
+ 10
+568660.5922873542
+ 20
+6264482.885420933
+ 10
+568660.387367494
+ 20
+6264482.788501058
+ 10
+568660.1724833228
+ 20
+6264482.699493119
+ 10
+568659.6531974298
+ 20
+6264482.421929027
+ 10
+568659.5922873567
+ 20
+6264482.385420934
+ 10
+568659.5485726263
+ 20
+6264482.364745406
+ 10
+568659.5030418456
+ 20
+6264482.348454232
+ 10
+568659.4561334919
+ 20
+6264482.336704302
+ 10
+568659.4082993171
+ 20
+6264482.329608772
+ 10
+568659.2127082655
+ 20
+6264482.32
+ 10
+568658.86
+ 20
+6264482.32
+ 10
+568658.2523599358
+ 20
+6264482.289151829
+ 10
+568657.6509680665
+ 20
+6264482.196924518
+ 10
+568657.0620083387
+ 20
+6264482.044266415
+ 10
+568656.4915368626
+ 20
+6264481.832747261
+ 10
+568655.9454196388
+ 20
+6264481.5645420505
+ 10
+568655.4292722398
+ 20
+6264481.242408662
+ 10
+568654.948402067
+ 20
+6264480.869659505
+ 10
+568654.5077537752
+ 20
+6264480.450127455
+ 10
+568654.1118584295
+ 20
+6264479.9881264465
+ 10
+568653.7647869121
+ 20
+6264479.488407106
+ 10
+568653.4701080637
+ 20
+6264478.956107911
+ 10
+568653.2308519854
+ 20
+6264478.396702345
+ 10
+568653.0494788815
+ 20
+6264477.815942624
+ 10
+568652.9278537616
+ 20
+6264477.2198005365
+ 10
+568652.8672272629
+ 20
+6264476.614406049
+ 10
+568652.8503912274
+ 20
+6264476.271700678
+ 10
+568652.8432956986
+ 20
+6264476.223866508
+ 10
+568652.8315457688
+ 20
+6264476.176958159
+ 10
+568652.8152545934
+ 20
+6264476.131427374
+ 10
+568652.7945790692
+ 20
+6264476.087712651
+ 10
+568652.7580709817
+ 20
+6264476.026802586
+ 10
+568652.4805068772
+ 20
+6264475.507516671
+ 10
+568652.3914989395
+ 20
+6264475.2926325
+ 10
+568652.294579068
+ 20
+6264475.087712648
+ 10
+568652.2697183084
+ 20
+6264475.0462349765
+ 10
+568652.2409117392
+ 20
+6264475.007393814
+ 10
+568652.109402409
+ 20
+6264474.8622956285
+ 10
+568648.8177043726
+ 20
+6264471.570597592
+ 10
+568648.6726061836
+ 20
+6264471.439088259
+ 10
+568648.6337650241
+ 20
+6264471.410281692
+ 10
+568648.5922873542
+ 20
+6264471.385420933
+ 10
+568648.5485726263
+ 20
+6264471.364745406
+ 10
+568648.5030418456
+ 20
+6264471.348454232
+ 10
+568648.4561334919
+ 20
+6264471.336704302
+ 10
+568648.4082993171
+ 20
+6264471.329608772
+ 10
+568648.2127082655
+ 20
+6264471.32
+ 10
+568647.0072917333
+ 20
+6264471.32
+ 10
+568646.6544060473
+ 20
+6264471.337336162
+ 10
+568646.0828992494
+ 20
+6264471.338161274
+ 10
+568645.5139065305
+ 20
+6264471.284607688
+ 10
+568644.952590246
+ 20
+6264471.177161284
+ 10
+568644.4040431047
+ 20
+6264471.016796903
+ 10
+568643.8732419639
+ 20
+6264470.804969497
+ 10
+568643.3650026746
+ 20
+6264470.543600934
+ 10
+568642.8839363888
+ 20
+6264470.235062558
+ 10
+568642.4344077233
+ 20
+6264469.882153675
+ 10
+568642.0204951605
+ 20
+6264469.488076156
+ 10
+568641.6459540454
+ 20
+6264469.056405385
+ 10
+568641.3141825134
+ 20
+6264468.591057826
+ 10
+568641.0281906604
+ 20
+6264468.09625548
+ 10
+568640.7905732325
+ 20
+6264467.576487591
+ 10
+568640.6034860845
+ 20
+6264467.036469906
+ 10
+568640.46862662
+ 20
+6264466.481101897
+ 10
+568640.3872183918
+ 20
+6264465.9154223045
+ 10
+568640.36
+ 20
+6264465.344563425
+ 10
+568640.36
+ 20
+6264463.967291734
+ 10
+568640.3503912274
+ 20
+6264463.771700678
+ 10
+568640.3432956986
+ 20
+6264463.723866508
+ 10
+568640.3315457688
+ 20
+6264463.676958159
+ 10
+568640.3152545934
+ 20
+6264463.631427374
+ 10
+568640.2945790692
+ 20
+6264463.587712651
+ 10
+568640.2580709817
+ 20
+6264463.526802586
+ 10
+568639.9805068772
+ 20
+6264463.007516671
+ 10
+568639.8914989395
+ 20
+6264462.7926325
+ 10
+568639.794579068
+ 20
+6264462.587712648
+ 10
+568639.7697183084
+ 20
+6264462.5462349765
+ 10
+568639.7409117392
+ 20
+6264462.507393814
+ 10
+568639.609402409
+ 20
+6264462.3622956285
+ 10
+568639.3177043726
+ 20
+6264462.070597592
+ 10
+568639.1726061836
+ 20
+6264461.939088259
+ 10
+568639.1337650241
+ 20
+6264461.910281692
+ 10
+568639.0922873542
+ 20
+6264461.885420933
+ 10
+568638.887367494
+ 20
+6264461.788501058
+ 10
+568638.6724833228
+ 20
+6264461.699493119
+ 10
+568638.1531974298
+ 20
+6264461.421929027
+ 10
+568638.0922873567
+ 20
+6264461.385420934
+ 10
+568637.887367494
+ 20
+6264461.288501058
+ 10
+568637.6724833228
+ 20
+6264461.199493119
+ 10
+568637.1531974298
+ 20
+6264460.921929027
+ 10
+568637.0922873567
+ 20
+6264460.885420934
+ 10
+568637.0485726263
+ 20
+6264460.864745406
+ 10
+568637.0030418456
+ 20
+6264460.848454232
+ 10
+568636.9561334919
+ 20
+6264460.836704302
+ 10
+568636.9082993171
+ 20
+6264460.829608772
+ 10
+568636.7127082655
+ 20
+6264460.82
+ 10
+568635.0072917345
+ 20
+6264460.82
+ 10
+568634.8117006805
+ 20
+6264460.829608773
+ 10
+568634.7201489743
+ 20
+6264460.8431891855
+ 10
+568634.1341721734
+ 20
+6264460.900902863
+ 10
+568633.5453600815
+ 20
+6264460.900902862
+ 10
+568632.9593832806
+ 20
+6264460.843189185
+ 10
+568632.3818850479
+ 20
+6264460.7283176435
+ 10
+568631.818427007
+ 20
+6264460.557394515
+ 10
+568631.2744355667
+ 20
+6264460.332065882
+ 10
+568630.7551496623
+ 20
+6264460.054501783
+ 10
+568630.2655703005
+ 20
+6264459.727375312
+ 10
+568629.8104123985
+ 20
+6264459.353836875
+ 10
+568629.3940593756
+ 20
+6264458.937483852
+ 10
+568629.020520939
+ 20
+6264458.482325949
+ 10
+568628.6933944682
+ 20
+6264457.992746587
+ 10
+568628.4158303697
+ 20
+6264457.473460683
+ 10
+568628.1905017376
+ 20
+6264456.929469242
+ 10
+568628.01957861
+ 20
+6264456.3660112005
+ 10
+568627.9047070696
+ 20
+6264455.7885129675
+ 10
+568627.860552007
+ 20
+6264455.340199091
+ 10
+568627.8432956986
+ 20
+6264455.223866508
+ 10
+568627.8315457688
+ 20
+6264455.176958159
+ 10
+568627.8152545934
+ 20
+6264455.131427374
+ 10
+568627.794579068
+ 20
+6264455.087712648
+ 10
+568627.7697183084
+ 20
+6264455.0462349765
+ 10
+568627.7409117392
+ 20
+6264455.007393814
+ 10
+568627.609402409
+ 20
+6264454.8622956285
+ 10
+568626.8177043726
+ 20
+6264454.070597592
+ 10
+568626.6726061836
+ 20
+6264453.939088259
+ 10
+568626.6337650241
+ 20
+6264453.910281692
+ 10
+568626.5922873542
+ 20
+6264453.885420933
+ 10
+568626.387367494
+ 20
+6264453.788501058
+ 10
+568626.1724833228
+ 20
+6264453.699493119
+ 10
+568625.6531974298
+ 20
+6264453.421929027
+ 10
+568625.5415108763
+ 20
+6264453.354986683
+ 10
+568625.2051788685
+ 20
+6264453.177858152
+ 10
+568624.771560022
+ 20
+6264452.899529894
+ 10
+568624.3634199129
+ 20
+6264452.585024609
+ 10
+568623.9837684829
+ 20
+6264452.236661702
+ 10
+568623.8177043726
+ 20
+6264452.070597592
+ 10
+568623.6726061836
+ 20
+6264451.939088259
+ 10
+568623.6337650241
+ 20
+6264451.910281692
+ 10
+568623.5922873542
+ 20
+6264451.885420933
+ 10
+568623.5485726263
+ 20
+6264451.864745406
+ 10
+568623.5030418456
+ 20
+6264451.848454232
+ 10
+568623.4561334919
+ 20
+6264451.836704302
+ 10
+568623.4082993171
+ 20
+6264451.829608772
+ 10
+568623.2127082655
+ 20
+6264451.82
+ 10
+568622.5072917345
+ 20
+6264451.82
+ 10
+568622.3117006829
+ 20
+6264451.829608772
+ 10
+568622.263866508
+ 20
+6264451.836704302
+ 10
+568622.2169581545
+ 20
+6264451.848454232
+ 10
+568622.1714273738
+ 20
+6264451.864745406
+ 10
+568622.0235780797
+ 20
+6264451.934672914
+ 10
+568621.7072323293
+ 20
+6264452.10376324
+ 10
+568621.1632408897
+ 20
+6264452.329091872
+ 10
+568620.5997828494
+ 20
+6264452.500014999
+ 10
+568620.0222846176
+ 20
+6264452.614886539
+ 10
+568619.4363078178
+ 20
+6264452.672600216
+ 10
+568618.8474957268
+ 20
+6264452.672600216
+ 10
+568618.2615189269
+ 20
+6264452.614886539
+ 10
+568617.6840206953
+ 20
+6264452.500014998
+ 10
+568617.1205626553
+ 20
+6264452.32909187
+ 10
+568616.5765712159
+ 20
+6264452.1037632385
+ 10
+568616.057285312
+ 20
+6264451.82619914
+ 10
+568615.5677059508
+ 20
+6264451.49907267
+ 10
+568615.1125480492
+ 20
+6264451.125534234
+ 10
+568614.6961950265
+ 20
+6264450.709181212
+ 10
+568614.3226565899
+ 20
+6264450.254023311
+ 10
+568613.9955301187
+ 20
+6264449.764443951
+ 10
+568613.7179660198
+ 20
+6264449.245158047
+ 10
+568613.492637387
+ 20
+6264448.701166608
+ 10
+568613.3451770723
+ 20
+6264448.2150551
+ 10
+568613.3152545934
+ 20
+6264448.131427374
+ 10
+568613.294579068
+ 20
+6264448.087712648
+ 10
+568613.2697183084
+ 20
+6264448.0462349765
+ 10
+568613.2409117392
+ 20
+6264448.007393814
+ 10
+568613.109402409
+ 20
+6264447.8622956285
+ 10
+568612.3177043726
+ 20
+6264447.070597592
+ 10
+568612.1726061836
+ 20
+6264446.939088259
+ 10
+568612.1337650241
+ 20
+6264446.910281692
+ 10
+568612.0922873542
+ 20
+6264446.885420933
+ 10
+568611.887367494
+ 20
+6264446.788501058
+ 10
+568611.6724833228
+ 20
+6264446.699493119
+ 10
+568611.1531974298
+ 20
+6264446.421929027
+ 10
+568611.0922873567
+ 20
+6264446.385420934
+ 10
+568611.0485726263
+ 20
+6264446.364745406
+ 10
+568611.0030418456
+ 20
+6264446.348454232
+ 10
+568610.9561334919
+ 20
+6264446.336704302
+ 10
+568610.6968108703
+ 20
+6264446.298237424
+ 10
+568610.5358675277
+ 20
+6264446.282385889
+ 10
+568609.9583692855
+ 20
+6264446.167514347
+ 10
+568609.3949112355
+ 20
+6264445.996591214
+ 10
+568609.2544365957
+ 20
+6264445.938404713
+ 10
+568609.0030418456
+ 20
+6264445.848454232
+ 10
+568608.9561334919
+ 20
+6264445.836704302
+ 10
+568608.9082993171
+ 20
+6264445.829608772
+ 10
+568608.7127082655
+ 20
+6264445.82
+ 10
+568607.0072917345
+ 20
+6264445.82
+ 10
+568606.8117006829
+ 20
+6264445.829608772
+ 10
+568606.763866508
+ 20
+6264445.836704302
+ 10
+568606.7169581545
+ 20
+6264445.848454232
+ 10
+568606.4073001744
+ 20
+6264445.95925163
+ 10
+568606.381027927
+ 20
+6264445.970133951
+ 10
+568605.8175698884
+ 20
+6264446.14105707
+ 10
+568605.240071659
+ 20
+6264446.255928604
+ 10
+568604.6540948622
+ 20
+6264446.3136422755
+ 10
+568604.0652827749
+ 20
+6264446.31364227
+ 10
+568603.4793059791
+ 20
+6264446.255928587
+ 10
+568602.9018077519
+ 20
+6264446.141057043
+ 10
+568602.3383497165
+ 20
+6264445.970133913
+ 10
+568601.7943582819
+ 20
+6264445.744805278
+ 10
+568601.2750723829
+ 20
+6264445.467241179
+ 10
+568600.7854930265
+ 20
+6264445.140114708
+ 10
+568600.3303351294
+ 20
+6264444.766576272
+ 10
+568599.913982111
+ 20
+6264444.350223251
+ 10
+568599.5404436784
+ 20
+6264443.895065351
+ 10
+568599.2133172107
+ 20
+6264443.405485993
+ 10
+568598.9357531146
+ 20
+6264442.886200092
+ 10
+568598.794579067
+ 20
+6264442.587712646
+ 10
+568598.7697183084
+ 20
+6264442.5462349765
+ 10
+568598.7409117392
+ 20
+6264442.507393814
+ 10
+568598.609402409
+ 20
+6264442.3622956285
+ 10
+568597.3177043726
+ 20
+6264441.070597592
+ 10
+568597.1726061836
+ 20
+6264440.939088259
+ 10
+568597.1337650241
+ 20
+6264440.910281692
+ 10
+568597.0922873542
+ 20
+6264440.885420933
+ 10
+568596.887367494
+ 20
+6264440.788501058
+ 10
+568596.6724833228
+ 20
+6264440.699493119
+ 10
+568596.1531974298
+ 20
+6264440.421929027
+ 10
+568596.0922873567
+ 20
+6264440.385420934
+ 10
+568596.0485726263
+ 20
+6264440.364745406
+ 10
+568596.0030418456
+ 20
+6264440.348454232
+ 10
+568595.9561334919
+ 20
+6264440.336704302
+ 10
+568595.6968108703
+ 20
+6264440.298237424
+ 10
+568595.5358675277
+ 20
+6264440.282385889
+ 10
+568594.9583692855
+ 20
+6264440.167514347
+ 10
+568594.3949112355
+ 20
+6264439.996591214
+ 10
+568594.2544365957
+ 20
+6264439.938404713
+ 10
+568594.0030418456
+ 20
+6264439.848454232
+ 10
+568593.9561334919
+ 20
+6264439.836704302
+ 10
+568593.9082993171
+ 20
+6264439.829608772
+ 10
+568593.7127082655
+ 20
+6264439.82
+ 10
+568592.5072917345
+ 20
+6264439.82
+ 10
+568592.3117006829
+ 20
+6264439.829608772
+ 10
+568592.263866508
+ 20
+6264439.836704302
+ 10
+568592.2169581545
+ 20
+6264439.848454232
+ 10
+568591.9073001744
+ 20
+6264439.95925163
+ 10
+568591.881027927
+ 20
+6264439.970133951
+ 10
+568591.3175698884
+ 20
+6264440.14105707
+ 10
+568590.740071659
+ 20
+6264440.255928604
+ 10
+568590.1540948622
+ 20
+6264440.3136422755
+ 10
+568589.5652827749
+ 20
+6264440.31364227
+ 10
+568588.9793059791
+ 20
+6264440.255928587
+ 10
+568588.4018077519
+ 20
+6264440.141057043
+ 10
+568587.8383497165
+ 20
+6264439.970133913
+ 10
+568587.2943582819
+ 20
+6264439.744805278
+ 10
+568586.7750723829
+ 20
+6264439.467241179
+ 10
+568586.2854930265
+ 20
+6264439.140114708
+ 10
+568585.8303351294
+ 20
+6264438.766576272
+ 10
+568585.413982111
+ 20
+6264438.350223251
+ 10
+568585.0404436784
+ 20
+6264437.895065351
+ 10
+568584.7133172107
+ 20
+6264437.405485993
+ 10
+568584.4357531146
+ 20
+6264436.886200092
+ 10
+568584.294579067
+ 20
+6264436.587712646
+ 10
+568584.2697183084
+ 20
+6264436.5462349765
+ 10
+568584.2409117392
+ 20
+6264436.507393814
+ 10
+568584.109402409
+ 20
+6264436.3622956285
+ 10
+568582.8177043726
+ 20
+6264435.070597592
+ 10
+568582.6726061836
+ 20
+6264434.939088259
+ 10
+568582.6337650241
+ 20
+6264434.910281692
+ 10
+568582.5922873542
+ 20
+6264434.885420933
+ 10
+568582.387367494
+ 20
+6264434.788501058
+ 10
+568582.1724833228
+ 20
+6264434.699493119
+ 10
+568581.6531974298
+ 20
+6264434.421929027
+ 10
+568581.5741312645
+ 20
+6264434.374538591
+ 10
+568581.0921367717
+ 20
+6264434.116907167
+ 10
+568580.602557412
+ 20
+6264433.789780698
+ 10
+568580.1999307841
+ 20
+6264433.459353563
+ 10
+568580.1337650241
+ 20
+6264433.410281692
+ 10
+568580.0922873542
+ 20
+6264433.385420933
+ 10
+568580.0485726263
+ 20
+6264433.364745406
+ 10
+568580.0030418456
+ 20
+6264433.348454232
+ 10
+568579.9561334919
+ 20
+6264433.336704302
+ 10
+568579.9082993171
+ 20
+6264433.329608772
+ 10
+568579.7127082655
+ 20
+6264433.32
+ 10
+568577.5072917345
+ 20
+6264433.32
+ 10
+568577.3117006837
+ 20
+6264433.329608772
+ 10
+568577.1694427246
+ 20
+6264433.350710747
+ 10
+568576.5834659233
+ 20
+6264433.408424425
+ 10
+568575.9946538309
+ 20
+6264433.408424425
+ 10
+568575.4086770295
+ 20
+6264433.350710748
+ 10
+568574.8311787962
+ 20
+6264433.235839208
+ 10
+568574.2677207548
+ 20
+6264433.06491608
+ 10
+568573.723729314
+ 20
+6264432.839587447
+ 10
+568573.204443409
+ 20
+6264432.562023348
+ 10
+568572.7148640468
+ 20
+6264432.234896877
+ 10
+568572.2597061442
+ 20
+6264431.86135844
+ 10
+568571.843353121
+ 20
+6264431.445005416
+ 10
+568571.4698146839
+ 20
+6264430.989847513
+ 10
+568571.1426882127
+ 20
+6264430.500268151
+ 10
+568570.865124114
+ 20
+6264429.980982246
+ 10
+568570.6397954817
+ 20
+6264429.436990805
+ 10
+568570.4688723538
+ 20
+6264428.873532764
+ 10
+568570.3540008136
+ 20
+6264428.29603453
+ 10
+568570.343295699
+ 20
+6264428.223866509
+ 10
+568570.3315457688
+ 20
+6264428.176958159
+ 10
+568570.3152545934
+ 20
+6264428.131427374
+ 10
+568570.2945790692
+ 20
+6264428.087712651
+ 10
+568570.2580709817
+ 20
+6264428.026802586
+ 10
+568569.9805068772
+ 20
+6264427.507516671
+ 10
+568569.8914989395
+ 20
+6264427.2926325
+ 10
+568569.794579068
+ 20
+6264427.087712648
+ 10
+568569.7697183084
+ 20
+6264427.0462349765
+ 10
+568569.7409117392
+ 20
+6264427.007393814
+ 10
+568569.609402409
+ 20
+6264426.8622956285
+ 10
+568569.3177043726
+ 20
+6264426.570597592
+ 10
+568569.1726061836
+ 20
+6264426.439088259
+ 10
+568569.1337650241
+ 20
+6264426.410281692
+ 10
+568569.0741312598
+ 20
+6264426.374538589
+ 10
+568568.5921367717
+ 20
+6264426.116907167
+ 10
+568568.102557412
+ 20
+6264425.789780698
+ 10
+568567.6999307841
+ 20
+6264425.459353563
+ 10
+568567.6337650241
+ 20
+6264425.410281692
+ 10
+568567.5922873542
+ 20
+6264425.385420933
+ 10
+568567.387367494
+ 20
+6264425.288501058
+ 10
+568567.1724833228
+ 20
+6264425.199493119
+ 10
+568566.6531974298
+ 20
+6264424.921929027
+ 10
+568566.5922873567
+ 20
+6264424.885420934
+ 10
+568566.5485726263
+ 20
+6264424.864745406
+ 10
+568566.5030418456
+ 20
+6264424.848454232
+ 10
+568566.4561334919
+ 20
+6264424.836704302
+ 10
+568566.4082993171
+ 20
+6264424.829608772
+ 10
+568566.2127082655
+ 20
+6264424.82
+ 10
+568564.0072917345
+ 20
+6264424.82
+ 10
+568563.8117006805
+ 20
+6264424.829608773
+ 10
+568563.7201489743
+ 20
+6264424.8431891855
+ 10
+568563.1341721734
+ 20
+6264424.900902863
+ 10
+568562.5453600815
+ 20
+6264424.900902862
+ 10
+568561.9593832806
+ 20
+6264424.843189185
+ 10
+568561.3818850479
+ 20
+6264424.7283176435
+ 10
+568560.818427007
+ 20
+6264424.557394515
+ 10
+568560.2744355667
+ 20
+6264424.332065882
+ 10
+568559.7551496623
+ 20
+6264424.054501783
+ 10
+568559.2655703005
+ 20
+6264423.727375312
+ 10
+568558.8104123985
+ 20
+6264423.353836875
+ 10
+568558.3940593756
+ 20
+6264422.937483852
+ 10
+568558.020520939
+ 20
+6264422.482325949
+ 10
+568557.6933944682
+ 20
+6264421.992746587
+ 10
+568557.4158303697
+ 20
+6264421.473460683
+ 10
+568557.1905017376
+ 20
+6264420.929469242
+ 10
+568557.01957861
+ 20
+6264420.3660112005
+ 10
+568556.9047070696
+ 20
+6264419.7885129675
+ 10
+568556.860552007
+ 20
+6264419.340199091
+ 10
+568556.8432956986
+ 20
+6264419.223866508
+ 10
+568556.8315457688
+ 20
+6264419.176958159
+ 10
+568556.8152545934
+ 20
+6264419.131427374
+ 10
+568556.794579068
+ 20
+6264419.087712648
+ 10
+568556.7697183084
+ 20
+6264419.0462349765
+ 10
+568556.7409117392
+ 20
+6264419.007393814
+ 10
+568556.609402409
+ 20
+6264418.8622956285
+ 10
+568555.3177043726
+ 20
+6264417.570597592
+ 10
+568555.1726061836
+ 20
+6264417.439088259
+ 10
+568555.1337650241
+ 20
+6264417.410281692
+ 10
+568555.0741312598
+ 20
+6264417.374538589
+ 10
+568554.5921367717
+ 20
+6264417.116907167
+ 10
+568554.102557412
+ 20
+6264416.789780698
+ 10
+568553.6999307841
+ 20
+6264416.459353563
+ 10
+568553.6337650241
+ 20
+6264416.410281692
+ 10
+568553.5922873542
+ 20
+6264416.385420933
+ 10
+568553.5485726263
+ 20
+6264416.364745406
+ 10
+568553.5030418456
+ 20
+6264416.348454232
+ 10
+568553.4561334919
+ 20
+6264416.336704302
+ 10
+568553.4082993171
+ 20
+6264416.329608772
+ 10
+568553.2127082655
+ 20
+6264416.32
+ 10
+568550.5072917345
+ 20
+6264416.32
+ 10
+568550.3117006837
+ 20
+6264416.329608772
+ 10
+568550.1694427246
+ 20
+6264416.350710747
+ 10
+568549.5834659233
+ 20
+6264416.408424425
+ 10
+568548.9946538309
+ 20
+6264416.408424425
+ 10
+568548.4086770295
+ 20
+6264416.350710748
+ 10
+568547.8311787962
+ 20
+6264416.235839208
+ 10
+568547.2677207548
+ 20
+6264416.06491608
+ 10
+568546.723729314
+ 20
+6264415.839587447
+ 10
+568546.204443409
+ 20
+6264415.562023348
+ 10
+568545.7148640468
+ 20
+6264415.234896877
+ 10
+568545.2597061442
+ 20
+6264414.86135844
+ 10
+568544.843353121
+ 20
+6264414.445005416
+ 10
+568544.4698146839
+ 20
+6264413.989847514
+ 10
+568544.1426882127
+ 20
+6264413.500268151
+ 10
+568543.865124114
+ 20
+6264412.980982246
+ 10
+568543.6397954817
+ 20
+6264412.436990805
+ 10
+568543.4688723538
+ 20
+6264411.873532764
+ 10
+568543.3540008136
+ 20
+6264411.29603453
+ 10
+568543.343295699
+ 20
+6264411.223866509
+ 10
+568543.3315457688
+ 20
+6264411.176958159
+ 10
+568543.3152545934
+ 20
+6264411.131427374
+ 10
+568543.2945790692
+ 20
+6264411.087712651
+ 10
+568543.2580709817
+ 20
+6264411.026802586
+ 10
+568542.9805068772
+ 20
+6264410.507516671
+ 10
+568542.8914989395
+ 20
+6264410.2926325
+ 10
+568542.794579068
+ 20
+6264410.087712648
+ 10
+568542.7697183084
+ 20
+6264410.0462349765
+ 10
+568542.7409117392
+ 20
+6264410.007393814
+ 10
+568542.609402409
+ 20
+6264409.8622956285
+ 10
+568541.8177043726
+ 20
+6264409.070597592
+ 10
+568541.6726061836
+ 20
+6264408.939088259
+ 10
+568541.6337650241
+ 20
+6264408.910281692
+ 10
+568541.5922873542
+ 20
+6264408.885420933
+ 10
+568541.387367494
+ 20
+6264408.788501058
+ 10
+568541.1724833228
+ 20
+6264408.699493119
+ 10
+568540.6531974298
+ 20
+6264408.421929027
+ 10
+568540.5741312645
+ 20
+6264408.374538591
+ 10
+568540.0921367717
+ 20
+6264408.116907167
+ 10
+568539.602557412
+ 20
+6264407.789780698
+ 10
+568539.1999307841
+ 20
+6264407.459353563
+ 10
+568539.1337650241
+ 20
+6264407.410281692
+ 10
+568539.0922873542
+ 20
+6264407.385420933
+ 10
+568539.0485726263
+ 20
+6264407.364745406
+ 10
+568539.0030418456
+ 20
+6264407.348454232
+ 10
+568538.9561334919
+ 20
+6264407.336704302
+ 10
+568538.9082993171
+ 20
+6264407.329608772
+ 10
+568538.7127082655
+ 20
+6264407.32
+ 10
+568537.5072917345
+ 20
+6264407.32
+ 10
+568537.3117006812
+ 20
+6264407.329608772
+ 10
+568537.0845112439
+ 20
+6264407.363309142
+ 10
+568536.4985344437
+ 20
+6264407.421022819
+ 10
+568535.9097223524
+ 20
+6264407.421022819
+ 10
+568535.3237455523
+ 20
+6264407.363309142
+ 10
+568534.7462473202
+ 20
+6264407.248437601
+ 10
+568534.1827892798
+ 20
+6264407.077514474
+ 10
+568533.6387978401
+ 20
+6264406.852185842
+ 10
+568533.119511936
+ 20
+6264406.5746217435
+ 10
+568532.6299325745
+ 20
+6264406.247495273
+ 10
+568532.1747746726
+ 20
+6264405.873956838
+ 10
+568531.7584216496
+ 20
+6264405.457603815
+ 10
+568531.3848832129
+ 20
+6264405.002445914
+ 10
+568531.0577567415
+ 20
+6264404.512866553
+ 10
+568530.7801926425
+ 20
+6264403.99358065
+ 10
+568530.5548640096
+ 20
+6264403.44958921
+ 10
+568530.383940881
+ 20
+6264402.88613117
+ 10
+568530.3315457692
+ 20
+6264402.6769581605
+ 10
+568530.3152545934
+ 20
+6264402.631427374
+ 10
+568530.2945790692
+ 20
+6264402.587712651
+ 10
+568530.2580709817
+ 20
+6264402.526802586
+ 10
+568529.9805068772
+ 20
+6264402.007516671
+ 10
+568529.8914989395
+ 20
+6264401.7926325
+ 10
+568529.794579068
+ 20
+6264401.587712648
+ 10
+568529.7697183084
+ 20
+6264401.5462349765
+ 10
+568529.7409117392
+ 20
+6264401.507393814
+ 10
+568529.609402409
+ 20
+6264401.3622956285
+ 10
+568528.3177043726
+ 20
+6264400.070597592
+ 10
+568528.1726061836
+ 20
+6264399.939088259
+ 10
+568528.1337650241
+ 20
+6264399.910281692
+ 10
+568528.0922873542
+ 20
+6264399.885420933
+ 10
+568527.887367494
+ 20
+6264399.788501058
+ 10
+568527.6724833228
+ 20
+6264399.699493119
+ 10
+568527.1531974298
+ 20
+6264399.421929027
+ 10
+568527.0922873567
+ 20
+6264399.385420934
+ 10
+568526.887367494
+ 20
+6264399.288501058
+ 10
+568526.6724833228
+ 20
+6264399.199493119
+ 10
+568526.1531974298
+ 20
+6264398.921929027
+ 10
+568526.0922873567
+ 20
+6264398.885420934
+ 10
+568526.0485726263
+ 20
+6264398.864745406
+ 10
+568526.0030418456
+ 20
+6264398.848454232
+ 10
+568525.6781278804
+ 20
+6264398.767067522
+ 10
+568525.6621275753
+ 20
+6264398.763884863
+ 10
+568525.0986695937
+ 20
+6264398.5929617435
+ 10
+568524.5546782094
+ 20
+6264398.367633132
+ 10
+568524.5485726286
+ 20
+6264398.364745407
+ 10
+568524.5030418456
+ 20
+6264398.348454232
+ 10
+568524.4561334919
+ 20
+6264398.336704302
+ 10
+568524.4082993171
+ 20
+6264398.329608772
+ 10
+568524.36
+ 20
+6264398.327235979
+ 10
+568524.3117006829
+ 20
+6264398.329608772
+ 10
+568524.2638665048
+ 20
+6264398.336704303
+ 10
+568524.1888273599
+ 20
+6264398.355500629
+ 10
+568523.6113291282
+ 20
+6264398.470372169
+ 10
+568523.0253523284
+ 20
+6264398.5280858455
+ 10
+568522.4365402376
+ 20
+6264398.528085845
+ 10
+568521.850563438
+ 20
+6264398.470372167
+ 10
+568521.2730652065
+ 20
+6264398.355500626
+ 10
+568520.7096071667
+ 20
+6264398.184577498
+ 10
+568520.1656157275
+ 20
+6264397.959248866
+ 10
+568519.646329824
+ 20
+6264397.681684768
+ 10
+568519.1567504632
+ 20
+6264397.354558297
+ 10
+568518.7015925619
+ 20
+6264396.981019861
+ 10
+568518.2852395395
+ 20
+6264396.564666838
+ 10
+568517.9117011032
+ 20
+6264396.109508938
+ 10
+568517.5845746323
+ 20
+6264395.619929577
+ 10
+568517.3070105336
+ 20
+6264395.100643674
+ 10
+568517.0816819012
+ 20
+6264394.556652235
+ 10
+568516.9107587727
+ 20
+6264393.993194195
+ 10
+568516.8315457691
+ 20
+6264393.67695816
+ 10
+568516.8152545934
+ 20
+6264393.631427374
+ 10
+568516.794579068
+ 20
+6264393.587712648
+ 10
+568516.7697183084
+ 20
+6264393.5462349765
+ 10
+568516.7409117392
+ 20
+6264393.507393814
+ 10
+568516.609402409
+ 20
+6264393.3622956285
+ 10
+568514.3177043726
+ 20
+6264391.070597592
+ 10
+568514.1726061836
+ 20
+6264390.939088259
+ 10
+568514.1337650241
+ 20
+6264390.910281692
+ 10
+568514.0922873542
+ 20
+6264390.885420933
+ 10
+568513.887367494
+ 20
+6264390.788501058
+ 10
+568513.6724833228
+ 20
+6264390.699493119
+ 10
+568513.1531974298
+ 20
+6264390.421929027
+ 10
+568513.0922873567
+ 20
+6264390.385420934
+ 10
+568512.887367494
+ 20
+6264390.288501058
+ 10
+568512.6724833228
+ 20
+6264390.199493119
+ 10
+568512.2992579474
+ 20
+6264390.0
+ 10
+568509.697631341
+ 20
+6264390.0
+ 10
+568509.5984981883
+ 20
+6264390.009763763
+ 10
+568509.0096860956
+ 20
+6264390.009763763
+ 10
+568508.9105529456
+ 20
+6264390.0
+ 10
+568500.0
+ 20
+6264390.0
+ 10
+568500.0
+ 20
+6264399.628216374
+ 10
+568500.1786595443
+ 20
+6264399.962464872
+  0
+LWPOLYLINE
+  5
+C0
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+83
+ 70
+0
+ 10
+568507.2897370611
+ 20
+6264424.480655073
+ 10
+568507.0644084286
+ 20
+6264425.024646513
+ 10
+568506.7868443298
+ 20
+6264425.543932417
+ 10
+568506.4597178586
+ 20
+6264426.033511778
+ 10
+568506.4502816901
+ 20
+6264426.046234979
+ 10
+568506.425420932
+ 20
+6264426.087712648
+ 10
+568506.4047454066
+ 20
+6264426.131427374
+ 10
+568506.3884542312
+ 20
+6264426.176958159
+ 10
+568506.3767043013
+ 20
+6264426.223866508
+ 10
+568506.3696087726
+ 20
+6264426.271700678
+ 10
+568506.36
+ 20
+6264426.467291734
+ 10
+568506.36
+ 20
+6264429.1727082655
+ 10
+568506.3696087726
+ 20
+6264429.368299322
+ 10
+568506.3767043013
+ 20
+6264429.416133492
+ 10
+568506.3884542317
+ 20
+6264429.463041843
+ 10
+568506.4784047186
+ 20
+6264429.714436613
+ 10
+568506.5365912223
+ 20
+6264429.854911259
+ 10
+568506.7075143496
+ 20
+6264430.418369301
+ 10
+568506.8223858896
+ 20
+6264430.995867533
+ 10
+568506.8382374248
+ 20
+6264431.156810873
+ 10
+568506.8767043013
+ 20
+6264431.416133492
+ 10
+568506.8884542317
+ 20
+6264431.463041843
+ 10
+568506.9047454073
+ 20
+6264431.508572629
+ 10
+568506.9254209307
+ 20
+6264431.55228735
+ 10
+568506.9619290184
+ 20
+6264431.613197414
+ 10
+568507.2394931228
+ 20
+6264432.13248333
+ 10
+568507.3285010605
+ 20
+6264432.347367502
+ 10
+568507.425420932
+ 20
+6264432.552287353
+ 10
+568507.4502816902
+ 20
+6264432.593765022
+ 10
+568507.4790882609
+ 20
+6264432.632606186
+ 10
+568507.6105975932
+ 20
+6264432.777704375
+ 10
+568507.902295625
+ 20
+6264433.069402407
+ 10
+568508.0473938136
+ 20
+6264433.200911739
+ 10
+568508.0862349806
+ 20
+6264433.229718312
+ 10
+568508.225089141
+ 20
+6264433.312944293
+ 10
+568508.7146685023
+ 20
+6264433.640070764
+ 10
+568509.1698264041
+ 20
+6264434.013609202
+ 10
+568509.5861794265
+ 20
+6264434.429962224
+ 10
+568509.9300802645
+ 20
+6264434.849006609
+ 10
+568509.9849103981
+ 20
+6264434.573356917
+ 10
+568510.1558335285
+ 20
+6264434.009898876
+ 10
+568510.3811621635
+ 20
+6264433.465907436
+ 10
+568510.6587262647
+ 20
+6264432.946621532
+ 10
+568510.9858527385
+ 20
+6264432.457042171
+ 10
+568511.1358158257
+ 20
+6264432.274311622
+ 10
+568511.2697183097
+ 20
+6264432.093765022
+ 10
+568511.294579068
+ 20
+6264432.052287353
+ 10
+568511.3152545927
+ 20
+6264432.008572629
+ 10
+568511.3315457684
+ 20
+6264431.963041843
+ 10
+568511.3432956986
+ 20
+6264431.916133492
+ 10
+568511.3503912274
+ 20
+6264431.868299322
+ 10
+568511.36
+ 20
+6264431.6727082655
+ 10
+568511.36
+ 20
+6264430.467291734
+ 10
+568511.3503912274
+ 20
+6264430.271700678
+ 10
+568511.3432956986
+ 20
+6264430.223866508
+ 10
+568511.3315457688
+ 20
+6264430.176958159
+ 10
+568511.3152545934
+ 20
+6264430.131427374
+ 10
+568511.2945790692
+ 20
+6264430.087712651
+ 10
+568511.2580709817
+ 20
+6264430.026802586
+ 10
+568510.9805068772
+ 20
+6264429.507516671
+ 10
+568510.7551782414
+ 20
+6264428.963525219
+ 10
+568510.7200064673
+ 20
+6264428.865226694
+ 10
+568510.7106763971
+ 20
+6264428.84270098
+ 10
+568510.5397270605
+ 20
+6264428.279067373
+ 10
+568510.4248635746
+ 20
+6264427.701388485
+ 10
+568510.3671927972
+ 20
+6264427.115230997
+ 10
+568510.3503395086
+ 20
+6264426.771352018
+ 10
+568510.3432956986
+ 20
+6264426.723866508
+ 10
+568510.3315457688
+ 20
+6264426.676958159
+ 10
+568510.3152545934
+ 20
+6264426.631427374
+ 10
+568510.294579068
+ 20
+6264426.587712648
+ 10
+568510.2697183084
+ 20
+6264426.5462349765
+ 10
+568510.2409117392
+ 20
+6264426.507393814
+ 10
+568510.109402409
+ 20
+6264426.3622956285
+ 10
+568509.3177043726
+ 20
+6264425.570597592
+ 10
+568509.1726061836
+ 20
+6264425.439088259
+ 10
+568509.133765024
+ 20
+6264425.410281692
+ 10
+568508.9949108686
+ 20
+6264425.327055714
+ 10
+568508.5053315061
+ 20
+6264424.999929243
+ 10
+568508.0501736033
+ 20
+6264424.626390806
+ 10
+568507.6338205796
+ 20
+6264424.210037783
+ 10
+568507.4425332601
+ 20
+6264423.97695351
+ 10
+568507.2897370611
+ 20
+6264424.480655073
+  0
+LWPOLYLINE
+  5
+C1
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+89
+ 70
+0
+ 10
+568510.9606601894
+ 20
+6264439.917197033
+ 10
+568510.7897370611
+ 20
+6264440.480655073
+ 10
+568510.5644084286
+ 20
+6264441.024646513
+ 10
+568510.2868443298
+ 20
+6264441.543932417
+ 10
+568509.9597178586
+ 20
+6264442.033511778
+ 10
+568509.9502816901
+ 20
+6264442.046234979
+ 10
+568509.925420932
+ 20
+6264442.087712648
+ 10
+568509.9047454066
+ 20
+6264442.131427374
+ 10
+568509.8884542312
+ 20
+6264442.176958159
+ 10
+568509.8767043013
+ 20
+6264442.223866508
+ 10
+568509.8696087726
+ 20
+6264442.271700678
+ 10
+568509.86
+ 20
+6264442.467291734
+ 10
+568509.86
+ 20
+6264443.6727082655
+ 10
+568509.8696087726
+ 20
+6264443.868299322
+ 10
+568509.8767043013
+ 20
+6264443.916133492
+ 10
+568509.8884542317
+ 20
+6264443.963041843
+ 10
+568509.9784047186
+ 20
+6264444.214436613
+ 10
+568510.0365912223
+ 20
+6264444.354911259
+ 10
+568510.2075143496
+ 20
+6264444.918369301
+ 10
+568510.3223858896
+ 20
+6264445.495867533
+ 10
+568510.3382374248
+ 20
+6264445.656810873
+ 10
+568510.3767043013
+ 20
+6264445.916133492
+ 10
+568510.3884542317
+ 20
+6264445.963041843
+ 10
+568510.4047454068
+ 20
+6264446.008572628
+ 10
+568510.4076331279
+ 20
+6264446.014678201
+ 10
+568510.6342130132
+ 20
+6264446.562170076
+ 10
+568510.8056869042
+ 20
+6264447.129340689
+ 10
+568510.8897096303
+ 20
+6264447.466550447
+ 10
+568510.9047454073
+ 20
+6264447.508572629
+ 10
+568510.925420932
+ 20
+6264447.552287353
+ 10
+568510.9502816902
+ 20
+6264447.593765022
+ 10
+568510.9790882609
+ 20
+6264447.632606186
+ 10
+568511.1105975932
+ 20
+6264447.777704375
+ 10
+568511.402295625
+ 20
+6264448.069402407
+ 10
+568511.5473938136
+ 20
+6264448.200911739
+ 10
+568511.5862349791
+ 20
+6264448.229718311
+ 10
+568511.627712651
+ 20
+6264448.254579071
+ 10
+568511.8396998264
+ 20
+6264448.354841538
+ 10
+568512.3589857308
+ 20
+6264448.632405637
+ 10
+568512.8485650923
+ 20
+6264448.959532108
+ 10
+568513.303722994
+ 20
+6264449.3330705445
+ 10
+568513.7200760168
+ 20
+6264449.749423568
+ 10
+568513.9695670917
+ 20
+6264450.053429322
+ 10
+568514.005933056
+ 20
+6264449.870605274
+ 10
+568514.176856184
+ 20
+6264449.307147233
+ 10
+568514.4021848163
+ 20
+6264448.763155793
+ 10
+568514.6797489149
+ 20
+6264448.243869889
+ 10
+568514.7945790682
+ 20
+6264448.052287352
+ 10
+568514.8152545927
+ 20
+6264448.008572629
+ 10
+568514.8315457684
+ 20
+6264447.963041843
+ 10
+568514.8432956986
+ 20
+6264447.916133492
+ 10
+568514.8503912274
+ 20
+6264447.868299322
+ 10
+568514.86
+ 20
+6264447.6727082655
+ 10
+568514.86
+ 20
+6264446.467291734
+ 10
+568514.8503912274
+ 20
+6264446.271700678
+ 10
+568514.8432956986
+ 20
+6264446.223866508
+ 10
+568514.8315457688
+ 20
+6264446.176958159
+ 10
+568514.7373582638
+ 20
+6264445.913721717
+ 10
+568514.7308520008
+ 20
+6264445.89822974
+ 10
+568514.7228182976
+ 20
+6264445.873085233
+ 10
+568514.7159525703
+ 20
+6264445.853896812
+ 10
+568514.7166121665
+ 20
+6264445.853660804
+ 10
+568514.5695579754
+ 20
+6264445.393399218
+ 10
+568514.4534405957
+ 20
+6264444.876305056
+ 10
+568514.3834058015
+ 20
+6264444.350981588
+ 10
+568514.36
+ 20
+6264443.821527353
+ 10
+568514.36
+ 20
+6264443.467291734
+ 10
+568514.3503912274
+ 20
+6264443.271700678
+ 10
+568514.3432956986
+ 20
+6264443.223866508
+ 10
+568514.3315457688
+ 20
+6264443.176958159
+ 10
+568514.3152545934
+ 20
+6264443.131427374
+ 10
+568514.2945790692
+ 20
+6264443.087712651
+ 10
+568514.2580709817
+ 20
+6264443.026802586
+ 10
+568513.9805068772
+ 20
+6264442.507516671
+ 10
+568513.8914989395
+ 20
+6264442.2926325
+ 10
+568513.794579068
+ 20
+6264442.087712648
+ 10
+568513.7697183084
+ 20
+6264442.0462349765
+ 10
+568513.7409117392
+ 20
+6264442.007393814
+ 10
+568513.609402409
+ 20
+6264441.8622956285
+ 10
+568513.3177043726
+ 20
+6264441.570597592
+ 10
+568513.1726061836
+ 20
+6264441.439088259
+ 10
+568513.1337650241
+ 20
+6264441.410281692
+ 10
+568512.9523544805
+ 20
+6264441.301548396
+ 10
+568512.7204814398
+ 20
+6264441.177609674
+ 10
+568512.2309020776
+ 20
+6264440.850483201
+ 10
+568511.7757441753
+ 20
+6264440.476944763
+ 10
+568511.3593911523
+ 20
+6264440.060591739
+ 10
+568511.0154903186
+ 20
+6264439.641547359
+ 10
+568510.9606601894
+ 20
+6264439.917197033
+  0
+LWPOLYLINE
+  5
+C2
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+75
+ 70
+0
+ 10
+568515.0945567819
+ 20
+6264455.236658376
+ 10
+568514.9236336538
+ 20
+6264455.800116416
+ 10
+568514.6983050215
+ 20
+6264456.344107856
+ 10
+568514.4207409228
+ 20
+6264456.86339376
+ 10
+568514.0936144517
+ 20
+6264457.352973122
+ 10
+568513.9502816906
+ 20
+6264457.546234978
+ 10
+568513.925420932
+ 20
+6264457.587712648
+ 10
+568513.9047454066
+ 20
+6264457.631427374
+ 10
+568513.8884542312
+ 20
+6264457.676958159
+ 10
+568513.8767043013
+ 20
+6264457.723866508
+ 10
+568513.8696087726
+ 20
+6264457.771700678
+ 10
+568513.86
+ 20
+6264457.967291734
+ 10
+568513.86
+ 20
+6264460.1727082655
+ 10
+568513.8696087726
+ 20
+6264460.368299322
+ 10
+568513.8767043013
+ 20
+6264460.416133492
+ 10
+568513.8884542317
+ 20
+6264460.463041843
+ 10
+568513.9047454068
+ 20
+6264460.508572628
+ 10
+568513.9076331279
+ 20
+6264460.514678201
+ 10
+568514.1342130132
+ 20
+6264461.062170076
+ 10
+568514.3056869042
+ 20
+6264461.629340689
+ 10
+568514.3897096303
+ 20
+6264461.966550447
+ 10
+568514.4047454073
+ 20
+6264462.008572629
+ 10
+568514.4254209307
+ 20
+6264462.05228735
+ 10
+568514.4619290184
+ 20
+6264462.113197414
+ 10
+568514.7394931228
+ 20
+6264462.63248333
+ 10
+568514.8285010605
+ 20
+6264462.847367502
+ 10
+568514.925420932
+ 20
+6264463.052287353
+ 10
+568514.9502816902
+ 20
+6264463.093765022
+ 10
+568514.9790882609
+ 20
+6264463.132606186
+ 10
+568515.1105975932
+ 20
+6264463.277704375
+ 10
+568515.902295625
+ 20
+6264464.069402407
+ 10
+568516.0473938136
+ 20
+6264464.200911739
+ 10
+568516.2803390027
+ 20
+6264464.373675666
+ 10
+568516.3685347738
+ 20
+6264464.432606197
+ 10
+568516.8236926696
+ 20
+6264464.806144636
+ 10
+568517.2400456866
+ 20
+6264465.22249766
+ 10
+568517.579210181
+ 20
+6264465.635770799
+ 10
+568517.625443218
+ 20
+6264465.403341626
+ 10
+568517.7963663462
+ 20
+6264464.8398835845
+ 10
+568518.0216949786
+ 20
+6264464.295892145
+ 10
+568518.2992590773
+ 20
+6264463.77660624
+ 10
+568518.6263855483
+ 20
+6264463.287026878
+ 10
+568518.7697183094
+ 20
+6264463.093765023
+ 10
+568518.794579068
+ 20
+6264463.052287353
+ 10
+568518.8152545927
+ 20
+6264463.008572629
+ 10
+568518.8315457684
+ 20
+6264462.963041843
+ 10
+568518.8432956986
+ 20
+6264462.916133492
+ 10
+568518.8503912274
+ 20
+6264462.868299322
+ 10
+568518.86
+ 20
+6264462.6727082655
+ 10
+568518.86
+ 20
+6264460.467291734
+ 10
+568518.8503912274
+ 20
+6264460.271700678
+ 10
+568518.8432956986
+ 20
+6264460.223866508
+ 10
+568518.8315457688
+ 20
+6264460.176958159
+ 10
+568518.8152545939
+ 20
+6264460.131427375
+ 10
+568518.8123668721
+ 20
+6264460.125321801
+ 10
+568518.5857869864
+ 20
+6264459.5778299235
+ 10
+568518.4143130952
+ 20
+6264459.010659311
+ 10
+568518.3302903698
+ 20
+6264458.673449554
+ 10
+568518.3152545934
+ 20
+6264458.631427374
+ 10
+568518.2945790692
+ 20
+6264458.587712651
+ 10
+568518.2580709817
+ 20
+6264458.526802586
+ 10
+568517.9805068772
+ 20
+6264458.007516671
+ 10
+568517.8914989395
+ 20
+6264457.7926325
+ 10
+568517.794579068
+ 20
+6264457.587712648
+ 10
+568517.7697183084
+ 20
+6264457.5462349765
+ 10
+568517.7409117392
+ 20
+6264457.507393814
+ 10
+568517.609402409
+ 20
+6264457.3622956285
+ 10
+568516.8177043726
+ 20
+6264456.570597592
+ 10
+568516.6726061836
+ 20
+6264456.439088259
+ 10
+568516.5328743125
+ 20
+6264456.335456041
+ 10
+568516.2519247443
+ 20
+6264456.14773154
+ 10
+568515.7967668427
+ 20
+6264455.774193103
+ 10
+568515.3804138202
+ 20
+6264455.35784008
+ 10
+568515.1309227463
+ 20
+6264455.053834327
+ 10
+568515.0945567819
+ 20
+6264455.236658376
+  0
+LWPOLYLINE
+  5
+C3
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+91
+ 70
+0
+ 10
+568518.6145264186
+ 20
+6264470.709732442
+ 10
+568518.4436032908
+ 20
+6264471.27319048
+ 10
+568518.2182746595
+ 20
+6264471.817181916
+ 10
+568517.9407105625
+ 20
+6264472.336467817
+ 10
+568517.6135840936
+ 20
+6264472.8260471765
+ 10
+568517.4502816919
+ 20
+6264473.0462349765
+ 10
+568517.425420932
+ 20
+6264473.087712648
+ 10
+568517.4047454066
+ 20
+6264473.131427374
+ 10
+568517.3884542312
+ 20
+6264473.176958159
+ 10
+568517.3767043013
+ 20
+6264473.223866508
+ 10
+568517.3696087726
+ 20
+6264473.271700678
+ 10
+568517.36
+ 20
+6264473.467291734
+ 10
+568517.36
+ 20
+6264474.6727082655
+ 10
+568517.3696087726
+ 20
+6264474.868299322
+ 10
+568517.3767043013
+ 20
+6264474.916133492
+ 10
+568517.3884542317
+ 20
+6264474.963041843
+ 10
+568517.4826417365
+ 20
+6264475.226278285
+ 10
+568517.4891479992
+ 20
+6264475.241770261
+ 10
+568517.4971817023
+ 20
+6264475.266914767
+ 10
+568517.5040474307
+ 20
+6264475.286103193
+ 10
+568517.5033878345
+ 20
+6264475.2863392
+ 10
+568517.6504420246
+ 20
+6264475.746600783
+ 10
+568517.7665594044
+ 20
+6264476.263694945
+ 10
+568517.8365941985
+ 20
+6264476.789018413
+ 10
+568517.86
+ 20
+6264477.318472648
+ 10
+568517.86
+ 20
+6264477.6727082655
+ 10
+568517.8696087726
+ 20
+6264477.868299322
+ 10
+568517.8767043013
+ 20
+6264477.916133492
+ 10
+568517.8884542317
+ 20
+6264477.963041843
+ 10
+568517.9047454073
+ 20
+6264478.008572629
+ 10
+568517.925420932
+ 20
+6264478.052287353
+ 10
+568517.9502816902
+ 20
+6264478.093765022
+ 10
+568517.9790882609
+ 20
+6264478.132606186
+ 10
+568518.1105975932
+ 20
+6264478.277704375
+ 10
+568518.902295625
+ 20
+6264479.069402407
+ 10
+568519.0473938136
+ 20
+6264479.200911739
+ 10
+568519.0862349791
+ 20
+6264479.229718311
+ 10
+568519.1277126512
+ 20
+6264479.254579071
+ 10
+568519.2974322097
+ 20
+6264479.3348504435
+ 10
+568519.8167181142
+ 20
+6264479.612414543
+ 10
+568520.3062974757
+ 20
+6264479.939541014
+ 10
+568520.7614553776
+ 20
+6264480.313079451
+ 10
+568521.1778084004
+ 20
+6264480.729432475
+ 10
+568521.3847824659
+ 20
+6264480.981631103
+ 10
+568521.5187322357
+ 20
+6264480.540057891
+ 10
+568521.744060868
+ 20
+6264479.996066451
+ 10
+568522.0216249668
+ 20
+6264479.476780547
+ 10
+568522.2015108308
+ 20
+6264479.2075623255
+ 10
+568522.294579068
+ 20
+6264479.052287353
+ 10
+568522.3914989395
+ 20
+6264478.847367502
+ 10
+568522.4805068772
+ 20
+6264478.63248333
+ 10
+568522.7580709817
+ 20
+6264478.113197414
+ 10
+568522.7945790692
+ 20
+6264478.05228735
+ 10
+568522.8152545927
+ 20
+6264478.008572629
+ 10
+568522.8315457684
+ 20
+6264477.963041843
+ 10
+568522.8432956986
+ 20
+6264477.916133492
+ 10
+568522.8503912274
+ 20
+6264477.868299322
+ 10
+568522.86
+ 20
+6264477.6727082655
+ 10
+568522.86
+ 20
+6264477.467291734
+ 10
+568522.8503912274
+ 20
+6264477.271700678
+ 10
+568522.8432956986
+ 20
+6264477.223866508
+ 10
+568522.8315457688
+ 20
+6264477.176958159
+ 10
+568522.8152545939
+ 20
+6264477.131427375
+ 10
+568522.8123668721
+ 20
+6264477.125321801
+ 10
+568522.5857869864
+ 20
+6264476.5778299235
+ 10
+568522.4143130952
+ 20
+6264476.010659311
+ 10
+568522.3302903698
+ 20
+6264475.673449554
+ 10
+568522.2200064677
+ 20
+6264475.365226695
+ 10
+568522.2106763971
+ 20
+6264475.34270098
+ 10
+568522.0397270605
+ 20
+6264474.779067373
+ 10
+568521.9248635746
+ 20
+6264474.201388485
+ 10
+568521.8671927972
+ 20
+6264473.615230997
+ 10
+568521.8503395086
+ 20
+6264473.271352018
+ 10
+568521.8432956986
+ 20
+6264473.223866508
+ 10
+568521.8315457688
+ 20
+6264473.176958159
+ 10
+568521.8152545934
+ 20
+6264473.131427374
+ 10
+568521.794579068
+ 20
+6264473.087712648
+ 10
+568521.7697183084
+ 20
+6264473.0462349765
+ 10
+568521.7409117392
+ 20
+6264473.007393814
+ 10
+568521.609402409
+ 20
+6264472.8622956285
+ 10
+568521.3177043726
+ 20
+6264472.570597592
+ 10
+568521.1726061836
+ 20
+6264472.439088259
+ 10
+568521.1337650241
+ 20
+6264472.410281692
+ 10
+568521.0922873525
+ 20
+6264472.385420932
+ 10
+568520.8803001735
+ 20
+6264472.285158464
+ 10
+568520.3610142693
+ 20
+6264472.007594365
+ 10
+568519.8714349078
+ 20
+6264471.680467893
+ 10
+568519.4162770059
+ 20
+6264471.306929456
+ 10
+568518.9999239831
+ 20
+6264470.890576433
+ 10
+568518.6607594575
+ 20
+6264470.477303263
+ 10
+568518.6145264186
+ 20
+6264470.709732442
+  0
+LWPOLYLINE
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+83
+ 70
+0
+ 10
+568522.3813660361
+ 20
+6264486.780125325
+ 10
+568522.1560374035
+ 20
+6264487.324116765
+ 10
+568521.8784733044
+ 20
+6264487.843402669
+ 10
+568521.5513468331
+ 20
+6264488.332982031
+ 10
+568521.1778083962
+ 20
+6264488.788139932
+ 10
+568520.9790882609
+ 20
+6264489.007393814
+ 10
+568520.9502816917
+ 20
+6264489.0462349765
+ 10
+568520.925420932
+ 20
+6264489.087712648
+ 10
+568520.9047454066
+ 20
+6264489.131427374
+ 10
+568520.8884542312
+ 20
+6264489.176958159
+ 10
+568520.8767043013
+ 20
+6264489.223866508
+ 10
+568520.8696087726
+ 20
+6264489.271700678
+ 10
+568520.86
+ 20
+6264489.467291734
+ 10
+568520.86
+ 20
+6264489.6727082655
+ 10
+568520.8696087726
+ 20
+6264489.868299322
+ 10
+568520.8767043013
+ 20
+6264489.916133492
+ 10
+568520.8884542317
+ 20
+6264489.963041843
+ 10
+568520.9047454068
+ 20
+6264490.008572628
+ 10
+568520.9076331279
+ 20
+6264490.014678201
+ 10
+568521.1342130132
+ 20
+6264490.562170076
+ 10
+568521.3056869042
+ 20
+6264491.129340689
+ 10
+568521.3897096303
+ 20
+6264491.466550447
+ 10
+568521.4784047186
+ 20
+6264491.714436613
+ 10
+568521.5365912223
+ 20
+6264491.854911259
+ 10
+568521.7075143496
+ 20
+6264492.418369301
+ 10
+568521.8223858896
+ 20
+6264492.995867533
+ 10
+568521.8382374248
+ 20
+6264493.156810873
+ 10
+568521.8767043013
+ 20
+6264493.416133492
+ 10
+568521.8884542317
+ 20
+6264493.463041843
+ 10
+568521.9047454073
+ 20
+6264493.508572629
+ 10
+568521.925420932
+ 20
+6264493.552287353
+ 10
+568521.9502816902
+ 20
+6264493.593765022
+ 10
+568521.9790882609
+ 20
+6264493.632606186
+ 10
+568522.1105975932
+ 20
+6264493.777704375
+ 10
+568523.402295625
+ 20
+6264495.069402407
+ 10
+568523.5473938136
+ 20
+6264495.200911739
+ 10
+568523.5862349806
+ 20
+6264495.229718312
+ 10
+568523.725089141
+ 20
+6264495.312944293
+ 10
+568524.2146685023
+ 20
+6264495.640070764
+ 10
+568524.6698264041
+ 20
+6264496.013609202
+ 10
+568525.0152660477
+ 20
+6264496.359048845
+ 10
+568525.0164612768
+ 20
+6264496.353040023
+ 10
+568525.1873844055
+ 20
+6264495.7895819675
+ 10
+568525.412713041
+ 20
+6264495.2455905145
+ 10
+568525.6902771451
+ 20
+6264494.726304598
+ 10
+568525.7945790678
+ 20
+6264494.552287353
+ 10
+568525.8914989395
+ 20
+6264494.347367502
+ 10
+568525.9805068772
+ 20
+6264494.13248333
+ 10
+568526.2580709817
+ 20
+6264493.613197414
+ 10
+568526.2945790692
+ 20
+6264493.55228735
+ 10
+568526.3152545927
+ 20
+6264493.508572629
+ 10
+568526.3315457684
+ 20
+6264493.463041843
+ 10
+568526.3432956986
+ 20
+6264493.416133492
+ 10
+568526.3503912274
+ 20
+6264493.368299322
+ 10
+568526.36
+ 20
+6264493.1727082655
+ 10
+568526.36
+ 20
+6264492.967291734
+ 10
+568526.3503912274
+ 20
+6264492.771700678
+ 10
+568526.3432956986
+ 20
+6264492.723866508
+ 10
+568526.3315457688
+ 20
+6264492.676958159
+ 10
+568526.2200064677
+ 20
+6264492.365226695
+ 10
+568526.2106763971
+ 20
+6264492.34270098
+ 10
+568526.0397270605
+ 20
+6264491.779067373
+ 10
+568525.9248635746
+ 20
+6264491.201388485
+ 10
+568525.8671927972
+ 20
+6264490.615230997
+ 10
+568525.8503395086
+ 20
+6264490.271352018
+ 10
+568525.8432956986
+ 20
+6264490.223866508
+ 10
+568525.8315457688
+ 20
+6264490.176958159
+ 10
+568525.8152545934
+ 20
+6264490.131427374
+ 10
+568525.7945790692
+ 20
+6264490.087712651
+ 10
+568525.7580709817
+ 20
+6264490.026802586
+ 10
+568525.4805068772
+ 20
+6264489.507516671
+ 10
+568525.3914989395
+ 20
+6264489.2926325
+ 10
+568525.294579068
+ 20
+6264489.087712648
+ 10
+568525.2697183084
+ 20
+6264489.0462349765
+ 10
+568525.2409117392
+ 20
+6264489.007393814
+ 10
+568525.109402409
+ 20
+6264488.8622956285
+ 10
+568523.8177043726
+ 20
+6264487.570597592
+ 10
+568523.6726061817
+ 20
+6264487.439088257
+ 10
+568523.5938007938
+ 20
+6264487.380642198
+ 10
+568523.1386428922
+ 20
+6264487.007103761
+ 10
+568522.7222898699
+ 20
+6264486.590750738
+ 10
+568522.5153158061
+ 20
+6264486.338552111
+ 10
+568522.3813660361
+ 20
+6264486.780125325
+  0
+LWPOLYLINE
+  5
+C5
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+80
+ 70
+0
+ 10
+568526.4606601894
+ 20
+6264501.917197033
+ 10
+568526.2897370611
+ 20
+6264502.480655073
+ 10
+568526.0644084286
+ 20
+6264503.024646513
+ 10
+568525.7868443298
+ 20
+6264503.543932417
+ 10
+568525.4597178586
+ 20
+6264504.033511778
+ 10
+568525.4502816901
+ 20
+6264504.046234979
+ 10
+568525.425420932
+ 20
+6264504.087712648
+ 10
+568525.4047454066
+ 20
+6264504.131427374
+ 10
+568525.3884542312
+ 20
+6264504.176958159
+ 10
+568525.3767043013
+ 20
+6264504.223866508
+ 10
+568525.3696087726
+ 20
+6264504.271700678
+ 10
+568525.36
+ 20
+6264504.467291734
+ 10
+568525.36
+ 20
+6264505.6727082655
+ 10
+568525.3696087726
+ 20
+6264505.868299322
+ 10
+568525.3767043013
+ 20
+6264505.916133492
+ 10
+568525.3884542317
+ 20
+6264505.963041843
+ 10
+568525.4047454068
+ 20
+6264506.008572628
+ 10
+568525.4076331279
+ 20
+6264506.014678201
+ 10
+568525.6342130132
+ 20
+6264506.562170076
+ 10
+568525.8056869042
+ 20
+6264507.129340689
+ 10
+568525.8897096303
+ 20
+6264507.466550447
+ 10
+568525.9047454068
+ 20
+6264507.508572628
+ 10
+568525.9076331279
+ 20
+6264507.514678201
+ 10
+568526.1342130132
+ 20
+6264508.062170076
+ 10
+568526.3056869042
+ 20
+6264508.629340689
+ 10
+568526.3897096303
+ 20
+6264508.966550447
+ 10
+568526.4047454073
+ 20
+6264509.008572629
+ 10
+568526.425420932
+ 20
+6264509.052287353
+ 10
+568526.4502816902
+ 20
+6264509.093765022
+ 10
+568526.4790882609
+ 20
+6264509.132606186
+ 10
+568526.6105975932
+ 20
+6264509.277704375
+ 10
+568527.402295625
+ 20
+6264510.069402407
+ 10
+568527.5473938136
+ 20
+6264510.200911739
+ 10
+568527.5862349791
+ 20
+6264510.229718311
+ 10
+568527.6277126495
+ 20
+6264510.25457907
+ 10
+568527.7554452791
+ 20
+6264510.314992104
+ 10
+568528.1279105193
+ 20
+6264510.469272258
+ 10
+568528.6471964241
+ 20
+6264510.746836357
+ 10
+568529.136775786
+ 20
+6264511.073962828
+ 10
+568529.5919336884
+ 20
+6264511.447501265
+ 10
+568529.6426346835
+ 20
+6264511.498202261
+ 10
+568529.758404286
+ 20
+6264510.931454033
+ 10
+568529.9331160026
+ 20
+6264510.36676649
+ 10
+568530.162543255
+ 20
+6264509.822010269
+ 10
+568530.3214372111
+ 20
+6264509.491293368
+ 10
+568530.3315457684
+ 20
+6264509.463041843
+ 10
+568530.3432956986
+ 20
+6264509.416133492
+ 10
+568530.3503912274
+ 20
+6264509.368299322
+ 10
+568530.36
+ 20
+6264509.1727082655
+ 10
+568530.36
+ 20
+6264507.467291734
+ 10
+568530.3503912274
+ 20
+6264507.271700678
+ 10
+568530.3432956986
+ 20
+6264507.223866508
+ 10
+568530.3315457688
+ 20
+6264507.176958159
+ 10
+568530.2415952872
+ 20
+6264506.925563404
+ 10
+568530.1834087856
+ 20
+6264506.7850887645
+ 10
+568530.0124856536
+ 20
+6264506.221630715
+ 10
+568529.8976141108
+ 20
+6264505.644132473
+ 10
+568529.8817625751
+ 20
+6264505.483189127
+ 10
+568529.8432956986
+ 20
+6264505.223866508
+ 10
+568529.8315457688
+ 20
+6264505.176958159
+ 10
+568529.8152545934
+ 20
+6264505.131427374
+ 10
+568529.794579068
+ 20
+6264505.087712648
+ 10
+568529.7697183084
+ 20
+6264505.0462349765
+ 10
+568529.7206464332
+ 20
+6264504.980069212
+ 10
+568529.3902193024
+ 20
+6264504.577442588
+ 10
+568529.0630928327
+ 20
+6264504.087863228
+ 10
+568528.8054614132
+ 20
+6264503.605868745
+ 10
+568528.7697183084
+ 20
+6264503.5462349765
+ 10
+568528.7409117392
+ 20
+6264503.507393814
+ 10
+568528.7084367811
+ 20
+6264503.471563219
+ 10
+568528.6726061836
+ 20
+6264503.439088259
+ 10
+568528.6337650241
+ 20
+6264503.410281692
+ 10
+568528.5922873542
+ 20
+6264503.385420933
+ 10
+568528.2924749355
+ 20
+6264503.24362022
+ 10
+568528.2713184493
+ 20
+6264503.2348569175
+ 10
+568527.7520325229
+ 20
+6264502.9572928315
+ 10
+568527.262453139
+ 20
+6264502.6301663695
+ 10
+568526.8072952147
+ 20
+6264502.256627939
+ 10
+568526.4618554262
+ 20
+6264501.911188171
+ 10
+568526.4606601894
+ 20
+6264501.917197033
+  0
+LWPOLYLINE
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+91
+ 70
+0
+ 10
+568531.3827674773
+ 20
+6264517.3510891
+ 10
+568531.2118443488
+ 20
+6264517.914547141
+ 10
+568530.986515716
+ 20
+6264518.458538582
+ 10
+568530.8285010598
+ 20
+6264518.792632501
+ 10
+568530.7394931228
+ 20
+6264519.007516671
+ 10
+568530.4619290184
+ 20
+6264519.526802586
+ 10
+568530.4254209307
+ 20
+6264519.587712651
+ 10
+568530.4047454066
+ 20
+6264519.631427374
+ 10
+568530.3884542312
+ 20
+6264519.676958159
+ 10
+568530.3767043013
+ 20
+6264519.723866508
+ 10
+568530.3696087726
+ 20
+6264519.771700678
+ 10
+568530.36
+ 20
+6264519.967291734
+ 10
+568530.36
+ 20
+6264520.6727082655
+ 10
+568530.3696087726
+ 20
+6264520.868299322
+ 10
+568530.3767043013
+ 20
+6264520.916133492
+ 10
+568530.3884542317
+ 20
+6264520.963041843
+ 10
+568530.4047454073
+ 20
+6264521.008572629
+ 10
+568530.425420932
+ 20
+6264521.052287353
+ 10
+568530.4502816902
+ 20
+6264521.093765022
+ 10
+568530.4790882609
+ 20
+6264521.132606186
+ 10
+568530.6105975932
+ 20
+6264521.277704375
+ 10
+568530.902295625
+ 20
+6264521.569402407
+ 10
+568531.0473938136
+ 20
+6264521.700911739
+ 10
+568531.0862349791
+ 20
+6264521.729718311
+ 10
+568531.1458687449
+ 20
+6264521.765461414
+ 10
+568531.6278632301
+ 20
+6264522.023092834
+ 10
+568532.1174425886
+ 20
+6264522.350219304
+ 10
+568532.5200692135
+ 20
+6264522.680646434
+ 10
+568532.5862349791
+ 20
+6264522.729718311
+ 10
+568532.6458687449
+ 20
+6264522.765461414
+ 10
+568533.1278632301
+ 20
+6264523.023092834
+ 10
+568533.6174425886
+ 20
+6264523.350219304
+ 10
+568534.0200692135
+ 20
+6264523.680646434
+ 10
+568534.0862349791
+ 20
+6264523.729718311
+ 10
+568534.1277126495
+ 20
+6264523.75457907
+ 10
+568534.1714273738
+ 20
+6264523.775254594
+ 10
+568534.2169581545
+ 20
+6264523.791545768
+ 10
+568534.5418721195
+ 20
+6264523.87293248
+ 10
+568534.5578724247
+ 20
+6264523.876115139
+ 10
+568535.1213304063
+ 20
+6264524.047038257
+ 10
+568535.6653217906
+ 20
+6264524.272366869
+ 10
+568535.6714273714
+ 20
+6264524.275254593
+ 10
+568535.7169581545
+ 20
+6264524.291545768
+ 10
+568535.763866508
+ 20
+6264524.303295699
+ 10
+568535.8117006782
+ 20
+6264524.310391228
+ 10
+568535.86
+ 20
+6264524.312764022
+ 10
+568535.9082993218
+ 20
+6264524.310391228
+ 10
+568535.9561334919
+ 20
+6264524.303295699
+ 10
+568536.0030418456
+ 20
+6264524.291545768
+ 10
+568536.2880570237
+ 20
+6264524.189565707
+ 10
+568536.3626318597
+ 20
+6264524.158675798
+ 10
+568536.9260899002
+ 20
+6264523.987752672
+ 10
+568537.5035881322
+ 20
+6264523.872881133
+ 10
+568538.0895649323
+ 20
+6264523.815167457
+ 10
+568538.4559206732
+ 20
+6264523.815167458
+ 10
+568538.1896573725
+ 20
+6264523.416676267
+ 10
+568537.9120932746
+ 20
+6264522.897390363
+ 10
+568537.6867646428
+ 20
+6264522.353398924
+ 10
+568537.5158415153
+ 20
+6264521.789940883
+ 10
+568537.400969975
+ 20
+6264521.212442651
+ 10
+568537.3717273023
+ 20
+6264520.9155368125
+ 10
+568537.3432956986
+ 20
+6264520.723866508
+ 10
+568537.3315457688
+ 20
+6264520.676958159
+ 10
+568537.3152545934
+ 20
+6264520.631427374
+ 10
+568537.294579068
+ 20
+6264520.587712648
+ 10
+568537.2697183084
+ 20
+6264520.5462349765
+ 10
+568537.2409117392
+ 20
+6264520.507393814
+ 10
+568537.109402409
+ 20
+6264520.3622956285
+ 10
+568536.8177043726
+ 20
+6264520.070597592
+ 10
+568536.6726061836
+ 20
+6264519.939088259
+ 10
+568536.6337650241
+ 20
+6264519.910281692
+ 10
+568536.5741312598
+ 20
+6264519.874538589
+ 10
+568536.0921367717
+ 20
+6264519.616907167
+ 10
+568535.602557412
+ 20
+6264519.289780698
+ 10
+568535.1999307841
+ 20
+6264518.959353563
+ 10
+568535.1337650241
+ 20
+6264518.910281692
+ 10
+568535.0922873542
+ 20
+6264518.885420933
+ 10
+568534.887367494
+ 20
+6264518.788501058
+ 10
+568534.6724833228
+ 20
+6264518.699493119
+ 10
+568534.1531974298
+ 20
+6264518.421929027
+ 10
+568534.0922873567
+ 20
+6264518.385420934
+ 10
+568533.887367494
+ 20
+6264518.288501058
+ 10
+568533.6724833228
+ 20
+6264518.199493119
+ 10
+568533.1531974298
+ 20
+6264517.921929027
+ 10
+568533.0922873578
+ 20
+6264517.885420935
+ 10
+568533.0053947411
+ 20
+6264517.844323788
+ 10
+568532.4841464637
+ 20
+6264517.56558298
+ 10
+568531.9928548234
+ 20
+6264517.236905739
+ 10
+568531.5362880265
+ 20
+6264516.861482025
+ 10
+568531.489489974
+ 20
+6264516.8145588795
+ 10
+568531.3827674773
+ 20
+6264517.3510891
+  0
+LWPOLYLINE
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+90
+ 70
+0
+ 10
+568543.5303426266
+ 20
+6264526.723323733
+ 10
+568543.8079067247
+ 20
+6264527.242609637
+ 10
+568544.0332353566
+ 20
+6264527.786601076
+ 10
+568544.2041584842
+ 20
+6264528.350059116
+ 10
+568544.3190300247
+ 20
+6264528.927557348
+ 10
+568544.3482726974
+ 20
+6264529.224463185
+ 10
+568544.3767043013
+ 20
+6264529.416133492
+ 10
+568544.3884542317
+ 20
+6264529.463041843
+ 10
+568544.4047454073
+ 20
+6264529.508572629
+ 10
+568544.425420932
+ 20
+6264529.552287353
+ 10
+568544.4502816902
+ 20
+6264529.593765022
+ 10
+568544.4790882609
+ 20
+6264529.632606186
+ 10
+568544.5115632189
+ 20
+6264529.6684367815
+ 10
+568544.5473938136
+ 20
+6264529.700911739
+ 10
+568544.5862349791
+ 20
+6264529.729718311
+ 10
+568544.6458687449
+ 20
+6264529.765461414
+ 10
+568545.1278632301
+ 20
+6264530.023092834
+ 10
+568545.6174425886
+ 20
+6264530.350219304
+ 10
+568546.0200692135
+ 20
+6264530.680646434
+ 10
+568546.0862349791
+ 20
+6264530.729718311
+ 10
+568546.1277126495
+ 20
+6264530.75457907
+ 10
+568546.3326325051
+ 20
+6264530.851498943
+ 10
+568546.5475166837
+ 20
+6264530.940506885
+ 10
+568547.0668025828
+ 20
+6264531.218070981
+ 10
+568547.1277126484
+ 20
+6264531.254579069
+ 10
+568547.3326325051
+ 20
+6264531.351498943
+ 10
+568547.5475166837
+ 20
+6264531.440506885
+ 10
+568548.0668025828
+ 20
+6264531.718070981
+ 10
+568548.1277126484
+ 20
+6264531.754579069
+ 10
+568548.1714273738
+ 20
+6264531.775254594
+ 10
+568548.2169581545
+ 20
+6264531.791545768
+ 10
+568548.263866508
+ 20
+6264531.803295699
+ 10
+568548.3117006782
+ 20
+6264531.810391228
+ 10
+568548.5072917297
+ 20
+6264531.82
+ 10
+568549.7127082703
+ 20
+6264531.82
+ 10
+568549.9082993218
+ 20
+6264531.810391228
+ 10
+568549.9561334919
+ 20
+6264531.803295699
+ 10
+568550.0030418456
+ 20
+6264531.791545768
+ 10
+568550.3261031884
+ 20
+6264531.675952571
+ 10
+568550.3261112615
+ 20
+6264531.675975134
+ 10
+568550.3525323475
+ 20
+6264531.665069129
+ 10
+568550.9307061613
+ 20
+6264531.492003887
+ 10
+568551.523341115
+ 20
+6264531.377897145
+ 10
+568552.1244411168
+ 20
+6264531.3239033995
+ 10
+568552.4965482278
+ 20
+6264531.328013364
+ 10
+568552.4346144557
+ 20
+6264531.252546844
+ 10
+568552.1074879845
+ 20
+6264530.762967482
+ 10
+568551.8299238856
+ 20
+6264530.243681577
+ 10
+568551.6045952532
+ 20
+6264529.699690137
+ 10
+568551.4336721253
+ 20
+6264529.136232095
+ 10
+568551.3838586919
+ 20
+6264528.885803054
+ 10
+568551.3315457688
+ 20
+6264528.676958159
+ 10
+568551.3152545934
+ 20
+6264528.631427374
+ 10
+568551.294579068
+ 20
+6264528.587712648
+ 10
+568551.2697183084
+ 20
+6264528.5462349765
+ 10
+568551.2409117392
+ 20
+6264528.507393814
+ 10
+568551.2084367811
+ 20
+6264528.471563219
+ 10
+568551.1726061836
+ 20
+6264528.439088259
+ 10
+568551.1337650241
+ 20
+6264528.410281692
+ 10
+568551.0741312598
+ 20
+6264528.374538589
+ 10
+568550.5921367717
+ 20
+6264528.116907167
+ 10
+568550.102557412
+ 20
+6264527.789780698
+ 10
+568549.6999307841
+ 20
+6264527.459353563
+ 10
+568549.6337650241
+ 20
+6264527.410281692
+ 10
+568549.5922873542
+ 20
+6264527.385420933
+ 10
+568549.5485726255
+ 20
+6264527.364745406
+ 10
+568549.3455021079
+ 20
+6264527.292085613
+ 10
+568548.8015106675
+ 20
+6264527.0667569805
+ 10
+568548.282224763
+ 20
+6264526.789192881
+ 10
+568547.7926454011
+ 20
+6264526.46206641
+ 10
+568547.337487499
+ 20
+6264526.088527973
+ 10
+568547.1726061834
+ 20
+6264525.939088259
+ 10
+568547.1337650241
+ 20
+6264525.910281692
+ 10
+568547.0922873542
+ 20
+6264525.885420933
+ 10
+568547.0485726263
+ 20
+6264525.864745406
+ 10
+568547.0030418456
+ 20
+6264525.848454232
+ 10
+568546.9561334919
+ 20
+6264525.836704302
+ 10
+568546.9082993171
+ 20
+6264525.829608772
+ 10
+568546.7127082655
+ 20
+6264525.82
+ 10
+568546.0072917345
+ 20
+6264525.82
+ 10
+568545.8117006829
+ 20
+6264525.829608772
+ 10
+568545.763866508
+ 20
+6264525.836704302
+ 10
+568545.7169581545
+ 20
+6264525.848454232
+ 10
+568545.4319429763
+ 20
+6264525.9504342945
+ 10
+568545.3573681402
+ 20
+6264525.981324202
+ 10
+568544.7939100997
+ 20
+6264526.152247329
+ 10
+568544.2164118674
+ 20
+6264526.2671188675
+ 10
+568543.6304350673
+ 20
+6264526.324832544
+ 10
+568543.2640793268
+ 20
+6264526.324832543
+ 10
+568543.5303426266
+ 20
+6264526.723323733
+  0
+LWPOLYLINE
+  5
+C8
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+131
+ 70
+0
+ 10
+568557.2991898371
+ 20
+6264533.912753912
+ 10
+568557.6164205669
+ 20
+6264534.426174988
+ 10
+568557.8804685072
+ 20
+6264534.968867554
+ 10
+568558.0886621048
+ 20
+6264535.535340822
+ 10
+568558.2388949235
+ 20
+6264536.119863394
+ 10
+568558.3296469552
+ 20
+6264536.716521257
+ 10
+568558.36
+ 20
+6264537.319277617
+ 10
+568558.36
+ 20
+6264537.821527353
+ 10
+568558.3376382507
+ 20
+6264538.339060873
+ 10
+568558.2707196852
+ 20
+6264538.852736741
+ 10
+568558.1597431091
+ 20
+6264539.358726061
+ 10
+568558.0055357325
+ 20
+6264539.8532572305
+ 10
+568557.9527255681
+ 20
+6264540.0
+ 10
+568562.8183219281
+ 20
+6264540.0
+ 10
+568562.8879143834
+ 20
+6264539.805502117
+ 10
+568563.1132430156
+ 20
+6264539.261510676
+ 10
+568563.3908071142
+ 20
+6264538.742224771
+ 10
+568563.7179335852
+ 20
+6264538.252645409
+ 10
+568564.0914720218
+ 20
+6264537.797487506
+ 10
+568564.2409117392
+ 20
+6264537.632606186
+ 10
+568564.2697183097
+ 20
+6264537.593765022
+ 10
+568564.294579068
+ 20
+6264537.552287353
+ 10
+568564.3152545927
+ 20
+6264537.508572629
+ 10
+568564.3315457684
+ 20
+6264537.463041843
+ 10
+568564.3432956986
+ 20
+6264537.416133492
+ 10
+568564.3503912274
+ 20
+6264537.368299322
+ 10
+568564.36
+ 20
+6264537.1727082655
+ 10
+568564.36
+ 20
+6264536.082795229
+ 10
+568564.3865359018
+ 20
+6264535.519122747
+ 10
+568564.4659088891
+ 20
+6264534.960436117
+ 10
+568564.5974168839
+ 20
+6264534.411677091
+ 10
+568564.7798966586
+ 20
+6264533.877699608
+ 10
+568565.0117341247
+ 20
+6264533.363226857
+ 10
+568565.2908786101
+ 20
+6264532.872809507
+ 10
+568565.6148609979
+ 20
+6264532.410785445
+ 10
+568565.9808155666
+ 20
+6264531.981241414
+ 10
+568566.3855053379
+ 20
+6264531.587976859
+ 10
+568566.8253507091
+ 20
+6264531.234470324
+ 10
+568567.2964611158
+ 20
+6264530.923848679
+ 10
+568567.4156121577
+ 20
+6264530.860474105
+ 10
+568567.6337650209
+ 20
+6264530.729718311
+ 10
+568567.6726061864
+ 20
+6264530.700911739
+ 10
+568567.817704375
+ 20
+6264530.569402407
+ 10
+568568.1094024067
+ 20
+6264530.277704375
+ 10
+568568.2409117392
+ 20
+6264530.132606186
+ 10
+568568.2697183097
+ 20
+6264530.093765022
+ 10
+568568.3054614121
+ 20
+6264530.034131259
+ 10
+568568.5630928339
+ 20
+6264529.55213677
+ 10
+568568.890219303
+ 20
+6264529.062557411
+ 10
+568569.2206464354
+ 20
+6264528.659930785
+ 10
+568569.2697183097
+ 20
+6264528.593765022
+ 10
+568569.294579068
+ 20
+6264528.552287353
+ 10
+568569.3914989395
+ 20
+6264528.347367502
+ 10
+568569.4805068772
+ 20
+6264528.13248333
+ 10
+568569.7580709817
+ 20
+6264527.613197414
+ 10
+568569.7945790692
+ 20
+6264527.55228735
+ 10
+568569.8914989395
+ 20
+6264527.347367502
+ 10
+568569.9805068772
+ 20
+6264527.13248333
+ 10
+568570.2580709817
+ 20
+6264526.613197414
+ 10
+568570.2945790692
+ 20
+6264526.55228735
+ 10
+568570.3152545927
+ 20
+6264526.508572629
+ 10
+568570.3315457684
+ 20
+6264526.463041843
+ 10
+568570.3432956986
+ 20
+6264526.416133492
+ 10
+568570.3503912274
+ 20
+6264526.368299322
+ 10
+568570.36
+ 20
+6264526.1727082655
+ 10
+568570.36
+ 20
+6264524.467291734
+ 10
+568570.3503912274
+ 20
+6264524.271700678
+ 10
+568570.3432956986
+ 20
+6264524.223866508
+ 10
+568570.2983403334
+ 20
+6264524.044394631
+ 10
+568570.2066616867
+ 20
+6264523.742170638
+ 10
+568570.091790144
+ 20
+6264523.164672405
+ 10
+568570.0340764646
+ 20
+6264522.578695604
+ 10
+568570.034076463
+ 20
+6264521.989883511
+ 10
+568570.0489604761
+ 20
+6264521.838763586
+ 10
+568569.8765772658
+ 20
+6264521.980234831
+ 10
+568569.386997904
+ 20
+6264522.307361302
+ 10
+568568.8677119996
+ 20
+6264522.584925401
+ 10
+568568.3237205592
+ 20
+6264522.810254034
+ 10
+568568.1714273741
+ 20
+6264522.864745406
+ 10
+568568.1277126458
+ 20
+6264522.885420933
+ 10
+568568.0862349758
+ 20
+6264522.910281692
+ 10
+568568.0200692159
+ 20
+6264522.959353563
+ 10
+568567.617442588
+ 20
+6264523.289780698
+ 10
+568567.1278632283
+ 20
+6264523.616907167
+ 10
+568566.6458687403
+ 20
+6264523.874538589
+ 10
+568566.5862349758
+ 20
+6264523.910281692
+ 10
+568566.5473938164
+ 20
+6264523.939088259
+ 10
+568566.5115632189
+ 20
+6264523.971563219
+ 10
+568566.4790882609
+ 20
+6264524.007393814
+ 10
+568566.4502816917
+ 20
+6264524.0462349765
+ 10
+568566.425420932
+ 20
+6264524.087712648
+ 10
+568566.3285010605
+ 20
+6264524.2926325
+ 10
+568566.2394931228
+ 20
+6264524.507516671
+ 10
+568565.9619290184
+ 20
+6264525.026802586
+ 10
+568565.9254209307
+ 20
+6264525.087712651
+ 10
+568565.8285010605
+ 20
+6264525.2926325
+ 10
+568565.7394931228
+ 20
+6264525.507516671
+ 10
+568565.4619290184
+ 20
+6264526.026802586
+ 10
+568565.4254209307
+ 20
+6264526.087712651
+ 10
+568565.3285010605
+ 20
+6264526.2926325
+ 10
+568565.2394931228
+ 20
+6264526.507516671
+ 10
+568564.9619290184
+ 20
+6264527.026802586
+ 10
+568564.9254209307
+ 20
+6264527.087712651
+ 10
+568564.9047454066
+ 20
+6264527.131427374
+ 10
+568564.8884542312
+ 20
+6264527.176958159
+ 10
+568564.8767043013
+ 20
+6264527.223866508
+ 10
+568564.8696087726
+ 20
+6264527.271700678
+ 10
+568564.852772737
+ 20
+6264527.614406049
+ 10
+568564.8463169524
+ 20
+6264527.614088897
+ 10
+568564.8291518287
+ 20
+6264527.952203489
+ 10
+568564.7369245177
+ 20
+6264528.553595358
+ 10
+568564.5842664151
+ 20
+6264529.142555085
+ 10
+568564.3727472621
+ 20
+6264529.713026561
+ 10
+568564.1045420516
+ 20
+6264530.259143784
+ 10
+568563.7824086638
+ 20
+6264530.775291183
+ 10
+568563.4096595072
+ 20
+6264531.256161355
+ 10
+568562.9901274586
+ 20
+6264531.696809647
+ 10
+568562.52812645
+ 20
+6264532.092704993
+ 10
+568562.0284071104
+ 20
+6264532.43977651
+ 10
+568561.4961079155
+ 20
+6264532.734455359
+ 10
+568560.936702351
+ 20
+6264532.973711438
+ 10
+568560.3559426299
+ 20
+6264533.155084542
+ 10
+568559.7598005439
+ 20
+6264533.276709663
+ 10
+568559.4782150041
+ 20
+6264533.304908706
+ 10
+568559.263866508
+ 20
+6264533.336704302
+ 10
+568559.1569554263
+ 20
+6264533.363484134
+ 10
+568558.7117407285
+ 20
+6264533.498538536
+ 10
+568558.1342424955
+ 20
+6264533.613410077
+ 10
+568557.5482656944
+ 20
+6264533.671123755
+ 10
+568557.1139374864
+ 20
+6264533.671123755
+ 10
+568557.2991898371
+ 20
+6264533.912753912
+  0
+LWPOLYLINE
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+88
+ 70
+0
+ 10
+568572.4526533664
+ 20
+6264517.465044357
+ 10
+568572.9422327284
+ 20
+6264517.137917885
+ 10
+568573.4615186333
+ 20
+6264516.860353785
+ 10
+568574.0055100741
+ 20
+6264516.635025151
+ 10
+568574.5689681156
+ 20
+6264516.464102022
+ 10
+568575.146466349
+ 20
+6264516.349230481
+ 10
+568575.4561334904
+ 20
+6264516.3032957
+ 10
+568575.5030418456
+ 20
+6264516.291545768
+ 10
+568575.5485726263
+ 20
+6264516.275254594
+ 10
+568575.5922873506
+ 20
+6264516.25457907
+ 10
+568575.6337650209
+ 20
+6264516.229718311
+ 10
+568575.6726061864
+ 20
+6264516.200911739
+ 10
+568575.817704375
+ 20
+6264516.069402407
+ 10
+568576.1094024067
+ 20
+6264515.777704375
+ 10
+568576.2409117392
+ 20
+6264515.632606186
+ 10
+568576.2697183097
+ 20
+6264515.593765022
+ 10
+568576.294579068
+ 20
+6264515.552287353
+ 10
+568576.3914989395
+ 20
+6264515.347367502
+ 10
+568576.4805068772
+ 20
+6264515.13248333
+ 10
+568576.7580709817
+ 20
+6264514.613197414
+ 10
+568576.7945790692
+ 20
+6264514.55228735
+ 10
+568576.8914989395
+ 20
+6264514.347367502
+ 10
+568576.9805068772
+ 20
+6264514.13248333
+ 10
+568577.2580709817
+ 20
+6264513.613197414
+ 10
+568577.2945790692
+ 20
+6264513.55228735
+ 10
+568577.3152545927
+ 20
+6264513.508572629
+ 10
+568577.3315457684
+ 20
+6264513.463041843
+ 10
+568577.4129324456
+ 20
+6264513.138128015
+ 10
+568577.4161151041
+ 20
+6264513.12212771
+ 10
+568577.5870382346
+ 20
+6264512.558669655
+ 10
+568577.8123668721
+ 20
+6264512.014678201
+ 10
+568577.8152545932
+ 20
+6264512.008572628
+ 10
+568577.8315457684
+ 20
+6264511.963041843
+ 10
+568577.8432956986
+ 20
+6264511.916133492
+ 10
+568577.8503912274
+ 20
+6264511.868299322
+ 10
+568577.86
+ 20
+6264511.6727082655
+ 10
+568577.86
+ 20
+6264510.967291734
+ 10
+568577.8503912274
+ 20
+6264510.771700678
+ 10
+568577.8432956986
+ 20
+6264510.723866508
+ 10
+568577.8315457688
+ 20
+6264510.676958159
+ 10
+568577.7502402274
+ 20
+6264510.449724394
+ 10
+568577.6724372589
+ 20
+6264510.26189141
+ 10
+568577.5015141331
+ 20
+6264509.698433369
+ 10
+568577.3866425945
+ 20
+6264509.120935137
+ 10
+568577.3289289189
+ 20
+6264508.534958337
+ 10
+568577.328928919
+ 20
+6264508.482503618
+ 10
+568577.1599295725
+ 20
+6264508.595425371
+ 10
+568576.6406436677
+ 20
+6264508.87298947
+ 10
+568576.0966522271
+ 20
+6264509.098318103
+ 10
+568575.5331941859
+ 20
+6264509.269241231
+ 10
+568575.2169581553
+ 20
+6264509.348454232
+ 10
+568575.1714273738
+ 20
+6264509.364745406
+ 10
+568575.1277126458
+ 20
+6264509.385420933
+ 10
+568575.0862349758
+ 20
+6264509.410281692
+ 10
+568575.0473938164
+ 20
+6264509.439088259
+ 10
+568574.9022956275
+ 20
+6264509.570597592
+ 10
+568573.610597591
+ 20
+6264510.8622956285
+ 10
+568573.4790882609
+ 20
+6264511.007393814
+ 10
+568573.4502816917
+ 20
+6264511.0462349765
+ 10
+568573.425420932
+ 20
+6264511.087712648
+ 10
+568573.3285010605
+ 20
+6264511.2926325
+ 10
+568573.2394931228
+ 20
+6264511.507516671
+ 10
+568572.9619290184
+ 20
+6264512.026802586
+ 10
+568572.9254209307
+ 20
+6264512.087712651
+ 10
+568572.8285010605
+ 20
+6264512.2926325
+ 10
+568572.7394931228
+ 20
+6264512.507516671
+ 10
+568572.4619290184
+ 20
+6264513.026802586
+ 10
+568572.4254209307
+ 20
+6264513.087712651
+ 10
+568572.3285010605
+ 20
+6264513.2926325
+ 10
+568572.2394931228
+ 20
+6264513.507516671
+ 10
+568571.9619290184
+ 20
+6264514.026802586
+ 10
+568571.9254209307
+ 20
+6264514.087712651
+ 10
+568571.9047454066
+ 20
+6264514.131427374
+ 10
+568571.8884542312
+ 20
+6264514.176958159
+ 10
+568571.8767043013
+ 20
+6264514.223866508
+ 10
+568571.8696087726
+ 20
+6264514.271700678
+ 10
+568571.86
+ 20
+6264514.467291734
+ 10
+568571.86
+ 20
+6264514.6727082655
+ 10
+568571.8696087726
+ 20
+6264514.868299322
+ 10
+568571.8767043013
+ 20
+6264514.916133492
+ 10
+568571.888454231
+ 20
+6264514.96304184
+ 10
+568571.9516458269
+ 20
+6264515.139650519
+ 10
+568572.1225689553
+ 20
+6264515.70310856
+ 10
+568572.2374404963
+ 20
+6264516.280606793
+ 10
+568572.2951541741
+ 20
+6264516.866583594
+ 10
+568572.2951541744
+ 20
+6264517.4553956855
+ 10
+568572.2802701624
+ 20
+6264517.606515597
+ 10
+568572.4526533664
+ 20
+6264517.465044357
+  0
+LWPOLYLINE
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+78
+ 70
+0
+ 10
+568580.2370851985
+ 20
+6264503.094180645
+ 10
+568580.7563711026
+ 20
+6264502.816616547
+ 10
+568581.3003625423
+ 20
+6264502.591287916
+ 10
+568581.8638205825
+ 20
+6264502.420364789
+ 10
+568582.4413188144
+ 20
+6264502.305493249
+ 10
+568582.4561334951
+ 20
+6264502.303295698
+ 10
+568582.5030418456
+ 20
+6264502.291545768
+ 10
+568582.5485726263
+ 20
+6264502.275254594
+ 10
+568582.5922873506
+ 20
+6264502.25457907
+ 10
+568582.6337650209
+ 20
+6264502.229718311
+ 10
+568582.6726061864
+ 20
+6264502.200911739
+ 10
+568582.817704375
+ 20
+6264502.069402407
+ 10
+568584.1094024067
+ 20
+6264500.777704375
+ 10
+568584.2409117392
+ 20
+6264500.632606186
+ 10
+568584.2697183097
+ 20
+6264500.593765022
+ 10
+568584.294579068
+ 20
+6264500.552287353
+ 10
+568584.3914989395
+ 20
+6264500.347367502
+ 10
+568584.4805068772
+ 20
+6264500.13248333
+ 10
+568584.7580709817
+ 20
+6264499.613197414
+ 10
+568584.7945790692
+ 20
+6264499.55228735
+ 10
+568584.8914989395
+ 20
+6264499.347367502
+ 10
+568584.9805068772
+ 20
+6264499.13248333
+ 10
+568585.2580709817
+ 20
+6264498.613197414
+ 10
+568585.2945790692
+ 20
+6264498.55228735
+ 10
+568585.3914989395
+ 20
+6264498.347367502
+ 10
+568585.4805068772
+ 20
+6264498.13248333
+ 10
+568585.7580709817
+ 20
+6264497.613197414
+ 10
+568585.7945790692
+ 20
+6264497.55228735
+ 10
+568585.8152545927
+ 20
+6264497.508572629
+ 10
+568585.8315457684
+ 20
+6264497.463041843
+ 10
+568585.8432956986
+ 20
+6264497.416133492
+ 10
+568585.8503912274
+ 20
+6264497.368299322
+ 10
+568585.852764021
+ 20
+6264497.32
+ 10
+568585.8503912274
+ 20
+6264497.271700678
+ 10
+568585.8432956986
+ 20
+6264497.223866508
+ 10
+568585.8315457688
+ 20
+6264497.176958159
+ 10
+568585.8152545934
+ 20
+6264497.131427374
+ 10
+568585.6939754982
+ 20
+6264496.875004271
+ 10
+568585.6379831778
+ 20
+6264496.770250008
+ 10
+568585.4126545445
+ 20
+6264496.226258567
+ 10
+568585.2417314156
+ 20
+6264495.662800524
+ 10
+568585.1268598746
+ 20
+6264495.0853022905
+ 10
+568585.0691461968
+ 20
+6264494.499325489
+ 10
+568585.0691461968
+ 20
+6264493.959569171
+ 10
+568584.6894492585
+ 20
+6264494.213274554
+ 10
+568584.1701633538
+ 20
+6264494.490838653
+ 10
+568583.6261719136
+ 20
+6264494.716167286
+ 10
+568583.366672704
+ 20
+6264494.794885511
+ 10
+568583.1714273738
+ 20
+6264494.864745406
+ 10
+568583.1277126458
+ 20
+6264494.885420933
+ 10
+568583.0862349758
+ 20
+6264494.910281692
+ 10
+568583.0473938164
+ 20
+6264494.939088259
+ 10
+568582.9022956275
+ 20
+6264495.070597592
+ 10
+568581.110597591
+ 20
+6264496.8622956285
+ 10
+568580.9790882609
+ 20
+6264497.007393814
+ 10
+568580.9502816917
+ 20
+6264497.0462349765
+ 10
+568580.925420932
+ 20
+6264497.087712648
+ 10
+568580.8285010605
+ 20
+6264497.2926325
+ 10
+568580.7394931228
+ 20
+6264497.507516671
+ 10
+568580.4619290184
+ 20
+6264498.026802586
+ 10
+568580.4254209307
+ 20
+6264498.087712651
+ 10
+568580.3285010605
+ 20
+6264498.2926325
+ 10
+568580.2394931228
+ 20
+6264498.507516671
+ 10
+568579.9619290184
+ 20
+6264499.026802586
+ 10
+568579.9254209307
+ 20
+6264499.087712651
+ 10
+568579.9047454066
+ 20
+6264499.131427374
+ 10
+568579.8884542312
+ 20
+6264499.176958159
+ 10
+568579.8767043013
+ 20
+6264499.223866508
+ 10
+568579.8696087726
+ 20
+6264499.271700678
+ 10
+568579.86
+ 20
+6264499.467291734
+ 10
+568579.86
+ 20
+6264501.6727082655
+ 10
+568579.8696087726
+ 20
+6264501.868299322
+ 10
+568579.8767043017
+ 20
+6264501.916133494
+ 10
+568579.8955006266
+ 20
+6264501.991172629
+ 10
+568580.0103721676
+ 20
+6264502.568670862
+ 10
+568580.0680858452
+ 20
+6264503.154647663
+ 10
+568580.0680858452
+ 20
+6264503.207102402
+ 10
+568580.2370851985
+ 20
+6264503.094180645
+  0
+LWPOLYLINE
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+72
+ 70
+0
+ 10
+568587.9773024803
+ 20
+6264489.058547775
+ 10
+568588.4965883867
+ 20
+6264488.780983677
+ 10
+568589.0405798287
+ 20
+6264488.555655045
+ 10
+568589.6040378714
+ 20
+6264488.384731919
+ 10
+568589.7350935185
+ 20
+6264488.35866333
+ 10
+568590.0030418456
+ 20
+6264488.291545768
+ 10
+568590.0485726263
+ 20
+6264488.275254594
+ 10
+568590.0922873506
+ 20
+6264488.25457907
+ 10
+568590.1337650209
+ 20
+6264488.229718311
+ 10
+568590.1726061864
+ 20
+6264488.200911739
+ 10
+568590.317704375
+ 20
+6264488.069402407
+ 10
+568591.6094024067
+ 20
+6264486.777704375
+ 10
+568591.7409117392
+ 20
+6264486.632606186
+ 10
+568591.7697183097
+ 20
+6264486.593765022
+ 10
+568591.794579068
+ 20
+6264486.552287353
+ 10
+568591.8152545927
+ 20
+6264486.508572629
+ 10
+568591.9167122163
+ 20
+6264486.225017566
+ 10
+568591.9410430164
+ 20
+6264486.144809669
+ 10
+568592.1663716473
+ 20
+6264485.600818235
+ 10
+568592.4439357432
+ 20
+6264485.081532339
+ 10
+568592.7685584893
+ 20
+6264484.595700066
+ 10
+568592.794579068
+ 20
+6264484.552287353
+ 10
+568592.8152545927
+ 20
+6264484.508572629
+ 10
+568592.8315457684
+ 20
+6264484.463041843
+ 10
+568592.8432956986
+ 20
+6264484.416133492
+ 10
+568592.8503912274
+ 20
+6264484.368299322
+ 10
+568592.86
+ 20
+6264484.1727082655
+ 10
+568592.86
+ 20
+6264482.467291734
+ 10
+568592.8503912274
+ 20
+6264482.271700678
+ 10
+568592.8432956986
+ 20
+6264482.223866508
+ 10
+568592.8165158684
+ 20
+6264482.116955433
+ 10
+568592.6814614638
+ 20
+6264481.671740728
+ 10
+568592.5665899228
+ 20
+6264481.0942424955
+ 10
+568592.5107435519
+ 20
+6264480.527224779
+ 10
+568592.4829148015
+ 20
+6264480.545819356
+ 10
+568591.9636288973
+ 20
+6264480.823383453
+ 10
+568591.4196374577
+ 20
+6264481.048712085
+ 10
+568590.8561794175
+ 20
+6264481.219635213
+ 10
+568590.2786811857
+ 20
+6264481.334506752
+ 10
+568590.2638665049
+ 20
+6264481.336704303
+ 10
+568590.2169581545
+ 20
+6264481.348454232
+ 10
+568590.1714273738
+ 20
+6264481.364745406
+ 10
+568590.1277126458
+ 20
+6264481.385420933
+ 10
+568590.0862349758
+ 20
+6264481.410281692
+ 10
+568590.0473938164
+ 20
+6264481.439088259
+ 10
+568589.9022956275
+ 20
+6264481.570597592
+ 10
+568589.110597591
+ 20
+6264482.3622956285
+ 10
+568588.9790882609
+ 20
+6264482.507393814
+ 10
+568588.9502816917
+ 20
+6264482.5462349765
+ 10
+568588.925420932
+ 20
+6264482.587712648
+ 10
+568588.8285010605
+ 20
+6264482.7926325
+ 10
+568588.7394931228
+ 20
+6264483.007516671
+ 10
+568588.4619290184
+ 20
+6264483.526802586
+ 10
+568588.4145385841
+ 20
+6264483.605868749
+ 10
+568588.1569071673
+ 20
+6264484.087863228
+ 10
+568587.8297806976
+ 20
+6264484.577442588
+ 10
+568587.4993535668
+ 20
+6264484.980069212
+ 10
+568587.4502816917
+ 20
+6264485.0462349765
+ 10
+568587.425420932
+ 20
+6264485.087712648
+ 10
+568587.4047454066
+ 20
+6264485.131427374
+ 10
+568587.3884542312
+ 20
+6264485.176958159
+ 10
+568587.3767043013
+ 20
+6264485.223866508
+ 10
+568587.3696087726
+ 20
+6264485.271700678
+ 10
+568587.36
+ 20
+6264485.467291734
+ 10
+568587.36
+ 20
+6264487.1727082655
+ 10
+568587.3696087726
+ 20
+6264487.368299322
+ 10
+568587.3767043016
+ 20
+6264487.416133493
+ 10
+568587.4250203104
+ 20
+6264487.609021813
+ 10
+568587.5398918514
+ 20
+6264488.186520046
+ 10
+568587.5976055291
+ 20
+6264488.7724968465
+ 10
+568587.5976055294
+ 20
+6264489.312253165
+ 10
+568587.9773024803
+ 20
+6264489.058547775
+  0
+LWPOLYLINE
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+88
+ 70
+0
+ 10
+568595.4170325177
+ 20
+6264475.067487985
+ 10
+568595.9363184228
+ 20
+6264474.789923886
+ 10
+568596.4803098635
+ 20
+6264474.564595253
+ 10
+568597.0437679047
+ 20
+6264474.393672125
+ 10
+568597.29419695
+ 20
+6264474.343858691
+ 10
+568597.5030418456
+ 20
+6264474.291545768
+ 10
+568597.5485726263
+ 20
+6264474.275254594
+ 10
+568597.5922873506
+ 20
+6264474.25457907
+ 10
+568597.6337650209
+ 20
+6264474.229718311
+ 10
+568597.6726061864
+ 20
+6264474.200911739
+ 10
+568597.817704375
+ 20
+6264474.069402407
+ 10
+568599.1094024067
+ 20
+6264472.777704375
+ 10
+568599.2409117392
+ 20
+6264472.632606186
+ 10
+568599.2697183097
+ 20
+6264472.593765022
+ 10
+568599.294579068
+ 20
+6264472.552287353
+ 10
+568599.3152545927
+ 20
+6264472.508572629
+ 10
+568599.3315457684
+ 20
+6264472.463041843
+ 10
+568599.4129324456
+ 20
+6264472.138128015
+ 10
+568599.4161151041
+ 20
+6264472.12212771
+ 10
+568599.5870382346
+ 20
+6264471.558669655
+ 10
+568599.8123668721
+ 20
+6264471.014678201
+ 10
+568599.8914989398
+ 20
+6264470.847367501
+ 10
+568599.9805068772
+ 20
+6264470.63248333
+ 10
+568600.2580709817
+ 20
+6264470.113197414
+ 10
+568600.2945790692
+ 20
+6264470.05228735
+ 10
+568600.3152545927
+ 20
+6264470.008572629
+ 10
+568600.3315457684
+ 20
+6264469.963041843
+ 10
+568600.3432956986
+ 20
+6264469.916133492
+ 10
+568600.3503912274
+ 20
+6264469.868299322
+ 10
+568600.36
+ 20
+6264469.6727082655
+ 10
+568600.36
+ 20
+6264468.467291734
+ 10
+568600.3503912274
+ 20
+6264468.271700678
+ 10
+568600.3432956986
+ 20
+6264468.223866508
+ 10
+568600.3315457688
+ 20
+6264468.176958159
+ 10
+568600.3152545934
+ 20
+6264468.131427374
+ 10
+568600.294579068
+ 20
+6264468.087712648
+ 10
+568600.2697183084
+ 20
+6264468.0462349765
+ 10
+568600.2409117392
+ 20
+6264468.007393814
+ 10
+568600.109402409
+ 20
+6264467.8622956285
+ 10
+568599.8177043726
+ 20
+6264467.570597592
+ 10
+568599.6726061836
+ 20
+6264467.439088259
+ 10
+568599.6337650241
+ 20
+6264467.410281692
+ 10
+568599.5922873542
+ 20
+6264467.385420933
+ 10
+568599.5485726263
+ 20
+6264467.364745406
+ 10
+568599.5030418456
+ 20
+6264467.348454232
+ 10
+568599.4561334919
+ 20
+6264467.336704302
+ 10
+568599.4082993171
+ 20
+6264467.329608772
+ 10
+568599.2127082655
+ 20
+6264467.32
+ 10
+568598.0072917345
+ 20
+6264467.32
+ 10
+568597.8117006829
+ 20
+6264467.329608772
+ 10
+568597.763866508
+ 20
+6264467.336704302
+ 10
+568597.7169581545
+ 20
+6264467.348454232
+ 10
+568597.6714273738
+ 20
+6264467.364745406
+ 10
+568597.6277126458
+ 20
+6264467.385420933
+ 10
+568597.5862349758
+ 20
+6264467.410281692
+ 10
+568597.5473938164
+ 20
+6264467.439088259
+ 10
+568597.4022956275
+ 20
+6264467.570597592
+ 10
+568596.610597591
+ 20
+6264468.3622956285
+ 10
+568596.4790882609
+ 20
+6264468.507393814
+ 10
+568596.4502816917
+ 20
+6264468.5462349765
+ 10
+568596.425420932
+ 20
+6264468.587712648
+ 10
+568596.3285010605
+ 20
+6264468.7926325
+ 10
+568596.2394931228
+ 20
+6264469.007516671
+ 10
+568595.9619290184
+ 20
+6264469.526802586
+ 10
+568595.9254209307
+ 20
+6264469.587712651
+ 10
+568595.8285010605
+ 20
+6264469.7926325
+ 10
+568595.7394931228
+ 20
+6264470.007516671
+ 10
+568595.4619290184
+ 20
+6264470.526802586
+ 10
+568595.4254209307
+ 20
+6264470.587712651
+ 10
+568595.3285010605
+ 20
+6264470.7926325
+ 10
+568595.2394931228
+ 20
+6264471.007516671
+ 10
+568594.9619290184
+ 20
+6264471.526802586
+ 10
+568594.9254209307
+ 20
+6264471.587712651
+ 10
+568594.9047454066
+ 20
+6264471.631427374
+ 10
+568594.8884542312
+ 20
+6264471.676958159
+ 10
+568594.8767043013
+ 20
+6264471.723866508
+ 10
+568594.8696087726
+ 20
+6264471.771700678
+ 10
+568594.86
+ 20
+6264471.967291734
+ 10
+568594.86
+ 20
+6264472.6727082655
+ 10
+568594.8696087726
+ 20
+6264472.868299322
+ 10
+568594.8767043013
+ 20
+6264472.916133492
+ 10
+568594.8884542317
+ 20
+6264472.963041843
+ 10
+568594.969759773
+ 20
+6264473.190275609
+ 10
+568595.0475627411
+ 20
+6264473.378108591
+ 10
+568595.218485867
+ 20
+6264473.941566632
+ 10
+568595.3333574055
+ 20
+6264474.519064864
+ 10
+568595.3892037722
+ 20
+6264475.086082558
+ 10
+568595.4170325177
+ 20
+6264475.067487985
+  0
+LWPOLYLINE
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+80
+ 70
+0
+ 10
+568650.190116502
+ 20
+6264514.145923536
+ 10
+568649.6013044094
+ 20
+6264514.145923536
+ 10
+568649.015327608
+ 20
+6264514.088209858
+ 10
+568648.4378293748
+ 20
+6264513.973338316
+ 10
+568648.1356053788
+ 20
+6264513.881659669
+ 10
+568647.9561334919
+ 20
+6264513.836704302
+ 10
+568647.9082993171
+ 20
+6264513.829608772
+ 10
+568647.7127082655
+ 20
+6264513.82
+ 10
+568647.0072917345
+ 20
+6264513.82
+ 10
+568646.8117006829
+ 20
+6264513.829608772
+ 10
+568646.763866508
+ 20
+6264513.836704302
+ 10
+568646.7169581545
+ 20
+6264513.848454232
+ 10
+568646.6714273738
+ 20
+6264513.864745406
+ 10
+568646.6277126458
+ 20
+6264513.885420933
+ 10
+568646.5862349758
+ 20
+6264513.910281692
+ 10
+568646.5200692159
+ 20
+6264513.959353563
+ 10
+568646.117442588
+ 20
+6264514.289780698
+ 10
+568645.6278632283
+ 20
+6264514.616907167
+ 10
+568645.1458687403
+ 20
+6264514.874538589
+ 10
+568645.0862349758
+ 20
+6264514.910281692
+ 10
+568645.0200692159
+ 20
+6264514.959353563
+ 10
+568644.617442588
+ 20
+6264515.289780698
+ 10
+568644.1278632283
+ 20
+6264515.616907167
+ 10
+568643.6458687403
+ 20
+6264515.874538589
+ 10
+568643.5862349758
+ 20
+6264515.910281692
+ 10
+568643.5473938164
+ 20
+6264515.939088259
+ 10
+568643.4022956275
+ 20
+6264516.070597592
+ 10
+568642.110597591
+ 20
+6264517.3622956285
+ 10
+568641.9790882609
+ 20
+6264517.507393814
+ 10
+568641.9502816917
+ 20
+6264517.5462349765
+ 10
+568641.925420932
+ 20
+6264517.587712648
+ 10
+568641.9047454066
+ 20
+6264517.631427374
+ 10
+568641.8884542312
+ 20
+6264517.676958159
+ 10
+568641.8767043013
+ 20
+6264517.723866508
+ 10
+568641.8696087726
+ 20
+6264517.771700678
+ 10
+568641.86
+ 20
+6264517.967291734
+ 10
+568641.86
+ 20
+6264518.32
+ 10
+568641.8311083601
+ 20
+6264518.908102842
+ 10
+568641.7447116824
+ 20
+6264519.490541932
+ 10
+568641.6016420143
+ 20
+6264520.061708064
+ 10
+568641.4222823932
+ 20
+6264520.562984624
+ 10
+568641.8349946467
+ 20
+6264520.431910088
+ 10
+568642.4282384976
+ 20
+6264520.307661109
+ 10
+568643.0309908731
+ 20
+6264520.243898662
+ 10
+568643.6371007508
+ 20
+6264520.241273439
+ 10
+568644.2403828456
+ 20
+6264520.2998122275
+ 10
+568644.3117006765
+ 20
+6264520.310391228
+ 10
+568644.5072917297
+ 20
+6264520.32
+ 10
+568644.7127082703
+ 20
+6264520.32
+ 10
+568644.9082993218
+ 20
+6264520.310391228
+ 10
+568644.9561334919
+ 20
+6264520.303295699
+ 10
+568645.0030418456
+ 20
+6264520.291545768
+ 10
+568645.0485726263
+ 20
+6264520.275254594
+ 10
+568645.0922873516
+ 20
+6264520.254579069
+ 10
+568645.1531974173
+ 20
+6264520.218070981
+ 10
+568645.6724833163
+ 20
+6264519.940506885
+ 10
+568645.8873674949
+ 20
+6264519.851498943
+ 10
+568646.0922873506
+ 20
+6264519.75457907
+ 10
+568646.1337650209
+ 20
+6264519.729718311
+ 10
+568646.1999307865
+ 20
+6264519.680646434
+ 10
+568646.6025574114
+ 20
+6264519.350219304
+ 10
+568647.0921367699
+ 20
+6264519.023092834
+ 10
+568647.574131255
+ 20
+6264518.765461414
+ 10
+568647.6337650209
+ 20
+6264518.729718311
+ 10
+568647.6726061864
+ 20
+6264518.700911739
+ 10
+568647.817704375
+ 20
+6264518.569402407
+ 10
+568649.6094024067
+ 20
+6264516.777704375
+ 10
+568649.7409117392
+ 20
+6264516.632606186
+ 10
+568649.7697183097
+ 20
+6264516.593765022
+ 10
+568649.794579068
+ 20
+6264516.552287353
+ 10
+568649.8152545927
+ 20
+6264516.508572629
+ 10
+568649.8315457684
+ 20
+6264516.463041843
+ 10
+568649.8432956992
+ 20
+6264516.416133489
+ 10
+568649.8540008139
+ 20
+6264516.343965468
+ 10
+568649.9688723544
+ 20
+6264515.766467235
+ 10
+568650.1397954824
+ 20
+6264515.203009194
+ 10
+568650.3651241148
+ 20
+6264514.659017754
+ 10
+568650.6426882136
+ 20
+6264514.139731849
+ 10
+568650.670141429
+ 20
+6264514.098645208
+ 10
+568650.190116502
+ 20
+6264514.145923536
+  0
+LWPOLYLINE
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+EP_PUBLIC_PRESUME
+100
+AcDbPolyline
+ 90
+74
+ 70
+0
+ 10
+568637.6017080635
+ 20
+6264524.061642014
+ 10
+568637.0305419321
+ 20
+6264524.204711682
+ 10
+568636.448102842
+ 20
+6264524.29110836
+ 10
+568635.86
+ 20
+6264524.32
+ 10
+568635.5072917345
+ 20
+6264524.32
+ 10
+568635.3117006829
+ 20
+6264524.329608772
+ 10
+568635.263866508
+ 20
+6264524.336704302
+ 10
+568635.2169581545
+ 20
+6264524.348454232
+ 10
+568635.1714273738
+ 20
+6264524.364745406
+ 10
+568635.1277126458
+ 20
+6264524.385420933
+ 10
+568635.0862349758
+ 20
+6264524.410281692
+ 10
+568635.0473938164
+ 20
+6264524.439088259
+ 10
+568634.9022956275
+ 20
+6264524.570597592
+ 10
+568633.610597591
+ 20
+6264525.8622956285
+ 10
+568633.4790882609
+ 20
+6264526.007393814
+ 10
+568633.4502816917
+ 20
+6264526.0462349765
+ 10
+568633.425420932
+ 20
+6264526.087712648
+ 10
+568633.3285010605
+ 20
+6264526.2926325
+ 10
+568633.2394931228
+ 20
+6264526.507516671
+ 10
+568632.9619290184
+ 20
+6264527.026802586
+ 10
+568632.9145385841
+ 20
+6264527.105868749
+ 10
+568632.6569071673
+ 20
+6264527.587863228
+ 10
+568632.3297806976
+ 20
+6264528.077442588
+ 10
+568631.9993535668
+ 20
+6264528.480069212
+ 10
+568631.9502816917
+ 20
+6264528.5462349765
+ 10
+568631.925420932
+ 20
+6264528.587712648
+ 10
+568631.8285010605
+ 20
+6264528.7926325
+ 10
+568631.7394931228
+ 20
+6264529.007516671
+ 10
+568631.4619290184
+ 20
+6264529.526802586
+ 10
+568631.4254209307
+ 20
+6264529.587712651
+ 10
+568631.4047454066
+ 20
+6264529.631427374
+ 10
+568631.3884542312
+ 20
+6264529.676958159
+ 10
+568631.3767043013
+ 20
+6264529.723866508
+ 10
+568631.3696087726
+ 20
+6264529.771700678
+ 10
+568631.36
+ 20
+6264529.967291734
+ 10
+568631.36
+ 20
+6264530.1727082655
+ 10
+568631.3696087726
+ 20
+6264530.368299322
+ 10
+568631.3767043013
+ 20
+6264530.416133492
+ 10
+568631.4034841318
+ 20
+6264530.523044568
+ 10
+568631.5385385382
+ 20
+6264530.968259281
+ 10
+568631.6534100784
+ 20
+6264531.5457575135
+ 10
+568631.7111237554
+ 20
+6264532.131734313
+ 10
+568631.7111237551
+ 20
+6264532.720546406
+ 10
+568631.7050945525
+ 20
+6264532.781761927
+ 10
+568632.0600704269
+ 20
+6264532.5445746295
+ 10
+568632.579356332
+ 20
+6264532.267010531
+ 10
+568633.1233477726
+ 20
+6264532.041681899
+ 10
+568633.686805814
+ 20
+6264531.87075877
+ 10
+568634.0030418448
+ 20
+6264531.791545768
+ 10
+568634.0485726263
+ 20
+6264531.775254594
+ 10
+568634.0922873506
+ 20
+6264531.75457907
+ 10
+568634.1337650209
+ 20
+6264531.729718311
+ 10
+568634.1726061864
+ 20
+6264531.700911739
+ 10
+568634.317704375
+ 20
+6264531.569402407
+ 10
+568636.1094024067
+ 20
+6264529.777704375
+ 10
+568636.2409117392
+ 20
+6264529.632606186
+ 10
+568636.2697183097
+ 20
+6264529.593765022
+ 10
+568636.3054614121
+ 20
+6264529.534131259
+ 10
+568636.5630928339
+ 20
+6264529.05213677
+ 10
+568636.890219303
+ 20
+6264528.562557411
+ 10
+568637.2206464354
+ 20
+6264528.159930785
+ 10
+568637.2697183097
+ 20
+6264528.093765022
+ 10
+568637.294579068
+ 20
+6264528.052287353
+ 10
+568637.3152545927
+ 20
+6264528.008572629
+ 10
+568637.3315457684
+ 20
+6264527.963041843
+ 10
+568637.3432956986
+ 20
+6264527.916133492
+ 10
+568637.3503912274
+ 20
+6264527.868299322
+ 10
+568637.36
+ 20
+6264527.6727082655
+ 10
+568637.36
+ 20
+6264526.234871287
+ 10
+568637.390614673
+ 20
+6264525.629529386
+ 10
+568637.4821462726
+ 20
+6264525.0303649325
+ 10
+568637.6336607286
+ 20
+6264524.443492335
+ 10
+568637.8009864698
+ 20
+6264523.99033906
+ 10
+568637.6017080635
+ 20
+6264524.061642014
+  0
+LWPOLYLINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+RESEAU_EP_NORD_PRESUME
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568564.0891066988
+ 20
+6264532.024831651
+ 10
+568574.9434962369
+ 20
+6264513.051214315
+ 10
+568582.6981000246
+ 20
+6264498.679358173
+ 10
+568590.1139324054
+ 20
+6264484.865059789
+ 10
+568597.5894344985
+ 20
+6264470.922940764
+  0
+LWPOLYLINE
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+AXE_IMPASSE
+100
+AcDbPolyline
+ 90
+7
+ 70
+0
+ 10
+568560.2002159499
+ 20
+6264539.500002678
+ 10
+568566.300119478
+ 20
+6264528.999779203
+ 10
+568570.8000489082
+ 20
+6264521.09947572
+ 10
+568575.8996858556
+ 20
+6264512.1996161975
+ 10
+568583.5003751842
+ 20
+6264498.800252636
+ 10
+568588.5996769142
+ 20
+6264490.000466398
+ 10
+568597.3002463091
+ 20
+6264474.799715921
+  0
+LWPOLYLINE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+AXE_RD56
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+568520.0
+ 20
+6264404.27633583
+ 10
+568572.700143269
+ 20
+6264436.700290967
+ 10
+568619.0998059706
+ 20
+6264457.899991008
+ 10
+568643.4999084615
+ 20
+6264476.200233821
+ 10
+568650.0
+ 20
+6264482.359390742
+  0
+LINE
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbLine
+ 10
+568572.1998084348
+ 20
+6264472.352923042
+ 30
+167.53
+ 11
+568584.7807344756
+ 21
+6264464.582040451
+ 31
+167.456
+  0
+TEXT
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbText
+ 10
+568578.4902714551
+ 20
+6264468.467481746
+ 30
+0.0
+ 40
+0.3
+  1
+A-DR1
+ 11
+568578.4902714551
+ 21
+6264468.467481746
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbLine
+ 10
+568584.7807344756
+ 20
+6264464.582040451
+ 30
+167.436
+ 11
+568578.25
+ 21
+6264475.5
+ 31
+167.309
+  0
+TEXT
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbText
+ 10
+568581.5153672377
+ 20
+6264470.041020225
+ 30
+0.0
+ 40
+0.3
+  1
+A-CP1
+ 11
+568581.5153672377
+ 21
+6264470.041020225
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbCircle
+ 10
+568572.1998084348
+ 20
+6264472.352923042
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbText
+ 10
+568572.4998084349
+ 20
+6264472.352923042
+ 30
+0.0
+ 40
+0.25
+  1
+A-RC1
+ 11
+568572.4998084349
+ 21
+6264472.352923042
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbCircle
+ 10
+568584.7807344756
+ 20
+6264464.582040451
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbText
+ 10
+568585.0807344756
+ 20
+6264464.582040451
+ 30
+0.0
+ 40
+0.25
+  1
+A-R1
+ 11
+568585.0807344756
+ 21
+6264464.582040451
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbCircle
+ 10
+568578.25
+ 20
+6264475.5
+ 30
+0.0
+ 40
+0.75
+  0
+TEXT
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_A
+100
+AcDbText
+ 10
+568578.55
+ 20
+6264475.5
+ 30
+0.0
+ 40
+0.25
+  1
+A-PI
+ 11
+568578.55
+ 21
+6264475.5
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbLine
+ 10
+568572.1998084348
+ 20
+6264472.352923042
+ 30
+167.53
+ 11
+568584.7807344756
+ 21
+6264464.582040451
+ 31
+167.456
+  0
+TEXT
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568578.4902714551
+ 20
+6264468.467481746
+ 30
+0.0
+ 40
+0.3
+  1
+B-DR1
+ 11
+568578.4902714551
+ 21
+6264468.467481746
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbLine
+ 10
+568584.7807344756
+ 20
+6264464.582040451
+ 30
+167.436
+ 11
+568586.1682310209
+ 21
+6264469.789026886
+ 31
+167.382
+  0
+TEXT
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568585.4744827482
+ 20
+6264467.185533668
+ 30
+0.0
+ 40
+0.3
+  1
+B-CP1
+ 11
+568585.4744827482
+ 21
+6264467.185533668
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbLine
+ 10
+568586.1682310209
+ 20
+6264469.789026886
+ 30
+167.362
+ 11
+568587.6165295145
+ 21
+6264471.168313468
+ 31
+167.342
+  0
+TEXT
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568586.8923802677
+ 20
+6264470.478670177
+ 30
+0.0
+ 40
+0.3
+  1
+B-CP2
+ 11
+568586.8923802677
+ 21
+6264470.478670177
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbLine
+ 10
+568587.6165295145
+ 20
+6264471.168313468
+ 30
+167.292
+ 11
+568588.5579235355
+ 21
+6264472.0648497455
+ 31
+167.273
+  0
+TEXT
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568588.0872265251
+ 20
+6264471.616581607
+ 30
+0.0
+ 40
+0.3
+  1
+B-CP3
+ 11
+568588.0872265251
+ 21
+6264471.616581607
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbLine
+ 10
+568588.5579235355
+ 20
+6264472.0648497455
+ 30
+167.253
+ 11
+568595.0971890975
+ 21
+6264475.571080994
+ 31
+167.179
+  0
+TEXT
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568591.8275563165
+ 20
+6264473.81796537
+ 30
+0.0
+ 40
+0.3
+  1
+B-BR1
+ 11
+568591.8275563165
+ 21
+6264473.81796537
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbCircle
+ 10
+568572.1998084348
+ 20
+6264472.352923042
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568572.4998084349
+ 20
+6264472.352923042
+ 30
+0.0
+ 40
+0.25
+  1
+B-RC1
+ 11
+568572.4998084349
+ 21
+6264472.352923042
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+EA
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbCircle
+ 10
+568584.7807344756
+ 20
+6264464.582040451
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568585.0807344756
+ 20
+6264464.582040451
+ 30
+0.0
+ 40
+0.25
+  1
+B-R1
+ 11
+568585.0807344756
+ 21
+6264464.582040451
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+EC
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbCircle
+ 10
+568586.1682310209
+ 20
+6264469.789026886
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+ED
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568586.468231021
+ 20
+6264469.789026886
+ 30
+0.0
+ 40
+0.25
+  1
+B-R3
+ 11
+568586.468231021
+ 21
+6264469.789026886
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+EE
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbCircle
+ 10
+568587.6165295145
+ 20
+6264471.168313468
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+EF
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568587.9165295146
+ 20
+6264471.168313468
+ 30
+0.0
+ 40
+0.25
+  1
+B-R2
+ 11
+568587.9165295146
+ 21
+6264471.168313468
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+F0
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbCircle
+ 10
+568588.5579235355
+ 20
+6264472.0648497455
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+F1
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568588.8579235355
+ 20
+6264472.0648497455
+ 30
+0.0
+ 40
+0.25
+  1
+B-BB
+ 11
+568588.8579235355
+ 21
+6264472.0648497455
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+F2
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbCircle
+ 10
+568595.0971890975
+ 20
+6264475.571080994
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+F3
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_B
+100
+AcDbText
+ 10
+568595.3971890976
+ 20
+6264475.571080994
+ 30
+0.0
+ 40
+0.25
+  1
+B-COLL
+ 11
+568595.3971890976
+ 21
+6264475.571080994
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F5
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbLine
+ 10
+568572.1998084348
+ 20
+6264472.352923042
+ 30
+167.68
+ 11
+568584.7807344756
+ 21
+6264464.582040451
+ 31
+167.606
+  0
+TEXT
+  5
+F6
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568578.4902714551
+ 20
+6264468.467481746
+ 30
+0.0
+ 40
+0.3
+  1
+C-DR1
+ 11
+568578.4902714551
+ 21
+6264468.467481746
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F7
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbLine
+ 10
+568584.7807344756
+ 20
+6264464.582040451
+ 30
+167.635
+ 11
+568586.1682310209
+ 21
+6264469.789026886
+ 31
+167.632
+  0
+TEXT
+  5
+F8
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568585.4744827482
+ 20
+6264467.185533668
+ 30
+0.0
+ 40
+0.3
+  1
+C-RF1
+ 11
+568585.4744827482
+ 21
+6264467.185533668
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbLine
+ 10
+568586.1682310209
+ 20
+6264469.789026886
+ 30
+167.632
+ 11
+568587.6165295145
+ 21
+6264471.168313468
+ 31
+167.695
+  0
+TEXT
+  5
+FA
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568586.8923802677
+ 20
+6264470.478670177
+ 30
+0.0
+ 40
+0.3
+  1
+C-RF2
+ 11
+568586.8923802677
+ 21
+6264470.478670177
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+FB
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbLine
+ 10
+568587.6165295145
+ 20
+6264471.168313468
+ 30
+167.286
+ 11
+568588.5579235355
+ 21
+6264472.0648497455
+ 31
+167.273
+  0
+TEXT
+  5
+FC
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568588.0872265251
+ 20
+6264471.616581607
+ 30
+0.0
+ 40
+0.3
+  1
+C-CP3
+ 11
+568588.0872265251
+ 21
+6264471.616581607
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+FD
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbLine
+ 10
+568588.5579235355
+ 20
+6264472.0648497455
+ 30
+167.253
+ 11
+568595.0971890975
+ 21
+6264475.571080994
+ 31
+167.179
+  0
+TEXT
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568591.8275563165
+ 20
+6264473.81796537
+ 30
+0.0
+ 40
+0.3
+  1
+C-BR1
+ 11
+568591.8275563165
+ 21
+6264473.81796537
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+FF
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbCircle
+ 10
+568572.1998084348
+ 20
+6264472.352923042
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+100
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568572.4998084349
+ 20
+6264472.352923042
+ 30
+0.0
+ 40
+0.25
+  1
+C-RC1
+ 11
+568572.4998084349
+ 21
+6264472.352923042
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+101
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbCircle
+ 10
+568584.7807344756
+ 20
+6264464.582040451
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+102
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568585.0807344756
+ 20
+6264464.582040451
+ 30
+0.0
+ 40
+0.25
+  1
+C-R1
+ 11
+568585.0807344756
+ 21
+6264464.582040451
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+103
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbCircle
+ 10
+568586.1682310209
+ 20
+6264469.789026886
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+104
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568586.468231021
+ 20
+6264469.789026886
+ 30
+0.0
+ 40
+0.25
+  1
+C-R3
+ 11
+568586.468231021
+ 21
+6264469.789026886
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+105
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbCircle
+ 10
+568587.6165295145
+ 20
+6264471.168313468
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+106
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568587.9165295146
+ 20
+6264471.168313468
+ 30
+0.0
+ 40
+0.25
+  1
+C-R2
+ 11
+568587.9165295146
+ 21
+6264471.168313468
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+107
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbCircle
+ 10
+568588.5579235355
+ 20
+6264472.0648497455
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+108
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568588.8579235355
+ 20
+6264472.0648497455
+ 30
+0.0
+ 40
+0.25
+  1
+C-BB
+ 11
+568588.8579235355
+ 21
+6264472.0648497455
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+109
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbCircle
+ 10
+568595.0971890975
+ 20
+6264475.571080994
+ 30
+0.0
+ 40
+0.2
+  0
+TEXT
+  5
+10A
+330
+17
+100
+AcDbEntity
+  8
+VARIANTE_C
+100
+AcDbText
+ 10
+568595.3971890976
+ 20
+6264475.571080994
+ 30
+0.0
+ 40
+0.25
+  1
+C-COLL
+ 11
+568595.3971890976
+ 21
+6264475.571080994
+ 31
+0.0
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+2dWireframe
+350
+5A
+  3
+Basic
+350
+5B
+  3
+Brighten
+350
+5C
+  3
+ColorChange
+350
+5D
+  3
+Conceptual
+350
+5E
+  3
+Dim
+350
+5F
+  3
+EdgeColorOff
+350
+60
+  3
+Facepattern
+350
+61
+  3
+Flat
+350
+62
+  3
+FlatWithEdges
+350
+63
+  3
+Gouraud
+350
+64
+  3
+GouraudWithEdges
+350
+65
+  3
+Hidden
+350
+66
+  3
+JitterOff
+350
+67
+  3
+Linepattern
+350
+68
+  3
+Modeling
+350
+69
+  3
+OverhangOff
+350
+6A
+  3
+Realistic
+350
+6B
+  3
+Shaded
+350
+6C
+  3
+Shaded with edges
+350
+6D
+  3
+Shades of Gray
+350
+6E
+  3
+Sketchy
+350
+6F
+  3
+Thicken
+350
+70
+  3
+Wireframe
+350
+71
+  3
+X-Ray
+350
+72
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+10D
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-20T22:47:04.786974+00:00
+  0
+VISUALSTYLE
+  5
+5A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+2dWireframe
+ 70
+4
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Basic
+ 70
+7
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Brighten
+ 70
+12
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+ColorChange
+ 70
+16
+ 90
+2
+ 40
+0.6
+ 62
+8
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Conceptual
+ 70
+9
+ 90
+3
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Dim
+ 70
+11
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+60
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+EdgeColorOff
+ 70
+22
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+61
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Facepattern
+ 70
+15
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+62
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Flat
+ 70
+0
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+63
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+FlatWithEdges
+ 70
+1
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+64
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Gouraud
+ 70
+2
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+65
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+GouraudWithEdges
+ 70
+3
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+66
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Hidden
+ 70
+6
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+67
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+JitterOff
+ 70
+20
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+68
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Linepattern
+ 70
+14
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+69
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Modeling
+ 70
+10
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+OverhangOff
+ 70
+21
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+6B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Realistic
+ 70
+8
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded
+ 70
+27
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded with edges
+ 70
+26
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shades of Gray
+ 70
+23
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Sketchy
+ 70
+24
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+70
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Thicken
+ 70
+13
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+71
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Wireframe
+ 70
+5
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+72
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+X-Ray
+ 70
+25
+ 90
+2
+ 40
+0.5
+ 62
+7
+290
+0
+291
+0
+  0
+DICTIONARYVAR
+  5
+10D
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-20T22:47:04.798006+00:00
+  0
+ENDSEC
+  0
+EOF

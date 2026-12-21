@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drain périphérique — Villate</title>
+<style>
+:root{--bg:#f6f5f2;--fg:#1f2328;--mut:#5b6270;--card:#fff;--bd:#d9d6cf;--acc:#1a5fb4;--warn-bg:#fde9d6;--warn-fg:#7a2e00}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e6e3;--mut:#a3a9b3;--card:#20242a;--bd:#343a42;--acc:#78aeed;--warn-bg:#3a2414;--warn-fg:#f5c08a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:960px;margin:0 auto;padding:40px 16px 56px}
+h1{font-size:1.9rem;margin:0 0 .3rem;letter-spacing:-.01em}.sub{color:var(--mut);margin:0 0 1.5rem}
+.warn{background:var(--warn-bg);color:var(--warn-fg);border-radius:8px;padding:10px 14px;font-weight:600;font-size:.92rem;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.card h2{margin:0 0 .2rem;font-size:1.25rem}.tag{font-size:.8rem;color:var(--mut);margin-bottom:.8rem}
+.card ul{padding-left:1.1rem;margin:.2rem 0 1.2rem;color:var(--fg)}.card li{margin:.2rem 0}
+.btn{margin-top:auto;display:inline-block;text-align:center;background:var(--acc);color:#fff;text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:600}
+@media (prefers-color-scheme:dark){.btn{color:#0d1117}}
+.rec{border:2px solid var(--acc)}footer{margin-top:32px;color:var(--mut);font-size:.85rem}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Drain périphérique — 91 avenue des Platanes, Villate</h1>
+  <p class="sub">Explorateur interactif de l'avant-projet de drainage : carte, maquette 3D, profils en long, comparateur de variantes et documents.</p>
+  <p class="warn">AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA. Aucune cote du réseau public, des fondations, de la perméabilité ni de la nappe n'a été mesurée ; aucune autorisation n'a été obtenue.</p>
+  <div class="grid">
+    <section class="card rec">
+      <h2>Version 2 — AVP-0.2</h2>
+      <div class="tag">version actuelle · 20/12/2026</div>
+      <ul>
+        <li>Terrain : parcelle AC0268 seule (maisons jumelées)</li>
+        <li>Exutoire : pluvial présumé de l'impasse du Haumont (nord)</li>
+        <li>A puisard d'infiltration · B branchement gravitaire · C puisard de relevage</li>
+      </ul>
+      <a class="btn" href="v2/">Ouvrir la version 2</a>
+    </section>
+    <section class="card">
+      <h2>Version 1 — AVP-0.1</h2>
+      <div class="tag">version précédente, conservée pour comparaison</div>
+      <ul>
+        <li>Terrain présumé : AC0268 + AC0270</li>
+        <li>Exutoire : pluvial présumé de l'avenue des Platanes (RD56)</li>
+        <li>A branchement existant · B branchement neuf · C relevage</li>
+      </ul>
+      <a class="btn" href="v1/">Ouvrir la version 1</a>
+    </section>
+  </div>
+  <footer>Données © IGN – Géoplateforme (Licence Ouverte Etalab 2.0). Code et documentation : <a href="https://github.com/willyrv/drain-peripherique">github.com/willyrv/drain-peripherique</a>.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,124 @@
+[
+  {
+    "image": "img_drone-001.jpg",
+    "taille_px": [
+      2048,
+      1152
+    ],
+    "modele": "distorsion radiale (division, 1 param.) + homographie sol",
+    "k1_division": -0.2707202843728599,
+    "homographie_sol_vers_l93_centree": [
+      [
+        -0.05843114778799697,
+        0.037945898765152974,
+        20.90857042769859
+      ],
+      [
+        0.0383891628704123,
+        0.05859767042174772,
+        -75.82475144930221
+      ],
+      [
+        -2.667769213476342e-05,
+        2.9643322762597933e-05,
+        1.0
+      ]
+    ],
+    "centre_l93": [
+      568581.61,
+      6264457.07
+    ],
+    "pixel_sortie_m": 0.05,
+    "emprise_sortie_l93": [
+      568536.61,
+      6264412.07,
+      568626.61,
+      6264502.07
+    ],
+    "appariements_sift_sol": 478,
+    "ajustement": {
+      "n": 211,
+      "rmse_x_m": 0.20343594506202922,
+      "rmse_y_m": 0.21524647878664394,
+      "rmse_plani_m": 0.29617094788876597,
+      "mediane_m": 0.24598654436549175,
+      "max_m": 0.5857846983832065
+    },
+    "controle_independant": {
+      "n": 129,
+      "rmse_x_m": 0.33758952745631776,
+      "rmse_y_m": 0.32962662957151395,
+      "rmse_plani_m": 0.4718266672951583,
+      "mediane_m": 0.257968543476923,
+      "max_m": 1.4742525653504728,
+      "nb_controle_total": 143,
+      "exclus_faux_appariements_gt1m5": 14,
+      "rmse_plani_m_tous_lt3m": 0.7374861969110171
+    },
+    "objectif_rmse_m": 0.5,
+    "classe": "indicatif",
+    "reference": "BD ORTHO HR IGN, prise de vue 16-17/06/2025, GSD natif 0,20 m",
+    "remarque": "Résidus mesurés au sol uniquement ; toits/arbres non corrigés (parallaxe)."
+  },
+  {
+    "image": "img_drone-002.jpg",
+    "taille_px": [
+      2048,
+      1152
+    ],
+    "modele": "distorsion radiale (division, 1 param.) + homographie sol",
+    "k1_division": -0.23136863861110452,
+    "homographie_sol_vers_l93_centree": [
+      [
+        -0.042888415873473196,
+        0.028733158082117384,
+        15.40484013207633
+      ],
+      [
+        0.02913617273335975,
+        0.04308605583937217,
+        -53.92734457995241
+      ],
+      [
+        -7.233583584248523e-06,
+        4.4382890813825364e-05,
+        1.0
+      ]
+    ],
+    "centre_l93": [
+      568581.61,
+      6264457.07
+    ],
+    "pixel_sortie_m": 0.05,
+    "emprise_sortie_l93": [
+      568536.61,
+      6264412.07,
+      568626.61,
+      6264502.07
+    ],
+    "appariements_sift_sol": 246,
+    "ajustement": {
+      "n": 136,
+      "rmse_x_m": 0.23519821886038134,
+      "rmse_y_m": 0.22031653081679342,
+      "rmse_plani_m": 0.3222694150958836,
+      "mediane_m": 0.30362248107376144,
+      "max_m": 0.6689596096556041
+    },
+    "controle_independant": {
+      "n": 70,
+      "rmse_x_m": 0.3665495133433514,
+      "rmse_y_m": 0.2544582893186365,
+      "rmse_plani_m": 0.4462147092322425,
+      "mediane_m": 0.2965535561893932,
+      "max_m": 1.424947594091733,
+      "nb_controle_total": 73,
+      "exclus_faux_appariements_gt1m5": 3,
+      "rmse_plani_m_tous_lt3m": 0.5960635705464198
+    },
+    "objectif_rmse_m": 0.5,
+    "classe": "indicatif",
+    "reference": "BD ORTHO HR IGN, prise de vue 16-17/06/2025, GSD natif 0,20 m",
+    "remarque": "Résidus mesurés au sol uniquement ; toits/arbres non corrigés (parallaxe)."
+  }
+]

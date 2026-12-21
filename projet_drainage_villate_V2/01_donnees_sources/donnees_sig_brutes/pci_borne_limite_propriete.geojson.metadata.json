@@ -1,0 +1,18 @@
+{
+  "couche": "CADASTRALPARCELS.PARCELLAIRE_EXPRESS:borne_limite_propriete",
+  "service": "https://data.geopf.fr/wfs/ows",
+  "emprise_wgs84": [
+    1.3745287389803267,
+    43.465472199168595,
+    1.3783993817048705,
+    43.46840975364703
+  ],
+  "crs": "EPSG:4326 (lon,lat dans GeoJSON)",
+  "nb_objets": 48,
+  "description": "Bornes cadastrales",
+  "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=CADASTRALPARCELS.PARCELLAIRE_EXPRESS%3Aborne_limite_propriete&BBOX=43.465472199168595%2C1.3745287389803267%2C43.46840975364703%2C1.3783993817048705%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&OUTPUTFORMAT=application%2Fjson&COUNT=2000",
+  "fichier": "pci_borne_limite_propriete.geojson",
+  "telecharge_le": "2026-12-20T21:19:41",
+  "sha256": "7936c6f41892a1958d8cbf71fbf84f2ce75968f198e4aad078ea6e4bcfec5d9f",
+  "licence": "Licence Ouverte Etalab 2.0 — IGN / Géoplateforme"
+}

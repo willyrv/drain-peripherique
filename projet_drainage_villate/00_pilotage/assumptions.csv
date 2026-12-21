@@ -1,0 +1,29 @@
+id;sujet;valeur;statut;source;impact;levee_par
+H-recul_drain_facade;Recul horizontal axe drain / nu extérieur façade, à valider par étude G12/G5;2.00 m;HYPOTHESE;REF-PPR-II-2-2-2a (repère neuf, non imposé à l'existant) + ATE sol argileux;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-profondeur_min_drain;Profondeur minimale TN - fil d'eau du drain;0.50 m;HYPOTHESE;choix de conception (drain peu profond, ruissellement);régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-profondeur_min_collecteur;Profondeur minimale TN - fil d'eau collecteur privé;0.60 m;HYPOTHESE;choix de conception (protection gel/charges jardin);régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-pente_collecteur;Pente de projet collecteur privé PVC plein;0.010 m/m;HYPOTHESE;choix (>= 1 % recommandé, 0,5 % minimum);régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-chute_regard;Chute entre entrée et sortie d'un regard de visite;0.02 m;HYPOTHESE;règle de l'art;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-chute_clapet;Perte de niveau à la traversée du regard anti-refoulement;0.05 m;HYPOTHESE;à vérifier sur fiche fabricant;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-profondeur_decantation;Fosse de décantation sous fil d'eau de sortie (regard R1);0.30 m;HYPOTHESE;règle de l'art;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-diam_collecteur_ext;Diamètre extérieur collecteur privé PVC;0.100 m;HYPOTHESE;REF-CTEP-6.5 (entrée boîte Ø100);régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-epaisseur_collecteur;Épaisseur de paroi collecteur;0.0032 m;HYPOTHESE;PVC CR8/SN8 Ø100 courant, à confirmer;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-largeur_tranchee;Largeur de tranchée;0.40 m;HYPOTHESE;règle de l'art;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-lit_pose;Épaisseur lit de pose sous fil d'eau;0.10 m;HYPOTHESE;règle de l'art;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-rugosite_strickler_pvc;Coefficient de Strickler;100 m^(1/3)/s;HYPOTHESE;valeur usuelle PVC lisse en service (80-110);régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-rugosite_strickler_drain;Coefficient de Strickler drain;70 m^(1/3)/s;HYPOTHESE;valeur prudente annelé/perforé;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-cote_fe_collecteur_public;Cote fil d'eau du collecteur EP public au droit du raccordement — NON CONNUE;m NGF;INCONNU;à relever (SAGe / géomètre);régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-profondeur_collecteur_public_scenario;Profondeur TN chaussée - fil d'eau public utilisée pour la simulation;1.30 m;SCENARIO;hypothèse de simulation uniquement;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-intensite_pluie_scenario;Intensité de pluie de simulation;120 mm/h;SCENARIO;valeur illustrative non sourcée — remplacer par Montana Météo-France Toulouse-Blagnac T=20 ans;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-coef_ruissellement_jardin;Coefficient de ruissellement surfaces jardin;0.35 -;HYPOTHESE;sol argileux engazonné, plat;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-coef_ruissellement_gravier;Coefficient de ruissellement cour;0.60 -;HYPOTHESE;cour gravillonnée compactée;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-permeabilite_sol_scenario;Perméabilité utilisée pour l'ordre de grandeur du débit de drain;1e-7 m/s;SCENARIO;ordre de grandeur argile limoneuse — essai à réaliser;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-volume_puisard_relevage;Volume utile du puisard tampon (variante C);0.60 m3;HYPOTHESE;pré-dimensionnement variante C;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-hauteur_manometrique_relevage;HMT indicative de la pompe de relevage;3.0 m;HYPOTHESE;variante C, à dimensionner;régénération via ./regenerer_tout.sh;mesure / étude / réponse SAGe
+H-propriete;Propriété = AC0268 + AC0270 (maison à cheval);—;HYPOTHESE;PCI Express;emprise des travaux;titre de propriété
+H-emprise_maison;"Emprise maison = bâti PCI (±0,5–1 m) ; toiture non modélisée";168 m²;DOCUMENTE;PCI/BD TOPO;reculs;levé géomètre
+H-origine_eau;Eaux d'origine pluviale (flaques après pluie), pas de nappe permanente;—;HYPOTHESE;déclaration propriétaire;admission SAGe, choix technique;observation + sondage
+H-tn_lidar;TN = MNT LiDAR HD;±0,15 m;DOCUMENTE;IGN;toutes les cotes;levé ±2 cm
+H-position_BB;Boîte de branchement à 1,5 m de l'angle de limite sur l'avenue;—;HYPOTHESE;choix de conception;longueurs;SAGe
+H-collecteur;Raccordement sur la projection de l'axe RD56;±5 m;HYPOTHESE;plan PLU 2018;branchement BR1;récolement SAGe
+H-sous_sol;Sous-sol de profondeur inconnue (enveloppe 0–3 m non réaliste);—;INCONNU;propriétaire;variante D, reculs;relevé du plancher bas

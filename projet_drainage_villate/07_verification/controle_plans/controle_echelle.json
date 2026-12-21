@@ -1,0 +1,66 @@
+{
+ "P02_Masse_Existant": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "P03_Masse_Projet_A": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "P03_Masse_Projet_B": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "P03_Masse_Projet_C": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "P04_Nivellement": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "P08_Reseaux_Contraintes": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "P09_Phasage_Metres": {
+  "format_mm": [
+   420.0,
+   297.0
+  ],
+  "facade_FE_mesuree_mm": 121.51,
+  "attendue_mm": 121.51,
+  "ecart_pct": 0.0
+ },
+ "verdict": "OK (écart < 0,5 %)"
+}

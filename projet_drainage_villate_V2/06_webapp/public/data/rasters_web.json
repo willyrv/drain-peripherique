@@ -1,0 +1,206 @@
+[
+ {
+  "id": "ortho_ign_2025",
+  "fichier": "data/rasters/ortho_ign_2025.jpg",
+  "coins_wgs84": [
+   [
+    1.3752036244574144,
+    43.467821977889784
+   ],
+   [
+    1.3776736060751347,
+    43.467858972230985
+   ],
+   [
+    1.3777243587636279,
+    43.46605999381712
+   ],
+   [
+    1.3752544543729612,
+    43.466023000681474
+   ]
+  ],
+  "titre": "Orthophoto IGN BD ORTHO HR",
+  "attribution": "© IGN – Géoplateforme, Licence Ouverte 2.0",
+  "date": "16-17/06/2025",
+  "resolution_m": 0.1,
+  "precision": "GSD natif 0,20 m (servi à 0,10 m) ; exactitude ~0,5-1 m",
+  "statut": "DOCUMENTE",
+  "emprise_l93": [
+   568473.61,
+   6264345.07,
+   568673.61,
+   6264545.07
+  ]
+ },
+ {
+  "id": "ortho_ign_contexte",
+  "fichier": "data/rasters/ortho_ign_contexte.jpg",
+  "coins_wgs84": [
+   [
+    1.3707919677499991,
+    43.47090531440564
+   ],
+   [
+    1.3819074932276325,
+    43.4710717984348
+   ],
+   [
+    1.382135272160655,
+    43.46297638610463
+   ],
+   [
+    1.3710213105308522,
+    43.462809926487964
+   ]
+  ],
+  "titre": "Orthophoto IGN (contexte 900 m)",
+  "attribution": "© IGN – Géoplateforme, Licence Ouverte 2.0",
+  "date": "06/2025",
+  "resolution_m": 0.5,
+  "precision": "0,50 m",
+  "statut": "DOCUMENTE",
+  "emprise_l93": [
+   568123.61,
+   6263995.07,
+   569023.61,
+   6264895.07
+  ]
+ },
+ {
+  "id": "ortho_ign_2000_2005",
+  "fichier": "data/rasters/ortho_ign_2000_2005.jpg",
+  "coins_wgs84": [
+   [
+    1.3752036244574144,
+    43.467821977889784
+   ],
+   [
+    1.3776736060751347,
+    43.467858972230985
+   ],
+   [
+    1.3777243587636279,
+    43.46605999381712
+   ],
+   [
+    1.3752544543729612,
+    43.466023000681474
+   ]
+  ],
+  "titre": "Orthophoto IGN 2000-2005",
+  "attribution": "© IGN – Géoplateforme, Licence Ouverte 2.0",
+  "date": "2000-2005",
+  "resolution_m": 0.5,
+  "precision": "0,50 m",
+  "statut": "DOCUMENTE",
+  "emprise_l93": [
+   568473.61,
+   6264345.07,
+   568673.61,
+   6264545.07
+  ]
+ },
+ {
+  "id": "drone_rectifie",
+  "fichier": "data/rasters/drone_rectifie.png",
+  "coins_wgs84": [
+   [
+    1.3759925917940021,
+    43.46744685680023
+   ],
+   [
+    1.3771040761073423,
+    43.467463503124264
+   ],
+   [
+    1.377126923069691,
+    43.46665396290252
+   ],
+   [
+    1.3760154543948901,
+    43.46663731682261
+   ]
+  ],
+  "titre": "Drone — rectification 2D du sol",
+  "attribution": "Photos propriétaire (usage privé)",
+  "date": "date de vol inconnue",
+  "resolution_m": 0.05,
+  "precision": "contrôle indépendant : médiane ~0,3 m, RMSE ~0,45 m (au sol) ; toits décalés",
+  "statut": "ILLUSTRATIF",
+  "emprise_l93": [
+   568536.61,
+   6264412.07,
+   568626.61,
+   6264502.07
+  ]
+ },
+ {
+  "id": "plan_pluvial_plu",
+  "fichier": "data/rasters/plan_pluvial_plu.png",
+  "coins_wgs84": [
+   [
+    1.3707919677499991,
+    43.47090531440564
+   ],
+   [
+    1.3819074932276325,
+    43.4710717984348
+   ],
+   [
+    1.382135272160655,
+    43.46297638610463
+   ],
+   [
+    1.3710213105308522,
+    43.462809926487964
+   ]
+  ],
+  "titre": "Plan pluvial PLU (annexe, 2018) recalé",
+  "attribution": "PLU Villate — annexe sanitaire pluviale",
+  "date": "données 2018, PLU 02/06/2022",
+  "resolution_m": 0.5,
+  "precision": "recalage RMSE 0,58 m ; tracé schématique ±5 m",
+  "statut": "A_VERIFIER",
+  "emprise_l93": [
+   568123.61,
+   6263995.07,
+   569023.61,
+   6264895.07
+  ]
+ },
+ {
+  "id": "mnt_lidar",
+  "fichier": "data/rasters/mnt_lidar_ombre.png",
+  "coins_wgs84": [
+   [
+    1.3752036244574144,
+    43.467821977889784
+   ],
+   [
+    1.3776736060751347,
+    43.467858972230985
+   ],
+   [
+    1.3777243587636279,
+    43.46605999381712
+   ],
+   [
+    1.3752544543729612,
+    43.466023000681474
+   ]
+  ],
+  "titre": "MNT LiDAR HD (relief ombré, 167,0-169,5 m NGF)",
+  "attribution": "© IGN – LiDAR HD, Licence Ouverte 2.0",
+  "date": "LiDAR HD (millésime de la dalle non précisé par le service)",
+  "resolution_m": 0.5,
+  "precision": "±0,10-0,15 m en terrain dégagé",
+  "statut": "MESURE",
+  "emprise_l93": [
+   568473.61,
+   6264345.07,
+   568673.61,
+   6264545.07
+  ]
+ }
+]

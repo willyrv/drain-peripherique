@@ -1,0 +1,18 @@
+{
+  "couche": "CADASTRALPARCELS.PARCELLAIRE_EXPRESS:parcelle",
+  "service": "https://data.geopf.fr/wfs/ows",
+  "emprise_wgs84": [
+    1.3745287389803267,
+    43.465472199168595,
+    1.3783993817048705,
+    43.46840975364703
+  ],
+  "crs": "EPSG:4326 (lon,lat dans GeoJSON)",
+  "nb_objets": 114,
+  "description": "Parcelles PCI Express",
+  "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=CADASTRALPARCELS.PARCELLAIRE_EXPRESS%3Aparcelle&BBOX=43.465472199168595%2C1.3745287389803267%2C43.46840975364703%2C1.3783993817048705%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&OUTPUTFORMAT=application%2Fjson&COUNT=2000",
+  "fichier": "pci_parcelle.geojson",
+  "telecharge_le": "2026-12-20T21:19:40",
+  "sha256": "c7a63f0b8ecfdb2c68d07328b9f03a0f2010480d547ed9c293ff8193b084af1e",
+  "licence": "Licence Ouverte Etalab 2.0 — IGN / Géoplateforme"
+}

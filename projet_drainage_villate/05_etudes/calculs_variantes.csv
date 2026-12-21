@@ -1,0 +1,19 @@
+variante;id;type;de;vers;longueur;z_amont;z_aval;pente;tn_amont;tn_aval;profondeur_amont;profondeur_aval;couverture_min;d_ext;d_int;capacite_pleine_l_s;controles;statut
+A;A-DR1.1;drain_perfore;A-RC1;A-RC2;13.237;167.882;167.618;0.01994;168.402;168.118;0.52;0.5;0.41;0.09;0.08;3.66;OK géométrique (sous hypothèses);PROJETE
+A;A-DR1.2;drain_perfore;A-RC2;A-R1;13.237;167.598;167.532;0.00499;168.118;168.05;0.52;0.518;0.428;0.09;0.08;1.83;OK géométrique (sous hypothèses);PROJETE
+A;A-CP1;collecteur_prive;A-R1;A-R3;11.745;167.512;167.395;0.00996;168.05;168.132;0.538;0.737;0.438;0.1;0.0936;5.62;OK géométrique (sous hypothèses);PROJETE
+A;A-CP2;collecteur_prive;A-R3;A-R2;20.714;167.375;167.167;0.01004;168.132;168.432;0.757;1.265;0.657;0.1;0.0936;5.64;OK géométrique (sous hypothèses);PROJETE
+A;A-CP3;collecteur_prive;A-R2;A-BB;1.3;167.117;167.104;0.01;168.432;168.382;1.315;1.278;1.178;0.1;0.0936;5.63;tranchée > 1,30 m : blindage obligatoire;PROJETE
+A;A-BR1;branchement_public;A-BB;A-COLL;4.263;167.084;167.042;0.00985;168.382;168.361;1.298;1.319;1.138;0.16;0.1476;18.82;tranchée > 1,30 m : blindage obligatoire;A_VERIFIER — existence non démontrée
+B;B-DR1.1;drain_perfore;B-RC1;B-RC2;13.237;167.882;167.618;0.01994;168.402;168.118;0.52;0.5;0.41;0.09;0.08;3.66;OK géométrique (sous hypothèses);PROJETE
+B;B-DR1.2;drain_perfore;B-RC2;B-R1;13.237;167.598;167.532;0.00499;168.118;168.05;0.52;0.518;0.428;0.09;0.08;1.83;OK géométrique (sous hypothèses);PROJETE
+B;B-CP1;collecteur_prive;B-R1;B-R3;11.745;167.512;167.395;0.00996;168.05;168.132;0.538;0.737;0.438;0.1;0.0936;5.62;OK géométrique (sous hypothèses);PROJETE
+B;B-CP2;collecteur_prive;B-R3;B-R2;20.714;167.375;167.167;0.01004;168.132;168.432;0.757;1.265;0.657;0.1;0.0936;5.64;OK géométrique (sous hypothèses);PROJETE
+B;B-CP3;collecteur_prive;B-R2;B-BB;1.3;167.117;167.104;0.01;168.432;168.382;1.315;1.278;1.178;0.1;0.0936;5.63;tranchée > 1,30 m : blindage obligatoire;PROJETE
+B;B-BR1;branchement_public;B-BB;B-COLL;4.263;167.084;167.042;0.00985;168.382;168.361;1.298;1.319;1.138;0.16;0.1476;18.82;tranchée > 1,30 m : blindage obligatoire;PROJETE — travaux SAGe sous autorisation
+C;C-DR1.1;drain_perfore;C-RC1;C-RC2;13.237;168.032;167.768;0.01994;168.402;168.118;0.37;0.35;0.26;0.09;0.08;3.66;OK géométrique (sous hypothèses);PROJETE
+C;C-DR1.2;drain_perfore;C-RC2;C-R1;13.237;167.748;167.682;0.00499;168.118;168.05;0.37;0.368;0.278;0.09;0.08;1.83;OK géométrique (sous hypothèses);PROJETE
+C;C-RF1;refoulement;C-R1;C-R3;11.745;167.55;167.632;;168.05;168.132;0.5;0.5;0.46;0.04;0.0326;;OK géométrique (sous hypothèses);PROJETE
+C;C-RF2;refoulement;C-R3;C-R2;20.714;167.632;167.932;;168.132;168.432;0.5;0.5;0.46;0.04;0.0326;;OK géométrique (sous hypothèses);PROJETE
+C;C-CP3;collecteur_prive;C-R2;C-BB;1.3;167.455;167.442;0.01;168.432;168.382;0.977;0.94;0.84;0.1;0.0936;5.63;OK géométrique (sous hypothèses);PROJETE
+C;C-BR1;branchement_public;C-BB;C-COLL;4.263;167.422;167.38;0.00985;168.382;168.361;0.96;0.981;0.8;0.16;0.1476;18.82;OK géométrique (sous hypothèses);PROJETE — travaux SAGe sous autorisation

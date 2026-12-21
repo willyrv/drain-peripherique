@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "variante_A_troncons",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "A-DR1", "de": "A-RC1", "vers": "A-R1", "type": "drain_perfore", "materiau": "drain bâtiment Ø90 SN4 à cunette (ex. BATIFIBRE) — à valider", "d_ext": 0.09, "d_int": 0.08, "K": 70.0, "z_amont": 167.53, "z_aval": 167.456, "statut": "PROJETE", "profondeur_min": 0.5, "longueur": 14.787, "pente": 0.005, "tn_amont": 168.05, "tn_aval": 168.135, "profondeur_amont": 0.52, "profondeur_aval": 0.679, "couverture_min": 0.43, "capacite_pleine_l_s": 1.83, "distance_bati_m": 2.0, "controles": "OK géométrique (sous hypothèses)" }, "geometry": { "type": "LineString", "coordinates": [ [ 1.37643966667364, 43.467186138941251 ], [ 1.376597011505564, 43.467118567702663 ] ] } },
+{ "type": "Feature", "properties": { "id": "A-CP1", "de": "A-R1", "vers": "A-PI", "type": "collecteur_prive", "materiau": "PVC assainissement Ø100 plein, joints élastomère", "d_ext": 0.1, "d_int": 0.0936, "K": 100.0, "z_amont": 167.436, "z_aval": 167.309, "statut": "PROJETE", "profondeur_min": null, "longueur": 12.722, "pente": 0.00998, "tn_amont": 168.135, "tn_aval": 168.061, "profondeur_amont": 0.699, "profondeur_aval": 0.752, "couverture_min": 0.599, "capacite_pleine_l_s": 5.62, "distance_bati_m": 2.0, "controles": "OK géométrique (sous hypothèses)" }, "geometry": { "type": "LineString", "coordinates": [ [ 1.376597011505564, 43.467118567702663 ], [ 1.376513585935046, 43.467215565642327 ] ] } }
+]
+}

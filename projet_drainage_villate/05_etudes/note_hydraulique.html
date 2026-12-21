@@ -1,0 +1,409 @@
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><title>Note hydraulique</title><style>
+@page { size: A4; margin: 16mm 14mm 18mm 14mm; }
+body { font-family: "DejaVu Sans", system-ui, sans-serif; font-size: 10pt; color: #1d1d1d; line-height: 1.45; max-width: 980px; margin: auto; }
+h1 { font-size: 18pt; border-bottom: 3px solid #1a66e6; padding-bottom: 4px; }
+h2 { font-size: 13.5pt; color: #0f3d8a; margin-top: 1.4em; border-bottom: 1px solid #ccd; }
+h3 { font-size: 11pt; color: #333; }
+table { border-collapse: collapse; margin: 8px 0; font-size: 8.6pt; width: 100%; }
+th, td { border: 1px solid #b9b9c6; padding: 3px 5px; vertical-align: top; }
+th { background: #eef1f8; }
+code { background: #f3f3f3; padding: 0 3px; }
+.statut { background: #fde2c8; border: 2px solid #b23b00; color: #7a2900; padding: 8px 12px; font-weight: bold; margin: 10px 0; }
+blockquote { border-left: 4px solid #e69500; background: #fff7e6; margin: 8px 0; padding: 6px 12px; }
+img { max-width: 100%; border: 1px solid #ccc; }
+.pied { font-size: 8pt; color: #666; margin-top: 2em; border-top: 1px solid #ccc; }
+</style></head><body><div class='statut'>AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA. Ni plan d'exécution, ni étude géotechnique, ni autorisation de raccordement. Toute valeur marquée hypothèse/simulation doit être remplacée par des mesures avant décision.</div><h1 id="note-hydraulique-et-altimetrique-avant-projet">Note hydraulique et altimétrique — avant-projet</h1>
+<p><strong>Projet :</strong> drainage des eaux à faible profondeur, maison avec sous-sol, 91 avenue des Platanes, 31860 Villate.
+<strong>Révision du modèle :</strong> AVP-0.1. <strong>Date :</strong> 20/12/2026. <strong>Auteur :</strong> conception assistée par IA. <strong>Validation :</strong> à faire par un BET VRD/hydraulique.</p>
+<h2 id="1-objet-et-limites">1. Objet et limites</h2>
+<p>Cette note vérifie la <strong>faisabilité altimétrique</strong> et l'<strong>ordre de grandeur hydraulique</strong> des variantes A, B, C. Aucune cote du réseau
+public, aucune cote de fondation, aucune perméabilité ni aucun niveau de nappe n'ont été mesurés. Les altitudes de terrain proviennent du
+MNT LiDAR HD de l'IGN (pas 0,5 m, NGF-IGN69, incertitude retenue ±0.15 m). <strong>Aucun profil n'est définitif.</strong></p>
+<h2 id="2-donnees-et-hypotheses-extrait-de-parametres_projetcsv">2. Données et hypothèses (extrait de <code>parametres_projet.csv</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Paramètre</th>
+<th>Valeur</th>
+<th>Statut</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recul drain / façade</td>
+<td>2.00 m</td>
+<td>HYPOTHÈSE</td>
+<td>repère PPR titre II (neuf), à valider G12/G5</td>
+</tr>
+<tr>
+<td>Profondeur min. fil d'eau drain (A/B ; C)</td>
+<td>0.50 m ; 0,35 m</td>
+<td>HYPOTHÈSE</td>
+<td>drain peu profond (ruissellement)</td>
+</tr>
+<tr>
+<td>Pente min. drain</td>
+<td>0.5 %</td>
+<td>DOCUMENTÉ</td>
+<td>REF-ATE (support ≥ 0,5 %)</td>
+</tr>
+<tr>
+<td>Pente collecteur privé</td>
+<td>1.0 %</td>
+<td>HYPOTHÈSE</td>
+<td>≥ 1 % recommandé</td>
+</tr>
+<tr>
+<td>Pente min. branchement public</td>
+<td>1.0 %</td>
+<td>DOCUMENTÉ</td>
+<td>REF-CTEP-3.3.1</td>
+</tr>
+<tr>
+<td>Couverture min. réseau public</td>
+<td>0.80 m</td>
+<td>DOCUMENTÉ</td>
+<td>REF-CTEP-3.1.3</td>
+</tr>
+<tr>
+<td>Cote fil d'eau collecteur public</td>
+<td><strong>INCONNUE</strong></td>
+<td>À RELEVER</td>
+<td>SAGe / géomètre</td>
+</tr>
+<tr>
+<td>Profondeur collecteur (simulation)</td>
+<td>1.30 m</td>
+<td>SCÉNARIO</td>
+<td>non mesurée</td>
+</tr>
+<tr>
+<td>Intensité de pluie (simulation)</td>
+<td>120 mm/h</td>
+<td>SCÉNARIO</td>
+<td><strong>non sourcée</strong> : remplacer par Montana Météo-France (Toulouse-Blagnac), T = 20 ans (REF-CTEP-2.1)</td>
+</tr>
+<tr>
+<td>Perméabilité du sol (simulation)</td>
+<td>1e-07 m/s</td>
+<td>SCÉNARIO</td>
+<td>argile — essai à réaliser</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-methode-de-calcul-des-fils-deau">3. Méthode de calcul des fils d'eau</h2>
+<p>Les fils d'eau sont propagés de l'amont (RC1) vers l'aval : <code>z_i = min(z_sortie(i-1) − i_min·L_i ; TN_i − prof_min)</code>,
+avec une chute de 2 cm par regard et de 5 cm au regard anti-refoulement R2. La pente est contrôlée par
+<code>i = (fe amont − fe aval) / longueur horizontale</code>. Les cotes tampon (TN), fil d'eau (fe) et génératrice ne sont jamais confondues :
+les profondeurs sont données au fil d'eau.</p>
+<h3 id="31-variante-b-a-identique-cote-prive">3.1 Variante B (A identique côté privé)</h3>
+<table>
+<thead>
+<tr>
+<th>Tronçon</th>
+<th>Type</th>
+<th>L (m)</th>
+<th>Ø ext (mm)</th>
+<th>fe amont</th>
+<th>fe aval</th>
+<th>pente</th>
+<th>prof. amont / aval (m)</th>
+<th>Q plein (L/s)</th>
+<th>Contrôles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B-DR1.1</td>
+<td>drain perfore</td>
+<td>13.24</td>
+<td>90</td>
+<td>167.882</td>
+<td>167.618</td>
+<td>1.99 %</td>
+<td>0.52 / 0.50</td>
+<td>3.7</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>B-DR1.2</td>
+<td>drain perfore</td>
+<td>13.24</td>
+<td>90</td>
+<td>167.598</td>
+<td>167.532</td>
+<td>0.50 %</td>
+<td>0.52 / 0.52</td>
+<td>1.8</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>B-CP1</td>
+<td>collecteur prive</td>
+<td>11.74</td>
+<td>100</td>
+<td>167.512</td>
+<td>167.395</td>
+<td>1.00 %</td>
+<td>0.54 / 0.74</td>
+<td>5.6</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>B-CP2</td>
+<td>collecteur prive</td>
+<td>20.71</td>
+<td>100</td>
+<td>167.375</td>
+<td>167.167</td>
+<td>1.00 %</td>
+<td>0.76 / 1.26</td>
+<td>5.6</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>B-CP3</td>
+<td>collecteur prive</td>
+<td>1.30</td>
+<td>100</td>
+<td>167.117</td>
+<td>167.104</td>
+<td>1.00 %</td>
+<td>1.31 / 1.28</td>
+<td>5.6</td>
+<td>tranchée &gt; 1,30 m : blindage obligatoire</td>
+</tr>
+<tr>
+<td>B-BR1</td>
+<td>branchement public</td>
+<td>4.26</td>
+<td>160</td>
+<td>167.084</td>
+<td>167.042</td>
+<td>0.98 %</td>
+<td>1.30 / 1.32</td>
+<td>18.8</td>
+<td>tranchée &gt; 1,30 m : blindage obligatoire</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-variante-c-puisard-relevage">3.2 Variante C (puisard + relevage)</h3>
+<table>
+<thead>
+<tr>
+<th>Tronçon</th>
+<th>Type</th>
+<th>L (m)</th>
+<th>Ø ext (mm)</th>
+<th>fe amont</th>
+<th>fe aval</th>
+<th>pente</th>
+<th>prof. amont / aval (m)</th>
+<th>Q plein (L/s)</th>
+<th>Contrôles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C-DR1.1</td>
+<td>drain perfore</td>
+<td>13.24</td>
+<td>90</td>
+<td>168.032</td>
+<td>167.768</td>
+<td>1.99 %</td>
+<td>0.37 / 0.35</td>
+<td>3.7</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>C-DR1.2</td>
+<td>drain perfore</td>
+<td>13.24</td>
+<td>90</td>
+<td>167.748</td>
+<td>167.682</td>
+<td>0.50 %</td>
+<td>0.37 / 0.37</td>
+<td>1.8</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>C-RF1</td>
+<td>refoulement</td>
+<td>11.74</td>
+<td>40</td>
+<td>167.550</td>
+<td>167.632</td>
+<td>—</td>
+<td>0.50 / 0.50</td>
+<td>—</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>C-RF2</td>
+<td>refoulement</td>
+<td>20.71</td>
+<td>40</td>
+<td>167.632</td>
+<td>167.932</td>
+<td>—</td>
+<td>0.50 / 0.50</td>
+<td>—</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>C-CP3</td>
+<td>collecteur prive</td>
+<td>1.30</td>
+<td>100</td>
+<td>167.455</td>
+<td>167.442</td>
+<td>1.00 %</td>
+<td>0.98 / 0.94</td>
+<td>5.6</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+<tr>
+<td>C-BR1</td>
+<td>branchement public</td>
+<td>4.26</td>
+<td>160</td>
+<td>167.422</td>
+<td>167.380</td>
+<td>0.98 %</td>
+<td>0.96 / 0.98</td>
+<td>18.8</td>
+<td>OK géométrique (sous hypothèses)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-condition-de-raccordement-gravitaire-le-point-critique">4. Condition de raccordement gravitaire (le point critique)</h2>
+<ul>
+<li>Variante A/B : le branchement arrive au collecteur à <strong>167.04 m NGF</strong>. Un écoulement gravitaire n'est envisageable que si le
+  <strong>fil d'eau du collecteur public au point de raccordement est ≤ 167.04 m NGF</strong>, avec une incertitude d'au moins ±0.15 m.</li>
+<li>Variante C : grâce au relevage, l'arrivée se fait à <strong>167.38 m NGF</strong>, calée par la couverture minimale publique de 0,80 m.</li>
+<li>Le TN de la chaussée au droit du raccordement présumé vaut 168.36 m NGF (LiDAR). Sensibilité à la profondeur inconnue du collecteur :</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Profondeur collecteur sous chaussée</th>
+<th>Fil d'eau supposé</th>
+<th>Variante A/B</th>
+<th>Variante C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0 m</td>
+<td>167.36</td>
+<td>DEFAVORABLE (-0.32 m)</td>
+<td>INDETERMINE (+0.02 m)</td>
+</tr>
+<tr>
+<td>1.2 m</td>
+<td>167.16</td>
+<td>INDETERMINE (-0.12 m)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.22 m)</td>
+</tr>
+<tr>
+<td>1.3 m</td>
+<td>167.06</td>
+<td>INDETERMINE (-0.02 m)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.32 m)</td>
+</tr>
+<tr>
+<td>1.5 m</td>
+<td>166.86</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.18 m)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.52 m)</td>
+</tr>
+<tr>
+<td>1.8 m</td>
+<td>166.56</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.48 m)</td>
+<td>FAVORABLE_SOUS_RESERVE (+0.82 m)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lecture :</strong> la variante gravitaire n'est réaliste que si le collecteur est à environ 1,3 m ou plus sous la chaussée. Les statuts
+« FAVORABLE_SOUS_RÉSERVE » ne valent ni conformité ni autorisation. Test de modification dans une copie (recul_drain_facade 2,00-&gt;2,50 m ; pente_collecteur 1,0-&gt;1,5 %) : cote d'arrivée requise variante B 167.04 → 166.86 m NGF ; volume de fouille B 22.31 → 24.22 m³ (verdict OK).</p>
+<h2 id="5-debits-ne-pas-confondre-ruissellement-et-drainage">5. Débits : ne pas confondre ruissellement et drainage</h2>
+<table>
+<thead>
+<tr>
+<th>Grandeur</th>
+<th>Méthode</th>
+<th>Valeur</th>
+<th>Commentaire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ruissellement de toiture (168 m², C = 0,95)</td>
+<td>rationnelle Q = C·i·A</td>
+<td>5.3 L/s</td>
+<td>eaux de gouttières : réseau EP séparé, jamais dans le drain</td>
+</tr>
+<tr>
+<td>Ruissellement du jardin (759 m², C = 0.35)</td>
+<td>rationnelle</td>
+<td>8.8 L/s</td>
+<td>collecte de surface (pentes, caniveau)</td>
+</tr>
+<tr>
+<td>Débit d'un drain en argile (k = 1e-07 m/s, L = 26.5 m)</td>
+<td>Darcy simplifié 2·k·i·h·L</td>
+<td>0.0026 L/s</td>
+<td>ordre de grandeur ; × 100 si k = 1e-5 (0.26 L/s)</td>
+</tr>
+<tr>
+<td>Capacité collecteur Ø100 (Di 93.6 mm, i = 1.0 %, K = 100)</td>
+<td>Manning-Strickler, pleine section</td>
+<td>5.6 L/s</td>
+<td>remplissage pour le drain à k = 1e-5 : y/D = 0.15</td>
+</tr>
+<tr>
+<td>Débit de fuite de référence 10 / 5 L/s/ha × 591 m²</td>
+<td>REF-CTEP-2.1</td>
+<td>0.59 / 0.30 L/s</td>
+<td><strong>indicatif</strong>, ne vaut pas autorisation pour un drain</td>
+</tr>
+<tr>
+<td>Volume pour écrêter le jardin à 10 L/s/ha pendant 30 min (borne simple)</td>
+<td>(Qe − Qf)·t</td>
+<td>14.9 m³</td>
+<td>illustre pourquoi le ruissellement ne doit pas être envoyé tel quel au réseau</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusions :</strong>
+1. En sol argileux, un drain enterré ne capte qu'un débit très faible : il <strong>ne résout pas</strong> des flaques de surface. Le symptôme décrit
+   (flaques après la pluie) relève d'abord du <strong>ruissellement</strong> : contrôle des descentes de gouttières (≈ 5.3 L/s en pointe de scénario,
+   à éloigner des façades par un réseau étanche), contre-pente du terrain sur 2 m (MS1) et caniveau de collecte si besoin (REF-PPR-IV-2).
+2. Les débits du drain sont très inférieurs à la capacité d'un Ø100 et au débit de fuite de référence : le dimensionnement est gouverné
+   par l'altimétrie, l'entretien et la protection anti-refoulement, pas par le diamètre.
+3. Envoyer le ruissellement du jardin au réseau imposerait un stockage-régulation (ordre de 10 à 15 m³ dans le scénario) : à éviter,
+   et à soumettre au SAGe le cas échéant (REF-SAGE-32).</p>
+<h2 id="6-mise-en-charge-du-reseau-public-et-refoulement">6. Mise en charge du réseau public et refoulement</h2>
+<p>Le sous-sol impose une protection anti-refoulement (REF-SAGE-41.2.8), prévue dans le regard R2, accessible et visitable. Un clapet
+<strong>bloque aussi la vidange du drain</strong> tant que le collecteur est en charge : l'eau s'accumule alors dans le drain et dans R1. Mesures prévues :
+fosse de décantation et volume de R1, surverse de sécurité <strong>vers le jardin à plus de 5 m de la maison</strong> (jamais vers les fondations ni
+chez le voisin), et EP de toiture <strong>sur une branche distincte</strong> qui ne traverse pas le clapet du drain. En cas de fermeture prolongée, la
+situation n'est pas plus défavorable qu'aujourd'hui, puisque la cuvette du jardin se remplit déjà. Le niveau de mise en charge du
+collecteur est inconnu et doit être demandé au SAGe.</p>
+<h2 id="7-relevage-variante-c-illustration-conditionnelle">7. Relevage (variante C) — illustration conditionnelle</h2>
+<p>Puisard Ø800, volume utile 0.60 m³, pompe EP avec flotteur, alarme de niveau haut, clapet en sortie de
+pompe. Refoulement PE Ø40 sur 32.5 m. À 1 L/s : vitesse 1.20 m/s, perte linéaire 45 mm/m (Darcy, λ = 0,02),
+hauteur géométrique 1.05 m, <strong>HMT ≈ 2.8 m</strong> (+20 % de singularités). Le volume utile offre 1 h d'autonomie
+au débit de drain le plus pessimiste du scénario (k = 1e-5). Panne : surverse de sécurité vers le jardin, loin du bâti. À dimensionner
+après mesures, et à faire accepter par le SAGe.</p>
+<h2 id="8-incertitudes-et-decisions">8. Incertitudes et décisions</h2>
+<ul>
+<li>TN : ±0.15 m, plus fort au pied du bâti. Fil d'eau public : inconnu (écart possible &gt; 0,5 m).</li>
+<li>Les marges de la section 4 sont du même ordre que les incertitudes : <strong>aucune décision de travaux gravitaires sans levé.</strong></li>
+<li>Les données qui déclencheront la régénération du modèle (<code>./regenerer_tout.sh</code>) : fil d'eau public, cotes TN levées, positions des
+  descentes EP et regards existants, cote du plancher bas et des fondations, perméabilité mesurée.</li>
+</ul><p class='pied'>Projet drainage Villate — révision AVP-0.1 — généré le 20/12/2026 par 05_etudes/generer_etudes.py — conception assistée par IA.</p></body></html>

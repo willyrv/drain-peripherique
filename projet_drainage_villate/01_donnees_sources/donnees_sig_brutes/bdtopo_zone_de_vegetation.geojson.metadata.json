@@ -1,0 +1,18 @@
+{
+  "couche": "BDTOPO_V3:zone_de_vegetation",
+  "service": "https://data.geopf.fr/wfs/ows",
+  "emprise_wgs84": [
+    1.3745287389803267,
+    43.465472199168595,
+    1.3783993817048705,
+    43.46840975364703
+  ],
+  "crs": "EPSG:4326 (lon,lat dans GeoJSON)",
+  "nb_objets": 6,
+  "description": "Végétation",
+  "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Azone_de_vegetation&BBOX=43.465472199168595%2C1.3745287389803267%2C43.46840975364703%2C1.3783993817048705%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&OUTPUTFORMAT=application%2Fjson&COUNT=2000",
+  "fichier": "bdtopo_zone_de_vegetation.geojson",
+  "telecharge_le": "2026-12-20T21:19:40",
+  "sha256": "050bb5b0d7a4786090bd8c9ce01d7bd09dc44438304a77b2dec9a925f2651d43",
+  "licence": "Licence Ouverte Etalab 2.0 — IGN / Géoplateforme"
+}

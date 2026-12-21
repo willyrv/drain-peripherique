@@ -1,0 +1,55 @@
+{
+ "manning": [
+  {
+   "d": 0.0936,
+   "i": 0.01,
+   "K": 100,
+   "q_l_s": 5.629271
+  },
+  {
+   "d": 0.08,
+   "i": 0.005,
+   "K": 70,
+   "q_l_s": 1.833185
+  },
+  {
+   "d": 0.1476,
+   "i": 0.01,
+   "K": 100,
+   "q_l_s": 18.964738
+  },
+  {
+   "d": 0.0936,
+   "i": 0.03,
+   "K": 100,
+   "q_l_s": 9.750183
+  }
+ ],
+ "faisabilite": [
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": null,
+   "incertitude": 0.15,
+   "statut": "INCONNU"
+  },
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": 166.5,
+   "incertitude": 0.15,
+   "statut": "FAVORABLE_SOUS_RESERVE"
+  },
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": 167.0,
+   "incertitude": 0.15,
+   "statut": "INDETERMINE"
+  },
+  {
+   "z_arrivee": 167.04,
+   "z_collecteur": 167.4,
+   "incertitude": 0.15,
+   "statut": "DEFAVORABLE"
+  }
+ ],
+ "_note": "Cas partag\u00e9s Python/JS. Valeurs Manning recalcul\u00e9es par villate/hydraulique.py et compar\u00e9es \u00e0 calc.js."
+}

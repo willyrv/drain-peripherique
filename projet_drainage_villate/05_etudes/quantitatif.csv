@@ -1,0 +1,43 @@
+variante;poste;domaine;quantite;unite
+A;canalisation;privé;61.8;m
+A;canalisation;public (SAGe);5.9;m
+A;fouille;privé;19.18;m3
+A;fouille;public (SAGe);3.13;m3
+A;geotextile;privé;42.6;m2
+A;gouttieres;privé;1;forfait
+A;granulat;privé;3.18;m3
+A;grillage;privé;58.8;m
+A;grillage;public (SAGe);5.6;m
+A;lit_pose;privé;3.9;m3
+A;lit_pose;public (SAGe);0.77;m3
+A;ouvrage;privé;5;u
+A;ouvrage;public (SAGe);0;u
+A;reprofilage;privé;140.5;m2
+B;canalisation;privé;61.8;m
+B;canalisation;public (SAGe);5.9;m
+B;fouille;privé;19.18;m3
+B;fouille;public (SAGe);3.13;m3
+B;geotextile;privé;42.6;m2
+B;gouttieres;privé;1;forfait
+B;granulat;privé;3.18;m3
+B;grillage;privé;58.8;m
+B;grillage;public (SAGe);5.6;m
+B;lit_pose;privé;3.9;m3
+B;lit_pose;public (SAGe);0.77;m3
+B;ouvrage;privé;5;u
+B;ouvrage;public (SAGe);1;u
+B;reprofilage;privé;140.5;m2
+C;canalisation;privé;63.2;m
+C;canalisation;public (SAGe);4.5;m
+C;fouille;privé;13.26;m3
+C;fouille;public (SAGe);1.83;m3
+C;geotextile;privé;42.6;m2
+C;gouttieres;privé;1;forfait
+C;granulat;privé;3.18;m3
+C;grillage;privé;60.1;m
+C;grillage;public (SAGe);4.3;m
+C;lit_pose;privé;0.16;m3
+C;lit_pose;public (SAGe);0.61;m3
+C;ouvrage;privé;5;u
+C;ouvrage;public (SAGe);1;u
+C;reprofilage;privé;140.5;m2

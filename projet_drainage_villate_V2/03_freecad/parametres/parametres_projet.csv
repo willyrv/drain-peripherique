@@ -1,0 +1,42 @@
+cle;valeur;unite;statut;source;description
+revision;AVP-0.2;-;PROJETE;decision_log.md;Version 2 - terrain = AC0268 seule, exutoire = pluvial nord (impasse du Haumont VOI-18), variantes A infiltration, B gravitaire, C relevage
+recul_drain_facade;2.00;m;HYPOTHESE;REF-PPR-II-2-2-2a (repère neuf, non imposé à l'existant) + ATE sol argileux;Recul horizontal axe drain / nu extérieur façade, à valider par étude G12/G5
+profondeur_min_drain;0.50;m;HYPOTHESE;choix de conception (drain peu profond, ruissellement);Profondeur minimale TN - fil d'eau du drain
+profondeur_min_collecteur;0.60;m;HYPOTHESE;choix de conception (protection gel/charges jardin);Profondeur minimale TN - fil d'eau collecteur privé
+couverture_min_public;0.80;m;DOCUMENTE;REF-CTEP-3.1.3;Couverture minimale réseau public (au-dessus de la génératrice supérieure)
+pente_min_drain;0.005;m/m;DOCUMENTE;REF-ATE (support en pente >= 0,5 %);Pente minimale du drain perforé
+pente_collecteur;0.010;m/m;HYPOTHESE;choix (>= 1 % recommandé, 0,5 % minimum);Pente de projet collecteur privé PVC plein
+pente_min_branchement_public;0.010;m/m;DOCUMENTE;REF-CTEP-3.3.1;Pente minimale du branchement public
+chute_regard;0.02;m;HYPOTHESE;règle de l'art;Chute entre entrée et sortie d'un regard de visite
+chute_clapet;0.05;m;HYPOTHESE;à vérifier sur fiche fabricant;Perte de niveau à la traversée du regard anti-refoulement
+profondeur_decantation;0.30;m;HYPOTHESE;règle de l'art;Fosse de décantation sous fil d'eau de sortie (regard R1)
+diam_drain_ext;0.090;m;DOCUMENTE;REF-ATE (BATIFIBRE Ø90 SN4, exemple non obligatoire);Diamètre extérieur drain
+diam_collecteur_ext;0.100;m;HYPOTHESE;REF-CTEP-6.5 (entrée boîte Ø100);Diamètre extérieur collecteur privé PVC
+epaisseur_collecteur;0.0032;m;HYPOTHESE;PVC CR8/SN8 Ø100 courant, à confirmer;Épaisseur de paroi collecteur
+diam_branchement_public_ext;0.160;m;DOCUMENTE;REF-CTEP-3.3.1 / 6.5;Diamètre extérieur branchement public
+diam_regard;0.315;m;DOCUMENTE;REF-ATE (regards >= Ø300);Diamètre regards privés (PP/PVC Ø315)
+espacement_max_regards_drain;15.0;m;DOCUMENTE;REF-ATE;Espacement maximal des regards de curage sur drain
+largeur_tranchee;0.40;m;HYPOTHESE;règle de l'art;Largeur de tranchée
+lit_pose;0.10;m;HYPOTHESE;règle de l'art;Épaisseur lit de pose sous fil d'eau
+rugosite_strickler_pvc;100;m^(1/3)/s;HYPOTHESE;valeur usuelle PVC lisse en service (80-110);Coefficient de Strickler
+rugosite_strickler_drain;70;m^(1/3)/s;HYPOTHESE;valeur prudente annelé/perforé;Coefficient de Strickler drain
+cote_fe_collecteur_public;;m NGF;INCONNU;à relever (SAGe / géomètre);Cote fil d'eau du collecteur EP public au droit du raccordement — NON CONNUE
+profondeur_collecteur_public_scenario;1.30;m;SCENARIO;hypothèse de simulation uniquement;Profondeur TN chaussée - fil d'eau public utilisée pour la simulation
+incertitude_mnt;0.15;m;DOCUMENTE;LiDAR HD IGN (exactitude altimétrique ~0,10 m en terrain dégagé, dégradée près du bâti);Incertitude altimétrique retenue sur le TN LiDAR
+debit_fuite_specifique;10;L/s/ha;DOCUMENTE;REF-CTEP-2.1 (défaut, ramenable à 5);Débit de fuite par défaut des aménagements — n'est pas une autorisation pour un drain
+surface_parcellaire_reference;591;m2;DOCUMENTE;cadastre AC0268 (contenance) = terrain du projet (déclaration propriétaire 20/12/2026);Surface de calcul indicative
+intensite_pluie_scenario;120;mm/h;SCENARIO;valeur illustrative non sourcée — remplacer par Montana Météo-France Toulouse-Blagnac T=20 ans;Intensité de pluie de simulation
+coef_ruissellement_jardin;0.35;-;HYPOTHESE;sol argileux engazonné, plat;Coefficient de ruissellement surfaces jardin
+coef_ruissellement_gravier;0.60;-;HYPOTHESE;cour gravillonnée compactée;Coefficient de ruissellement cour
+permeabilite_sol_scenario;1e-7;m/s;SCENARIO;ordre de grandeur argile limoneuse — essai à réaliser;Perméabilité utilisée pour l'ordre de grandeur du débit de drain
+volume_puisard_relevage;0.60;m3;HYPOTHESE;pré-dimensionnement variante C;Volume utile du puisard de relevage (variante C)
+hauteur_manometrique_relevage;3.0;m;HYPOTHESE;variante C, à dimensionner;HMT indicative de la pompe de relevage
+position_bb_frontage_m;2.00;m;HYPOTHESE;choix de conception;Position de la boîte de branchement le long de la limite AC0268 / impasse du Haumont (depuis l'angle AC0270)
+distance_min_limite_mitoyenne;1.00;m;HYPOTHESE;choix de conception (travaux sans empiéter chez le voisin AC0270);Distance minimale ouvrages privés / limite AC0268-AC0270
+distance_min_rejet_bati;5.0;m;DOCUMENTE;REF-PPR-II-2-2-2a (prescrit pour le neuf, repère pour l'existant);Distance minimale entre un point de rejet / infiltration et toute construction
+distance_min_puisard_limite;3.0;m;HYPOTHESE;REF-PLU-C2-2 (aucun rejet sur les fonds voisins) — marge de conception;Distance minimale puisard d'infiltration / limites de propriété
+diam_puisard_infiltration;1.50;m;HYPOTHESE;pré-dimensionnement variante A (buses béton perforées Ø1500) - volume utile >= volume entrant du scénario;Diamètre intérieur du puisard d'infiltration
+profondeur_puisard_infiltration;2.30;m;HYPOTHESE;pré-dimensionnement variante A (nappe INCONNUE);Profondeur TN - fond du puisard d'infiltration
+permeabilite_min_infiltration;1e-6;m/s;DOCUMENTE;REF-ANN-6 (sol perméable > 1e-6 m/s);Perméabilité minimale pour envisager l'infiltration
+duree_vidange_max;48;h;HYPOTHESE;règle de l'art (24 à 48 h);Durée maximale de vidange du puisard d'infiltration
+hauteur_pluie_scenario;30;mm;SCENARIO;valeur illustrative non sourcée — remplacer par Montana Météo-France T=20 ans;Hauteur de pluie de l'événement de simulation (volume à stocker)

@@ -1,0 +1,104 @@
+{
+ "revision": "AVP-0.2",
+ "date": "20/12/2026",
+ "plans": [
+  {
+   "fichier": "P01_Situation.pdf",
+   "num": "P01",
+   "titre": "Plan de situation",
+   "echelle": "1:2000",
+   "sous_titre": "Localisation, voirie, exutoire présumé (impasse du Haumont)"
+  },
+  {
+   "fichier": "P02_Masse_Existant.pdf",
+   "num": "P02",
+   "titre": "Plan cadastral et de masse — existant",
+   "echelle": "1:200",
+   "sous_titre": "État existant, données documentées"
+  },
+  {
+   "fichier": "P03_Masse_Projet_A.pdf",
+   "num": "P03",
+   "titre": "Plan de masse projeté — variante A",
+   "echelle": "1:200",
+   "sous_titre": "Variante A — puisard d'infiltration sur AC0268, sans rejet au réseau"
+  },
+  {
+   "fichier": "P03_Masse_Projet_B.pdf",
+   "num": "P03",
+   "titre": "Plan de masse projeté — variante B",
+   "echelle": "1:200",
+   "sous_titre": "Variante B — branchement gravitaire neuf au pluvial de l'impasse du Haumont (SAGe)"
+  },
+  {
+   "fichier": "P03_Masse_Projet_C.pdf",
+   "num": "P03",
+   "titre": "Plan de masse projeté — variante C",
+   "echelle": "1:200",
+   "sous_titre": "Variante C — puisard de relevage + refoulement vers le pluvial nord"
+  },
+  {
+   "fichier": "P04_Nivellement.pdf",
+   "num": "P04",
+   "titre": "Plan de nivellement / topographie",
+   "echelle": "1:200",
+   "sous_titre": "TN existant (LiDAR HD) et cotes à relever"
+  },
+  {
+   "fichier": "P05_Profils_A.pdf",
+   "num": "P05",
+   "titre": "Profil en long — variante A (infiltration)",
+   "echelle": "H 1:250 / V 1:20",
+   "sous_titre": "Chemin A-RC1 → A-PI, L = 27.5 m"
+  },
+  {
+   "fichier": "P05_Profils_B.pdf",
+   "num": "P05",
+   "titre": "Profil en long — variante B (gravitaire)",
+   "echelle": "H 1:250 / V 1:20",
+   "sous_titre": "Chemin B-RC1 → B-COLL, L = 30.9 m"
+  },
+  {
+   "fichier": "P05_Profils_C.pdf",
+   "num": "P05",
+   "titre": "Profil en long — variante C (relevage)",
+   "echelle": "H 1:250 / V 1:20",
+   "sous_titre": "Chemin C-RC1 → C-COLL, L = 30.9 m"
+  },
+  {
+   "fichier": "P06_Coupes_1_Facade_NO.pdf",
+   "num": "P06",
+   "titre": "Coupe type 1 — façade nord-ouest / drain DR1",
+   "echelle": "1:25",
+   "sous_titre": "Coupe de principe perpendiculaire à la façade"
+  },
+  {
+   "fichier": "P06_Coupes_2_Limite_Branchement.pdf",
+   "num": "P06",
+   "titre": "Coupe type 2 — limite AC0131 / branchement",
+   "echelle": "1:50",
+   "sous_titre": "R2 → BB → pluvial présumé de l'impasse du Haumont (variante B)"
+  },
+  {
+   "fichier": "P07_Details_Regards.pdf",
+   "num": "P07",
+   "titre": "Détails techniques de principe",
+   "echelle": "1:10",
+   "sous_titre": "Regard de collecte/décantation R1 et regard anti-refoulement R2"
+  },
+  {
+   "fichier": "P08_Reseaux_Contraintes.pdf",
+   "num": "P08",
+   "titre": "Réseaux et contraintes",
+   "echelle": "1:200",
+   "sous_titre": "Réseaux connus/présumés, contraintes, accès"
+  },
+  {
+   "fichier": "P09_Phasage_Metres.pdf",
+   "num": "P09",
+   "titre": "Phasage, zones de travaux et métrés",
+   "echelle": "1:200",
+   "sous_titre": "Variante B (référence) — quantités par variante en tableau"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "explorateur-drainage-villate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dépendances de l'Explorateur du projet (copiées dans public/vendor par npm run vendor)",
+  "scripts": {
+    "vendor": "node copier_vendor.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "4.7.1",
+    "proj4": "2.15.0",
+    "three": "0.170.0"
+  }
+}

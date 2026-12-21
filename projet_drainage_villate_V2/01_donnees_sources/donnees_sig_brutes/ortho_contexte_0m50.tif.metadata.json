@@ -1,0 +1,18 @@
+{
+  "couche": "ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO",
+  "service": "https://data.geopf.fr/wms-r/wms",
+  "emprise_l93": [
+    568123.61,
+    6263995.07,
+    569023.61,
+    6264895.07
+  ],
+  "resolution_pixel_m": 0.5,
+  "crs": "EPSG:2154",
+  "description": "BD ORTHO contexte",
+  "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO&STYLES=&CRS=EPSG%3A2154&BBOX=568123.61%2C6263995.07%2C569023.61%2C6264895.07&WIDTH=1800&HEIGHT=1800&FORMAT=image%2Fgeotiff",
+  "fichier": "ortho_contexte_0m50.tif",
+  "telecharge_le": "2026-12-20T21:19:33",
+  "sha256": "03f4cb633051f88ce67c5f57b83bf6f1c58e9bee7bb5dd0da83a234f44e553ab",
+  "licence": "Licence Ouverte Etalab 2.0 — IGN / Géoplateforme"
+}

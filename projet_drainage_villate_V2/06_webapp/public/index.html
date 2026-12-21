@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorateur du projet — Drainage Villate</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/maplibre-gl/maplibre-gl.js"></script>
+  <script src="vendor/proj4/proj4.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+</head>
+<body>
+  <div id="bandeau-avp" role="note">AVANT-PROJET — NON EXÉCUTOIRE — conception assistée par IA
+    <span id="indicateur-version" class="indicateur-version" title="Révision lue dans modele_donnees.json">Version —</span>
+    <span class="bandeau-sub">Aucune autorisation SAGe obtenue · cote du pluvial de l'impasse du Haumont inconnue · perméabilité non mesurée</span></div>
+
+  <header id="entete">
+    <button id="btn-menu" class="btn-icone" aria-label="Ouvrir / fermer le menu" aria-expanded="false">☰</button>
+    <div class="titre-app">
+      <strong>Explorateur du projet</strong>
+      <span class="sous-titre">Drainage — 91 avenue des Platanes, 31860 Villate · parcelle AC0268 · <span id="revision">AVP</span></span>
+    </div>
+    <div class="selecteur-variante" role="group" aria-label="Variante courante">
+      <span class="lbl">Variante</span>
+      <button data-variante="A" title="A — puisard d'infiltration sur AC0268, sans rejet au réseau (perméabilité non mesurée)">A</button>
+      <button data-variante="B" title="B — branchement gravitaire neuf au pluvial de l'impasse du Haumont">B</button>
+      <button data-variante="C" title="C — puisard de relevage (pompe) vers le pluvial nord (impasse du Haumont)">C</button>
+    </div>
+  </header>
+
+  <div id="cadre">
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#/synthese" data-vue="synthese"><span class="ico">◧</span>Synthèse</a>
+      <a href="#/carte" data-vue="carte"><span class="ico">⌖</span>Carte</a>
+      <a href="#/3d" data-vue="3d"><span class="ico">⬚</span>Vue 3D</a>
+      <a href="#/profils" data-vue="profils"><span class="ico">⟋</span>Profils et calculs</a>
+      <a href="#/variantes" data-vue="variantes"><span class="ico">⇄</span>Comparateur</a>
+      <a href="#/documents" data-vue="documents"><span class="ico">▤</span>Documents</a>
+      <a href="#/aide" data-vue="aide"><span class="ico">?</span>Aide</a>
+      <div class="nav-pied" id="nav-etat"></div>
+    </nav>
+
+    <main id="principal">
+      <div id="erreurs-chargement" class="alerte alerte-erreur" hidden></div>
+
+      <!-- ============================== SYNTHÈSE -->
+      <section id="vue-synthese" class="vue" data-vue="synthese" hidden>
+        <div class="vue-entete">
+          <h1>Synthèse du projet</h1>
+          <button class="btn" data-imprimer>Imprimer la fiche</button>
+        </div>
+        <div id="synthese-contenu" class="chargement">Chargement des données…</div>
+      </section>
+
+      <!-- ============================== CARTE -->
+      <section id="vue-carte" class="vue vue-pleine" data-vue="carte" hidden>
+        <div class="carte-disposition">
+          <div class="carte-outils" id="carte-outils">
+            <details open class="bloc-outils">
+              <summary>Couches</summary>
+              <div id="liste-couches"></div>
+            </details>
+            <details open class="bloc-outils">
+              <summary>Comparaison ortho / drone</summary>
+              <label class="ligne-case"><input type="checkbox" id="swipe-actif"> Activer le balayage (swipe)</label>
+              <label class="ligne-curseur">Position <input type="range" id="swipe-pos" min="0" max="100" value="50" disabled></label>
+              <p class="note">À gauche : couches de la carte (ortho IGN). À droite : drone rectifié <em>illustratif</em> (rectification 2D, pas une orthophoto).</p>
+            </details>
+            <details open class="bloc-outils">
+              <summary>Mesure (Lambert-93)</summary>
+              <div class="boutons">
+                <button class="btn btn-sec" id="mesure-distance" aria-pressed="false">Distance</button>
+                <button class="btn btn-sec" id="mesure-surface" aria-pressed="false">Surface</button>
+                <button class="btn btn-sec" id="mesure-effacer">Effacer</button>
+              </div>
+              <div id="mesure-resultat" class="mesure-resultat">Choisissez un outil puis cliquez sur la carte (double-clic pour terminer).</div>
+            </details>
+            <details class="bloc-outils">
+              <summary>Recalage du drone</summary>
+              <div id="recalage-panneau">—</div>
+            </details>
+            <details open class="bloc-outils">
+              <summary>Légende</summary>
+              <div id="legende-carte"></div>
+            </details>
+          </div>
+          <div class="carte-zone">
+            <div id="carte" aria-label="Carte du projet"></div>
+            <div id="carte-swipe" aria-hidden="true"></div>
+            <div id="swipe-poignee" hidden><span></span></div>
+            <div id="fleche-nord" title="Nord géographique"><svg viewBox="0 0 40 40" width="40" height="40"><polygon points="20,3 27,30 20,24 13,30" fill="#222"/><polygon points="20,3 20,24 13,30" fill="#888"/><text x="20" y="39" text-anchor="middle" font-size="9" font-weight="700" fill="#222">N</text></svg></div>
+            <div id="coords-l93" class="coords">L93 : —</div>
+            <div id="carte-erreur" class="alerte alerte-erreur flottante" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== 3D -->
+      <section id="vue-3d" class="vue vue-pleine" data-vue="3d" hidden>
+        <div class="carte-disposition">
+          <div class="carte-outils">
+            <details open class="bloc-outils">
+              <summary>Vue</summary>
+              <div class="boutons">
+                <button class="btn" id="v3-dessus">Vue de dessus</button>
+                <button class="btn" id="v3-iso">Isométrique</button>
+                <button class="btn" id="v3-recentrer">Recentrer</button>
+              </div>
+            </details>
+            <details open class="bloc-outils">
+              <summary>Affichage</summary>
+              <div class="boutons segment" role="group" aria-label="Existant ou projet">
+                <button class="btn btn-sec" id="v3-existant" aria-pressed="false">Existant</button>
+                <button class="btn btn-sec" id="v3-projet" aria-pressed="true">Projet</button>
+              </div>
+              <p class="note">Projet : seule la variante courante (<b id="v3-var">B</b>) est affichée.</p>
+              <label class="ligne-curseur">Bâtiment <input type="range" id="v3-op-bat" min="0" max="100" value="85"></label>
+              <label class="ligne-curseur">Terrain <input type="range" id="v3-op-ter" min="0" max="100" value="70"></label>
+              <label class="ligne-case"><input type="checkbox" id="v3-parcelles" checked> Parcelles</label>
+              <label class="ligne-case"><input type="checkbox" id="v3-reseaux" checked> Réseaux existants (EP présumé, voirie)</label>
+              <label class="ligne-case"><input type="checkbox" id="v3-contraintes" checked> Contraintes</label>
+            </details>
+            <details open class="bloc-outils">
+              <summary>Plan de coupe</summary>
+              <label class="ligne-case"><input type="checkbox" id="v3-coupe"> Activer la coupe</label>
+              <label class="ligne-select">Orientation
+                <select id="v3-coupe-type">
+                  <option value="ns">Plan Nord-Sud (coupe selon x)</option>
+                  <option value="eo">Plan Est-Ouest (coupe selon y)</option>
+                  <option value="cp2">Le long de B-CP2, R3 → R2 (prédéfinie)</option>
+                  <option value="facade">Perpendiculaire à la façade NO (prédéfinie)</option>
+                </select></label>
+              <div class="boutons">
+                <button class="btn btn-sec" id="v3-coupe-cp2" title="Plan vertical contenant B-CP2 (R3 → R2, vers l'impasse du Haumont)">Coupe le long de B-CP2</button>
+                <button class="btn btn-sec" id="v3-coupe-facade">Coupe ⟂ façade NO</button>
+              </div>
+              <label class="ligne-curseur">Position <input type="range" id="v3-coupe-pos" min="-40" max="40" step="0.1" value="0"> <output id="v3-coupe-val">0,0 m</output></label>
+              <label class="ligne-case"><input type="checkbox" id="v3-coupe-inverser"> Inverser le côté conservé</label>
+              <p class="note" id="v3-coupe-lib" aria-live="polite"></p>
+            </details>
+            <details open class="bloc-outils">
+              <summary>Légende</summary>
+              <div id="legende-3d"></div>
+            </details>
+          </div>
+          <div class="carte-zone">
+            <div id="scene3d" aria-label="Maquette 3D"></div>
+            <div id="v3-message" class="message-centre">La maquette 3D se charge à l'ouverture de cette vue.</div>
+            <div id="v3-avert-revision" class="alerte flottante avert-revision" hidden></div>
+            <div class="avert-3d">Toiture non modélisée (volume simplifié BD TOPO). Volume rouge = <b>enveloppe d'incertitude</b> du sous-sol (0 à 3 m, non mesuré) — pas une géométrie.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== PROFILS -->
+      <section id="vue-profils" class="vue" data-vue="profils" hidden>
+        <div class="vue-entete">
+          <h1>Profils et calculs</h1>
+          <label class="ligne-select">Profil de
+            <select id="profil-choix"></select></label>
+        </div>
+        <div id="profil-svg" class="profil-cadre"></div>
+        <div id="profil-tableau" class="tableau-defilant"></div>
+
+        <div class="bandeau-simulation">SIMULATION — ne modifie pas le modèle approuvé <span class="rev">AVP</span></div>
+        <div class="simulation">
+          <form id="sim-form" class="sim-entrees" onsubmit="return false">
+            <div class="champ champ-infiltration" hidden><label for="sim-perm">Perméabilité du sol (m/s) — <i>scénario, non mesurée</i></label>
+              <input type="range" id="sim-perm-r" min="-9" max="-3" step="0.1" aria-label="log10 de la perméabilité"><input type="number" id="sim-perm" min="0" step="any">
+              <div class="note">Échelle logarithmique. Minimum pour infiltrer : <span id="sim-perm-min">—</span> m/s.</div></div>
+            <div class="champ champ-infiltration" hidden><label for="sim-pluie">Hauteur de pluie du scénario (mm)</label>
+              <input type="range" id="sim-pluie-r" min="5" max="100" step="1"><input type="number" id="sim-pluie" min="0" max="300" step="1"></div>
+            <div class="champ champ-gravitaire"><label for="sim-cote">Cote fil d'eau du collecteur public (m NGF)</label>
+              <input type="number" id="sim-cote" step="0.01" placeholder="inconnue — vide">
+              <div class="boutons"><button type="button" class="btn btn-sec" id="sim-scenario">Scénario TN − <span id="sim-prof-scen">1,30</span> m</button>
+              <button type="button" class="btn btn-sec" id="sim-cote-vider">Vider (inconnue)</button></div></div>
+            <div class="champ"><label for="sim-pente">Pente collecteur privé (%)</label>
+              <input type="range" id="sim-pente-r" min="0.3" max="3" step="0.05"><input type="number" id="sim-pente" min="0.1" max="5" step="0.05"></div>
+            <div class="champ"><label for="sim-prof">Profondeur min. du drain (m)</label>
+              <input type="range" id="sim-prof-r" min="0.2" max="1.2" step="0.01"><input type="number" id="sim-prof" min="0.1" max="2" step="0.01"></div>
+            <div class="champ"><label for="sim-dint">Diamètre intérieur collecteur privé (mm)</label>
+              <input type="range" id="sim-dint-r" min="60" max="200" step="0.2"><input type="number" id="sim-dint" min="40" max="300" step="0.1"></div>
+            <div class="champ"><label for="sim-debit">Débit testé (L/s)</label>
+              <input type="range" id="sim-debit-r" min="0" max="20" step="0.1"><input type="number" id="sim-debit" min="0" max="100" step="0.1"></div>
+            <div class="champ"><label for="sim-k">Strickler K PVC (m<sup>1/3</sup>/s)</label>
+              <input type="range" id="sim-k-r" min="60" max="120" step="1"><input type="number" id="sim-k" min="30" max="150" step="1"></div>
+            <div class="boutons">
+              <button type="button" class="btn" id="sim-export">Exporter le scénario (JSON)</button>
+              <button type="button" class="btn btn-sec" id="sim-reset">Réinitialiser</button>
+            </div>
+          </form>
+          <div id="sim-resultats" class="sim-resultats" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ============================== VARIANTES -->
+      <section id="vue-variantes" class="vue" data-vue="variantes" hidden>
+        <div class="vue-entete">
+          <h1>Comparateur de variantes</h1>
+          <button class="btn" data-imprimer>Imprimer la fiche</button>
+        </div>
+        <div id="variantes-contenu" class="chargement">Chargement…</div>
+      </section>
+
+      <!-- ============================== DOCUMENTS -->
+      <section id="vue-documents" class="vue" data-vue="documents" hidden>
+        <div class="vue-entete">
+          <h1>Documents</h1>
+          <div class="onglets" role="tablist">
+            <button role="tab" data-onglet="plans" aria-selected="true">Plans</button>
+            <button role="tab" data-onglet="nomenclature">Nomenclature</button>
+            <button role="tab" data-onglet="sources">Bibliothèque</button>
+            <button role="tab" data-onglet="checklist">Relevés et questions SAGe</button>
+          </div>
+        </div>
+        <div id="doc-plans" class="onglet-panneau"></div>
+        <div id="doc-nomenclature" class="onglet-panneau" hidden></div>
+        <div id="doc-sources" class="onglet-panneau" hidden></div>
+        <div id="doc-checklist" class="onglet-panneau" hidden></div>
+      </section>
+
+      <!-- ============================== AIDE -->
+      <section id="vue-aide" class="vue" data-vue="aide" hidden>
+        <div class="vue-entete"><h1>Aide rapide</h1></div>
+        <div class="texte">
+          <h2>Ce qu'est cet outil</h2>
+          <p>Un explorateur local des données de l'<b>avant-projet</b> de drainage (révision <span class="rev">AVP</span>). Il ne remplace ni un relevé de géomètre, ni une étude géotechnique, ni l'instruction du SAGe. <b>Aucune variante n'est autorisée.</b> Tout ce qui est affiché provient des fichiers de <code>public/data/</code>.</p>
+          <h2>Navigation</h2>
+          <ul>
+            <li><b>Variante</b> (en-tête) : A, B ou C. Le choix s'applique à la carte, à la 3D, aux profils et à la synthèse.</li>
+            <li><b>Sélection</b> : un clic sur un objet (carte ou 3D) ouvre le panneau de propriétés à droite et sélectionne le même objet dans l'autre vue (même identifiant).</li>
+            <li><b>Carte</b> : cases pour afficher les couches, curseurs d'opacité des images, balayage ortho/drone, mesure de distance/surface (calculée en Lambert-93), coordonnées L93 du curseur.</li>
+            <li><b>3D</b> : clic gauche = orbite, clic droit = déplacement, molette = zoom. Plan de coupe réglable.</li>
+            <li><b>Profils</b> : profil en long d'un tronçon ou du chemin complet (RC1 → COLL pour B et C, RC1 → puisard PI pour A) ; la simulation recalcule fils d'eau, pentes, capacités et la faisabilité (gravitaire, ou infiltration pour A) sans modifier le modèle.</li>
+          </ul>
+          <h2>Statuts</h2>
+          <p><span class="badge st-observe">OBSERVE</span> <span class="badge st-mesure">MESURE</span> <span class="badge st-documente">DOCUMENTE</span> <span class="badge st-estime">ESTIME</span> <span class="badge st-verifier">A_VERIFIER</span> <span class="badge st-projete">PROJETE</span> <span class="badge st-autorise">AUTORISE</span> (aucun objet n'a ce statut aujourd'hui).</p>
+          <p>Faisabilité (gravitaire pour B et C, infiltration pour A) : <span class="badge fais-INCONNU">INCONNU</span> tant que la cote du collecteur (B, C) ou la perméabilité (A) n'est pas mesurée ; une simulation peut donner <span class="badge fais-FAVORABLE_SOUS_RESERVE">FAVORABLE SOUS RÉSERVE</span>, <span class="badge fais-INDETERMINE">INDÉTERMINÉ</span> ou <span class="badge fais-DEFAVORABLE">DÉFAVORABLE</span> — jamais « conforme ».</p>
+          <h2>Conventions graphiques</h2>
+          <ul>
+            <li>Traits <b>pointillés</b> : objets présumés (réseau public, raccordement).</li>
+            <li>Contours <b>tiretés</b> : objets <code>A_VERIFIER</code>.</li>
+            <li>Icône ⚠ : couche de faible précision (lire la mention de précision).</li>
+          </ul>
+          <h2>Lancement</h2>
+          <pre>cd 06_webapp && ./scripts_demarrage/demarrer.sh   # puis http://127.0.0.1:8765/</pre>
+          <h2>Impression</h2>
+          <p>Les boutons « Imprimer la fiche » (synthèse, comparateur, checklist) produisent une version papier sans la navigation.</p>
+        </div>
+      </section>
+    </main>
+
+    <aside id="panneau" aria-label="Propriétés de l'objet sélectionné" hidden>
+      <div class="panneau-entete">
+        <h2 id="panneau-titre">Propriétés</h2>
+        <button class="btn-icone" id="panneau-fermer" aria-label="Fermer le panneau">✕</button>
+      </div>
+      <div id="panneau-contenu"></div>
+    </aside>
+  </div>
+
+  <div id="visionneuse" class="visionneuse" hidden role="dialog" aria-modal="true" aria-label="Visionneuse de plan">
+    <div class="visionneuse-barre">
+      <span id="visionneuse-titre"></span>
+      <button class="btn btn-sec" id="vis-moins">−</button>
+      <output id="vis-zoom">100 %</output>
+      <button class="btn btn-sec" id="vis-plus">+</button>
+      <a class="btn" id="vis-telecharger" download>Télécharger</a>
+      <button class="btn-icone" id="vis-fermer" aria-label="Fermer">✕</button>
+    </div>
+    <div class="visionneuse-corps" id="visionneuse-corps"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

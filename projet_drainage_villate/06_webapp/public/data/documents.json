@@ -1,0 +1,387 @@
+{
+ "revision": "AVP-0.1",
+ "genere_le": "2026-12-20",
+ "plans": [
+  {
+   "titre": "P01 — Plan de situation",
+   "fichier": "docs/P01_Situation.pdf",
+   "apercu": "docs/P01_Situation.png",
+   "type": "pdf",
+   "description": "Localisation, voirie, exutoire présumé — échelle 1:2000",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P02 — Plan cadastral et de masse — existant",
+   "fichier": "docs/P02_Masse_Existant.pdf",
+   "apercu": "docs/P02_Masse_Existant.png",
+   "type": "pdf",
+   "description": "État existant, données documentées — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P03 — Plan de masse projeté — variante A",
+   "fichier": "docs/P03_Masse_Projet_A.pdf",
+   "apercu": "docs/P03_Masse_Projet_A.png",
+   "type": "pdf",
+   "description": "Variante A — réutilisation d'un branchement EP privé EXISTANT (existen — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P03 — Plan de masse projeté — variante B",
+   "fichier": "docs/P03_Masse_Projet_B.pdf",
+   "apercu": "docs/P03_Masse_Projet_B.png",
+   "type": "pdf",
+   "description": "Variante B — création d'un branchement EP public par le SAGe (gravitai — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P03 — Plan de masse projeté — variante C",
+   "fichier": "docs/P03_Masse_Projet_C.pdf",
+   "apercu": "docs/P03_Masse_Projet_C.png",
+   "type": "pdf",
+   "description": "Variante C — tranchée peu profonde + puisard + relevage vers boîte EP — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P04 — Plan de nivellement / topographie",
+   "fichier": "docs/P04_Nivellement.pdf",
+   "apercu": "docs/P04_Nivellement.png",
+   "type": "pdf",
+   "description": "TN existant (LiDAR HD) et cotes à relever — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P05 — Profil en long — variante B (identique A)",
+   "fichier": "docs/P05_Profils_AB.pdf",
+   "apercu": "docs/P05_Profils_AB.png",
+   "type": "pdf",
+   "description": "Chemin B-RC1 → B-COLL, L = 64.5 m — échelle H 1:250 / V 1:20",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P05 — Profil en long — variante C",
+   "fichier": "docs/P05_Profils_C.pdf",
+   "apercu": "docs/P05_Profils_C.png",
+   "type": "pdf",
+   "description": "Chemin C-RC1 → C-COLL, L = 64.5 m — échelle H 1:250 / V 1:20",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P06 — Coupe type 1 — façade nord-ouest / drain DR1",
+   "fichier": "docs/P06_Coupes_1_Facade_NO.pdf",
+   "apercu": "docs/P06_Coupes_1_Facade_NO.png",
+   "type": "pdf",
+   "description": "Coupe de principe perpendiculaire à la façade — échelle 1:25",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P06 — Coupe type 2 — limite de propriété / branchement",
+   "fichier": "docs/P06_Coupes_2_Limite_Branchement.pdf",
+   "apercu": "docs/P06_Coupes_2_Limite_Branchement.png",
+   "type": "pdf",
+   "description": "Regard R2, boîte BB, branchement public (variante B) — échelle 1:25",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P07 — Détails techniques de principe",
+   "fichier": "docs/P07_Details_Regards.pdf",
+   "apercu": "docs/P07_Details_Regards.png",
+   "type": "pdf",
+   "description": "Regard de collecte/décantation R1 et regard anti-refoulement R2 — échelle 1:10",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P08 — Réseaux et contraintes",
+   "fichier": "docs/P08_Reseaux_Contraintes.pdf",
+   "apercu": "docs/P08_Reseaux_Contraintes.png",
+   "type": "pdf",
+   "description": "Réseaux connus/présumés, contraintes, accès — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  },
+  {
+   "titre": "P09 — Phasage, zones de travaux et métrés",
+   "fichier": "docs/P09_Phasage_Metres.pdf",
+   "apercu": "docs/P09_Phasage_Metres.png",
+   "type": "pdf",
+   "description": "Variante B (référence) — quantités par variante en tableau — échelle 1:200",
+   "date": "20/12/2026",
+   "disponible": true
+  }
+ ],
+ "etudes": [
+  {
+   "titre": "Dossier d'avant-projet",
+   "fichier": "docs/dossier_avant_projet.pdf",
+   "type": "pdf",
+   "description": "diagnostic, variantes, note hydraulique, extraits",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Diagnostic et variantes",
+   "fichier": "docs/diagnostic_et_variantes.pdf",
+   "type": "pdf",
+   "description": "synthèse, risques, réglementation, comparaison",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Note hydraulique",
+   "fichier": "docs/note_hydraulique.pdf",
+   "type": "pdf",
+   "description": "fils d'eau, faisabilité, débits, sensibilité",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Références réglementaires vérifiées",
+   "fichier": "docs/references_reglementaires.md",
+   "type": "md",
+   "description": "97 références, pages et citations",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Références réglementaires (CSV)",
+   "fichier": "docs/references_reglementaires.csv",
+   "type": "csv",
+   "description": "tableau",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Nomenclature (CSV)",
+   "fichier": "docs/nomenclature.csv",
+   "type": "csv",
+   "description": "par ID et variante",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Quantitatif (Excel)",
+   "fichier": "docs/quantitatif.xlsx",
+   "type": "xlsx",
+   "description": "synthèse, nomenclature, calculs",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Demande au SAGe (BROUILLON non envoyé)",
+   "fichier": "docs/lettre_demande_SAGe_BROUILLON.pdf",
+   "type": "pdf",
+   "description": "à relire et signer",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Rapport de recalage drone / plan pluvial",
+   "fichier": "docs/rapport_recalage.html",
+   "type": "html",
+   "description": "méthode, RMSE, résidus",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Dossier de synthèse",
+   "fichier": "docs/dossier_synthese.pdf",
+   "type": "pdf",
+   "description": "résumé exécutif",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Questions et validations",
+   "fichier": "docs/questions_et_validations.md",
+   "type": "md",
+   "description": "relevés, SAGe, études",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Registre des risques",
+   "fichier": "docs/registre_risques.md",
+   "type": "md",
+   "description": "",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Journal des décisions",
+   "fichier": "docs/decision_log.md",
+   "type": "md",
+   "description": "",
+   "date": "2026-12-20",
+   "disponible": true
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Règlement de service d'assainissement — SAGe",
+   "fichier": "docs/Reglement_Assainissement_SAGe.pdf",
+   "type": "pdf",
+   "description": "https://o-sage.fr/wp-content/uploads/2025/03/Reglement-Assainissement.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "Cahier des prescriptions techniques EP — SAGe",
+   "fichier": "docs/SAGe_Cahier_prescriptions_techniques_EP.pdf",
+   "type": "pdf",
+   "description": "https://o-sage.fr/wp-content/uploads/2026/06/2023-Cahier-prescriptions-tech-Reseaux-Eaux-Pluviales-.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "Notice de raccordement 2025 — SAGe",
+   "fichier": "docs/SAGe_Notice_raccordement.pdf",
+   "type": "pdf",
+   "description": "https://o-sage.fr/wp-content/uploads/2025/03/Notice-de-raccordement-2025.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "Formulaire de demande de raccordement EP — SAGe",
+   "fichier": "docs/SAGe_Demande_raccordement_EP.pdf",
+   "type": "pdf",
+   "description": "https://o-sage.fr/wp-content/uploads/2025/03/Demande-Raccordement-Eaux-Pluviales.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "PLU Villate — règlement (02/06/2022)",
+   "fichier": "docs/PLU_Villate_Reglement.pdf",
+   "type": "pdf",
+   "description": "https://data.geopf.fr/annexes/gpu/documents/DU_31580/6c5119de45cdc03f0f68a4683914ab4e/31580_reglement_20220602.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "PLU Villate — annexe pluviale et plan (2018)",
+   "fichier": "docs/PLU_Villate_Annexe_pluviale_et_plan.pdf",
+   "type": "pdf",
+   "description": "https://data.geopf.fr/annexes/gpu/documents/DU_31580/6c5119de45cdc03f0f68a4683914ab4e/31580_info_lin_19_01_ep_20220602.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "PPR retrait-gonflement — règlement (22/12/2008)",
+   "fichier": "docs/PPR_Reglement_2008_cantons.pdf",
+   "type": "pdf",
+   "description": "https://www.portetgaronne.fr/wp-content/uploads/2022/02/Reglement-du-Plan-de-Prevention-des-Risques-Secheresse-PPRS.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "PPR sécheresse — carte Villate",
+   "fichier": "docs/PPR_Secheresse_Villate.pdf",
+   "type": "pdf",
+   "description": "https://data.geopf.fr/annexes/gpu/documents/DU_31580/6c5119de45cdc03f0f68a4683914ab4e/31580_info_surf_99_00_PPRsecheresse_20220602.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "ATE BATIFIBRE — manuel de pose (exemple fabricant)",
+   "fichier": "docs/ATE_Manuel_pose_Batifibre.pdf",
+   "type": "pdf",
+   "description": "https://www.ate-drainage.com/documents/ATE_Manuel_de_pose_BATIFIBRE_drains_et_raccords.pdf",
+   "date": "téléchargé le 19/12/2026 (étude initiale)",
+   "disponible": true
+  },
+  {
+   "titre": "Données IGN (ortho, LiDAR HD, cadastre, BD TOPO)",
+   "fichier": null,
+   "type": "info",
+   "description": "© IGN – Géoplateforme, Licence Ouverte Etalab 2.0 ; détails : 00_pilotage/inventaire_sources.csv",
+   "date": "téléchargées le 20/12/2026",
+   "disponible": false
+  }
+ ],
+ "sig": [
+  {
+   "titre": "GeoPackage du projet (Lambert-93)",
+   "fichier": "docs/projet_villate.gpkg",
+   "type": "gpkg",
+   "description": "",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Drone rectifié 2D (GeoTIFF, illustratif)",
+   "fichier": "docs/drone_orthomosaic_georef.tif",
+   "type": "tif",
+   "description": "",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Points de contrôle drone (CSV)",
+   "fichier": "docs/points_controle_drone.csv",
+   "type": "csv",
+   "description": "",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Transformation drone (JSON)",
+   "fichier": "docs/transformation_drone.json",
+   "type": "json",
+   "description": "",
+   "date": "2026-12-20",
+   "disponible": true
+  }
+ ],
+ "maquette": [
+  {
+   "titre": "Maquette FreeCAD (FCStd)",
+   "fichier": "docs/Drainage_Villate.FCStd",
+   "type": "FCStd",
+   "description": "FreeCAD 1.1 — groupes 00 à 09, tableur Parametres",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Maquette STEP",
+   "fichier": "docs/Drainage_Villate.step",
+   "type": "step",
+   "description": "solides",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Maquette glTF (GLB)",
+   "fichier": "docs/Drainage_Villate.glb",
+   "type": "glb",
+   "description": "visualisation web",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "Paramètres du projet",
+   "fichier": "docs/parametres_projet.csv",
+   "type": "csv",
+   "description": "source des hypothèses",
+   "date": "2026-12-20",
+   "disponible": true
+  },
+  {
+   "titre": "DXF plan de masse (Lambert-93)",
+   "fichier": "docs/masse_existant_et_variantes_L93.dxf",
+   "type": "dxf",
+   "description": "calques par variante",
+   "date": "2026-12-20",
+   "disponible": true
+  }
+ ]
+}
